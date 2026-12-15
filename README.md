@@ -5,7 +5,7 @@
 - **UN Sustainable Development Goal 7:** affordable and clean energy.
 - **Competitions:** Infomatrix (Software Development) · MoldSEF (III. Information Technology)
 - **Author:** Cezar Dodon · Liceul Teoretic „Orizont”, filiala Durlești · Supervisor: Azamat Jauysh
-- **Live site:** _(add the Vercel link after the first deployment)_
+- **Live site:** https://solar-fit-bay.vercel.app
 - **Languages:** English, Română, Русский
 
 ## 1. The problem
