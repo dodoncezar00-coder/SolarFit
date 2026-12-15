@@ -1,0 +1,6758 @@
+{
+ "createdAt": "2026-12-15T18:42:56.377Z",
+ "finishedAt": "2026-12-15T18:43:24.781Z",
+ "preregistrationSha256": "2b3752af77a22507fd91f615bec3b8762f5cba367a27e5e3bee8943b557c38aa",
+ "machine": {
+  "cpu": "Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz",
+  "cores": 8,
+  "node": "v24.21.0",
+  "platform": "win32"
+ },
+ "n": 120,
+ "designYears": [
+  2015,
+  2019
+ ],
+ "evaluationYears": [
+  2020,
+  2023
+ ],
+ "econ": {
+  "tariff": {
+   "premier": 4.58,
+   "nord": 4.99
+  },
+  "exportCredit": 2.87,
+  "pvEurPerKwp": 780,
+  "pvFixedEur": 500,
+  "batteryEurPerKwh": 300,
+  "hybridPremiumEur": 600,
+  "batteryLifeYears": 10,
+  "leiPerEur": 19.8,
+  "years": 20,
+  "discount": 0.05,
+  "degradation": 0.005,
+  "upkeepShare": 0.01
+ },
+ "hypotheses": {
+  "H1": {
+   "text": "C beats A by ≥ 10 % of |mean NPV(A)|, CI of the difference above 0",
+   "diffLei": {
+    "value": 180902.30439882315,
+    "low": 175614.1290643206,
+    "high": 186031.05334440523
+   },
+   "gain": 2.159903811429154,
+   "verdict": "supported"
+  },
+  "H2": {
+   "text": "C beats B by ≥ 5 % of |mean NPV(B)|, CI of the difference above 0",
+   "diffLei": {
+    "value": 0,
+    "low": 0,
+    "high": 0
+   },
+   "gain": 0,
+   "verdict": "not supported"
+  },
+  "H3": {
+   "text": "C keeps ≥ 95 % of the hindsight optimum",
+   "ratio": {
+    "value": 1,
+    "low": 1,
+    "high": 1
+   },
+   "verdict": "supported"
+  },
+  "H4": {
+   "text": "C's battery decision matches the oracle in ≥ 90 % of scenarios",
+   "accuracy": 1,
+   "verdict": "supported"
+  },
+  "H5": {
+   "text": "C median run time < 250 ms per household",
+   "medianMs": 12.596050000000105,
+   "verdict": "supported"
+  }
+ },
+ "summary": {
+  "rule": {
+   "meanNpv": 83754.7965986155,
+   "medianNpv": 79015.7025779791,
+   "meanKwp": 2.8583333333333334,
+   "batteryShare": 0,
+   "meanSavings": 12061.644208301823,
+   "meanSelfShare": 0.3294079342381104,
+   "medianPayback": 4.798276186513645,
+   "noSystem": 0,
+   "losers": 0
+  },
+  "monthly": {
+   "meanNpv": 264657.10099743865,
+   "medianNpv": 264239.1311736274,
+   "meanKwp": 10,
+   "batteryShare": 0,
+   "meanSavings": 37509.77748226973,
+   "meanSelfShare": 0.11363985962049349,
+   "medianPayback": 4.630837703207347,
+   "noSystem": 0,
+   "losers": 0
+  },
+  "hourly": {
+   "meanNpv": 264657.10099743865,
+   "medianNpv": 264239.1311736274,
+   "meanKwp": 10,
+   "batteryShare": 0,
+   "meanSavings": 37509.77748226973,
+   "meanSelfShare": 0.11363985962049349,
+   "medianPayback": 4.630837703207347,
+   "noSystem": 0,
+   "losers": 0
+  },
+  "oracle": {
+   "meanNpv": 264657.10099743865,
+   "medianNpv": 264239.1311736274,
+   "meanKwp": 10,
+   "batteryShare": 0,
+   "meanSavings": 37509.77748226973,
+   "meanSelfShare": 0.11363985962049349,
+   "medianPayback": 4.630837703207347,
+   "noSystem": 0,
+   "losers": 0
+  }
+ },
+ "byArchetype": {
+  "family": {
+   "rule": {
+    "meanNpv": 64215.86986031721,
+    "meanKwp": 2.3375
+   },
+   "monthly": {
+    "meanNpv": 257339.04456684884,
+    "meanKwp": 10
+   },
+   "hourly": {
+    "meanNpv": 257339.04456684884,
+    "meanKwp": 10
+   },
+   "oracle": {
+    "meanNpv": 257339.04456684884,
+    "meanKwp": 10
+   }
+  },
+  "homeDay": {
+   "rule": {
+    "meanNpv": 61102.633464525614,
+    "meanKwp": 2.0375
+   },
+   "monthly": {
+    "meanNpv": 261943.0215653113,
+    "meanKwp": 10
+   },
+   "hourly": {
+    "meanNpv": 261943.0215653113,
+    "meanKwp": 10
+   },
+   "oracle": {
+    "meanNpv": 261943.0215653113,
+    "meanKwp": 10
+   }
+  },
+  "electric": {
+   "rule": {
+    "meanNpv": 125945.88647100356,
+    "meanKwp": 4.2
+   },
+   "monthly": {
+    "meanNpv": 274689.2368601563,
+    "meanKwp": 10
+   },
+   "hourly": {
+    "meanNpv": 274689.2368601563,
+    "meanKwp": 10
+   },
+   "oracle": {
+    "meanNpv": 274689.2368601563,
+    "meanKwp": 10
+   }
+  }
+ },
+ "confusion": {
+  "rule": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 120,
+   "accuracy": 1
+  },
+  "monthly": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 120,
+   "accuracy": 1
+  },
+  "hourly": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 120,
+   "accuracy": 1
+  }
+ },
+ "latency": {
+  "rule": {
+   "median": 0.03944999999976062,
+   "mean": 0.1199333333334715,
+   "max": 0.30709999999999127
+  },
+  "monthly": {
+   "median": 0.42519999999967695,
+   "mean": 0.5054249999999973,
+   "max": 0.9784000000000077
+  },
+  "hourly": {
+   "median": 12.596050000000105,
+   "mean": 12.302961666666745,
+   "max": 14.487800000000789
+  }
+ },
+ "exploratory": [
+  {
+   "label": "export credit 2.30 lei/kWh (lowest 2026 month)",
+   "change": {
+    "exportCredit": 2.3
+   },
+   "meanNpv": {
+    "rule": 67588.77988497366,
+    "monthly": 190981.82464752859,
+    "hourly": 190981.82464752859,
+    "oracle": 190981.82464752859
+   },
+   "batteryShare": 0,
+   "meanKwp": {
+    "rule": 2.8583333333333334,
+    "monthly": 10,
+    "hourly": 10
+   }
+  },
+  {
+   "label": "export credit 4.11 lei/kWh (highest 2026 month)",
+   "change": {
+    "exportCredit": 4.11
+   },
+   "meanNpv": {
+    "rule": 118922.97330899403,
+    "monthly": 424933.14077619085,
+    "hourly": 424933.14077619085,
+    "oracle": 424933.14077619085
+   },
+   "batteryShare": 0,
+   "meanKwp": {
+    "rule": 2.8583333333333334,
+    "monthly": 10,
+    "hourly": 10
+   }
+  },
+  {
+   "label": "battery 150 €/kWh",
+   "change": {
+    "batteryEurPerKwh": 150
+   },
+   "meanNpv": {
+    "rule": 83754.7965986155,
+    "monthly": 264657.10099743865,
+    "hourly": 264657.10099743865,
+    "oracle": 264657.10099743865
+   },
+   "batteryShare": 0,
+   "meanKwp": {
+    "rule": 2.8583333333333334,
+    "monthly": 10,
+    "hourly": 10
+   }
+  }
+ ],
+ "rows": [
+  {
+   "index": 0,
+   "place": "chisinau",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2802,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 68863.21787357972,
+    "monthly": 262570.62996231014,
+    "hourly": 262570.62996231014,
+    "oracle": 262570.62996231014
+   },
+   "savings": {
+    "rule": 10299.526903331312,
+    "monthly": 37335.65738795879,
+    "hourly": 37335.65738795879,
+    "oracle": 37335.65738795879
+   },
+   "selfShare": {
+    "rule": 0.2670071561623074,
+    "monthly": 0.08462271705818947,
+    "hourly": 0.08462271705818947,
+    "oracle": 0.08462271705818947
+   },
+   "payback": {
+    "rule": 4.994825520722683,
+    "monthly": 4.649115319122156,
+    "hourly": 4.649115319122156,
+    "oracle": 4.649115319122156
+   },
+   "ms": {
+    "rule": 0.041499999999999204,
+    "monthly": 0.9784000000000077,
+    "hourly": 11.028099999999995
+   }
+  },
+  {
+   "index": 1,
+   "place": "chisinau",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 3476,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 94024.24716594585,
+    "monthly": 276809.6809730505,
+    "hourly": 276809.6809730505,
+    "oracle": 276809.6809730505
+   },
+   "savings": {
+    "rule": 13123.988580757854,
+    "monthly": 38523.93408250458,
+    "hourly": 38523.93408250458,
+    "oracle": 38523.93408250458
+   },
+   "selfShare": {
+    "rule": 0.38734801340055985,
+    "monthly": 0.14073300089094226,
+    "hourly": 0.14073300089094226,
+    "oracle": 0.14073300089094226
+   },
+   "payback": {
+    "rule": 4.5184664956893545,
+    "monthly": 4.497558596902738,
+    "hourly": 4.497558596902738,
+    "oracle": 4.497558596902738
+   },
+   "ms": {
+    "rule": 0.0397999999999854,
+    "monthly": 0.7055000000000007,
+    "hourly": 11.371199999999988
+   }
+  },
+  {
+   "index": 2,
+   "place": "chisinau",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 3676,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 87575.03045455113,
+    "monthly": 270049.08801860287,
+    "hourly": 270049.08801860287,
+    "oracle": 270049.08801860287
+   },
+   "savings": {
+    "rule": 12585.788815166372,
+    "monthly": 37959.74935958863,
+    "hourly": 37959.74935958863,
+    "oracle": 37959.74935958863
+   },
+   "selfShare": {
+    "rule": 0.30263558420320547,
+    "monthly": 0.11409226554519006,
+    "hourly": 0.11409226554519006,
+    "oracle": 0.11409226554519006
+   },
+   "payback": {
+    "rule": 4.723178667538068,
+    "monthly": 4.568278850855384,
+    "hourly": 4.568278850855384,
+    "oracle": 4.568278850855384
+   },
+   "ms": {
+    "rule": 0.039199999999993906,
+    "monthly": 0.6992999999999938,
+    "hourly": 11.270100000000014
+   }
+  },
+  {
+   "index": 3,
+   "place": "balti",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2683,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 55618.90848862031,
+    "monthly": 253008.26914608956,
+    "hourly": 253008.26914608956,
+    "oracle": 253008.26914608956
+   },
+   "savings": {
+    "rule": 8469.538841507403,
+    "monthly": 36537.65964961358,
+    "hourly": 36537.65964961358,
+    "oracle": 36537.65964961358
+   },
+   "selfShare": {
+    "rule": 0.3129151890247773,
+    "monthly": 0.08424820832963024,
+    "hourly": 0.08424820832963024,
+    "oracle": 0.08424820832963024
+   },
+   "payback": {
+    "rule": 5.114756433676746,
+    "monthly": 4.756693656707503,
+    "hourly": 4.756693656707503,
+    "oracle": 4.756693656707503
+   },
+   "ms": {
+    "rule": 0.24930000000000518,
+    "monthly": 0.7012000000000285,
+    "hourly": 10.86439999999999
+   }
+  },
+  {
+   "index": 4,
+   "place": "balti",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 3367,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 95385.92763493581,
+    "monthly": 270117.29442446906,
+    "hourly": 270117.29442446906,
+    "oracle": 270117.29442446906
+   },
+   "savings": {
+    "rule": 13237.623482795812,
+    "monthly": 37965.4413177429,
+    "hourly": 37965.4413177429,
+    "oracle": 37965.4413177429
+   },
+   "selfShare": {
+    "rule": 0.38288125665177847,
+    "monthly": 0.14044176791831672,
+    "hourly": 0.14044176791831672,
+    "oracle": 0.14044176791831672
+   },
+   "payback": {
+    "rule": 4.477468545383776,
+    "monthly": 4.567554386248138,
+    "hourly": 4.567554386248138,
+    "oracle": 4.567554386248138
+   },
+   "ms": {
+    "rule": 0.03989999999998872,
+    "monthly": 0.6875,
+    "hourly": 11.306300000000078
+   }
+  },
+  {
+   "index": 5,
+   "place": "balti",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 3864,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 89819.82007233186,
+    "monthly": 264797.6485825736,
+    "hourly": 264797.6485825736,
+    "oracle": 264797.6485825736
+   },
+   "savings": {
+    "rule": 12773.120905272322,
+    "monthly": 37521.50645351677,
+    "hourly": 37521.50645351677,
+    "oracle": 37521.50645351677
+   },
+   "selfShare": {
+    "rule": 0.3219427769298873,
+    "monthly": 0.1229697126291609,
+    "hourly": 0.1229697126291609,
+    "oracle": 0.1229697126291609
+   },
+   "payback": {
+    "rule": 4.6498748073767935,
+    "monthly": 4.624748622597934,
+    "hourly": 4.624748622597934,
+    "oracle": 4.624748622597934
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.6942000000000235,
+    "hourly": 11.411399999999958
+   }
+  },
+  {
+   "index": 6,
+   "place": "comrat",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2251,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 55026.05502340288,
+    "monthly": 268421.54684786923,
+    "hourly": 268421.54684786923,
+    "oracle": 268421.54684786923
+   },
+   "savings": {
+    "rule": 8420.064058709926,
+    "monthly": 37823.92786129231,
+    "hourly": 37823.92786129231,
+    "oracle": 37823.92786129231
+   },
+   "selfShare": {
+    "rule": 0.2666718241356053,
+    "monthly": 0.06910253442901455,
+    "hourly": 0.06910253442901455,
+    "oracle": 0.06910253442901455
+   },
+   "payback": {
+    "rule": 5.146849808035105,
+    "monthly": 4.585633702245779,
+    "hourly": 4.585633702245779,
+    "oracle": 4.585633702245779
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.7060999999999922,
+    "hourly": 10.602700000000027
+   }
+  },
+  {
+   "index": 7,
+   "place": "comrat",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 3391,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 96695.2157855178,
+    "monthly": 285858.8288757047,
+    "hourly": 285858.8288757047,
+    "oracle": 285858.8288757047
+   },
+   "savings": {
+    "rule": 13346.886143250362,
+    "monthly": 39279.10319806651,
+    "hourly": 39279.10319806651,
+    "oracle": 39279.10319806651
+   },
+   "selfShare": {
+    "rule": 0.3770574699145848,
+    "monthly": 0.13633162115089817,
+    "hourly": 0.13633162115089817,
+    "oracle": 0.13633162115089817
+   },
+   "payback": {
+    "rule": 4.438735946380206,
+    "monthly": 4.40621988253088,
+    "hourly": 4.40621988253088,
+    "oracle": 4.40621988253088
+   },
+   "ms": {
+    "rule": 0.03919999999993706,
+    "monthly": 0.7030999999999494,
+    "hourly": 11.240599999999972
+   }
+  },
+  {
+   "index": 8,
+   "place": "comrat",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5639,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 141982.79741368318,
+    "monthly": 292529.52234468237,
+    "hourly": 292529.52234468237,
+    "oracle": 292529.52234468237
+   },
+   "savings": {
+    "rule": 19300.397040058837,
+    "monthly": 39835.78563284858,
+    "hourly": 39835.78563284858,
+    "oracle": 39835.78563284858
+   },
+   "selfShare": {
+    "rule": 0.30314444851283545,
+    "monthly": 0.1620503443443934,
+    "hourly": 0.1620503443443934,
+    "oracle": 0.1620503443443934
+   },
+   "payback": {
+    "rule": 4.32827453733779,
+    "monthly": 4.341203151031855,
+    "hourly": 4.341203151031855,
+    "oracle": 4.341203151031855
+   },
+   "ms": {
+    "rule": 0.03930000000002565,
+    "monthly": 0.6975999999999658,
+    "hourly": 11.882500000000164
+   }
+  },
+  {
+   "index": 9,
+   "place": "cahul",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3556,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 90830.0307752325,
+    "monthly": 283439.10189329763,
+    "hourly": 283439.10189329763,
+    "oracle": 283439.10189329763
+   },
+   "savings": {
+    "rule": 12857.424966963797,
+    "monthly": 39077.172242261295,
+    "hourly": 39077.172242261295,
+    "oracle": 39077.172242261295
+   },
+   "selfShare": {
+    "rule": 0.27478971126703944,
+    "monthly": 0.10248394385858542,
+    "hourly": 0.10248394385858542,
+    "oracle": 0.10248394385858542
+   },
+   "payback": {
+    "rule": 4.617615754726149,
+    "monthly": 4.430282417923089,
+    "hourly": 4.430282417923089,
+    "oracle": 4.430282417923089
+   },
+   "ms": {
+    "rule": 0.03910000000018954,
+    "monthly": 0.7069000000001324,
+    "hourly": 11.122700000000123
+   }
+  },
+  {
+   "index": 10,
+   "place": "cahul",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2887,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 80673.59180707025,
+    "monthly": 287097.2337313366,
+    "hourly": 287097.2337313366,
+    "oracle": 287097.2337313366
+   },
+   "savings": {
+    "rule": 11285.12573912818,
+    "monthly": 39382.450508729955,
+    "hourly": 39382.450508729955,
+    "oracle": 39382.450508729955
+   },
+   "selfShare": {
+    "rule": 0.3788054063404606,
+    "monthly": 0.11639625394524115,
+    "hourly": 0.11639625394524115,
+    "oracle": 0.11639625394524115
+   },
+   "payback": {
+    "rule": 4.533974866015333,
+    "monthly": 4.394004497448003,
+    "hourly": 4.394004497448003,
+    "oracle": 4.394004497448003
+   },
+   "ms": {
+    "rule": 0.040500000000065484,
+    "monthly": 0.6955000000000382,
+    "hourly": 10.8904
+   }
+  },
+  {
+   "index": 11,
+   "place": "cahul",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 4129,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 108847.05025928671,
+    "monthly": 288587.4768575952,
+    "hourly": 288587.4768575952,
+    "oracle": 288587.4768575952
+   },
+   "savings": {
+    "rule": 15085.70503408356,
+    "monthly": 39506.81421631163,
+    "hourly": 39506.81421631163,
+    "oracle": 39506.81421631163
+   },
+   "selfShare": {
+    "rule": 0.28590627706567767,
+    "monthly": 0.12206382564437074,
+    "hourly": 0.12206382564437074,
+    "oracle": 0.12206382564437074
+   },
+   "payback": {
+    "rule": 4.467982031309587,
+    "monthly": 4.379393509108959,
+    "hourly": 4.379393509108959,
+    "oracle": 4.379393509108959
+   },
+   "ms": {
+    "rule": 0.03829999999993561,
+    "monthly": 0.687099999999873,
+    "hourly": 11.351899999999887
+   }
+  },
+  {
+   "index": 12,
+   "place": "ungheni",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2476,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 52079.84947157041,
+    "monthly": 251404.71812148325,
+    "hourly": 251404.71812148325,
+    "oracle": 251404.71812148325
+   },
+   "savings": {
+    "rule": 8174.1974351587305,
+    "monthly": 36403.84017599716,
+    "hourly": 36403.84017599716,
+    "oracle": 36403.84017599716
+   },
+   "selfShare": {
+    "rule": 0.2943217889050342,
+    "monthly": 0.07870989307851985,
+    "hourly": 0.07870989307851985,
+    "oracle": 0.07870989307851985
+   },
+   "payback": {
+    "rule": 5.3124121555893336,
+    "monthly": 4.775217969294749,
+    "hourly": 4.775217969294749,
+    "oracle": 4.775217969294749
+   },
+   "ms": {
+    "rule": 0.04189999999994143,
+    "monthly": 0.7131999999999152,
+    "hourly": 10.707899999999881
+   }
+  },
+  {
+   "index": 13,
+   "place": "ungheni",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2438,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 57798.54180732829,
+    "monthly": 257961.23411781585,
+    "hourly": 257961.23411781585,
+    "oracle": 257961.23411781585
+   },
+   "savings": {
+    "rule": 8651.433510844749,
+    "monthly": 36950.99427706626,
+    "hourly": 36950.99427706626,
+    "oracle": 36950.99427706626
+   },
+   "selfShare": {
+    "rule": 0.4094934801882185,
+    "monthly": 0.10511890380642044,
+    "hourly": 0.10511890380642044,
+    "oracle": 0.10511890380642044
+   },
+   "payback": {
+    "rule": 5.000080536913026,
+    "monthly": 4.700364238786349,
+    "hourly": 4.700364238786349,
+    "oracle": 4.700364238786349
+   },
+   "ms": {
+    "rule": 0.03950000000008913,
+    "monthly": 0.6985999999999422,
+    "hourly": 10.924699999999802
+   }
+  },
+  {
+   "index": 14,
+   "place": "ungheni",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 6298,
+   "choice": {
+    "rule": {
+     "kwp": 5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 149289.54048444633,
+    "monthly": 277425.21580972127,
+    "hourly": 277425.21580972127,
+    "oracle": 277425.21580972127
+   },
+   "savings": {
+    "rule": 20634.8835640234,
+    "monthly": 38575.301670172135,
+    "hourly": 38575.301670172135,
+    "oracle": 38575.301670172135
+   },
+   "selfShare": {
+    "rule": 0.3135693537437673,
+    "monthly": 0.18351793487668813,
+    "hourly": 0.18351793487668813,
+    "oracle": 0.18351793487668813
+   },
+   "payback": {
+    "rule": 4.448600783899711,
+    "monthly": 4.491227112591815,
+    "hourly": 4.491227112591815,
+    "oracle": 4.491227112591815
+   },
+   "ms": {
+    "rule": 0.03899999999998727,
+    "monthly": 0.6890999999998257,
+    "hourly": 12.071999999999889
+   }
+  },
+  {
+   "index": 15,
+   "place": "soroca",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 1853,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 36460.278608280074,
+    "monthly": 236498.57250864164,
+    "hourly": 236498.57250864164,
+    "oracle": 236498.57250864164
+   },
+   "savings": {
+    "rule": 6145.989150932075,
+    "monthly": 35159.893130376964,
+    "hourly": 35159.893130376964,
+    "oracle": 35159.893130376964
+   },
+   "selfShare": {
+    "rule": 0.2950403871021162,
+    "monthly": 0.0611033768981039,
+    "hourly": 0.0611033768981039,
+    "oracle": 0.0611033768981039
+   },
+   "payback": {
+    "rule": 5.75842540989701,
+    "monthly": 4.954500154984784,
+    "hourly": 4.954500154984784,
+    "oracle": 4.954500154984784
+   },
+   "ms": {
+    "rule": 0.03899999999998727,
+    "monthly": 0.6947999999999865,
+    "hourly": 10.498399999999947
+   }
+  },
+  {
+   "index": 16,
+   "place": "soroca",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2234,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 57620.28822004113,
+    "monthly": 247571.39181506104,
+    "hourly": 247571.39181506104,
+    "oracle": 247571.39181506104
+   },
+   "savings": {
+    "rule": 8636.557899869498,
+    "monthly": 36083.94158801717,
+    "hourly": 36083.94158801717,
+    "oracle": 36083.94158801717
+   },
+   "selfShare": {
+    "rule": 0.3839545072273267,
+    "monthly": 0.09828821330979957,
+    "hourly": 0.09828821330979957,
+    "oracle": 0.09828821330979957
+   },
+   "payback": {
+    "rule": 5.0092683045836495,
+    "monthly": 4.820084716554469,
+    "hourly": 4.820084716554469,
+    "oracle": 4.820084716554469
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.6979000000001179,
+    "hourly": 10.935400000000072
+   }
+  },
+  {
+   "index": 17,
+   "place": "soroca",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 4589,
+   "choice": {
+    "rule": {
+     "kwp": 4,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 116176.49062053332,
+    "monthly": 261328.07522183878,
+    "hourly": 261328.07522183878,
+    "oracle": 261328.07522183878
+   },
+   "savings": {
+    "rule": 16422.08569139243,
+    "monthly": 37231.96376127778,
+    "hourly": 37231.96376127778,
+    "oracle": 37231.96376127778
+   },
+   "selfShare": {
+    "rule": 0.29833828467254037,
+    "monthly": 0.1444860250768404,
+    "hourly": 0.1444860250768404,
+    "oracle": 0.1444860250768404
+   },
+   "payback": {
+    "rule": 4.607680186703188,
+    "monthly": 4.662821317310204,
+    "hourly": 4.662821317310204,
+    "oracle": 4.662821317310204
+   },
+   "ms": {
+    "rule": 0.03899999999998727,
+    "monthly": 0.7020999999999731,
+    "hourly": 11.716599999999971
+   }
+  },
+  {
+   "index": 18,
+   "place": "orhei",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2172,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 50052.58735232565,
+    "monthly": 246169.74802354563,
+    "hourly": 246169.74802354563,
+    "oracle": 246169.74802354563
+   },
+   "savings": {
+    "rule": 8005.018440841131,
+    "monthly": 35966.97166844484,
+    "hourly": 35966.97166844484,
+    "oracle": 35966.97166844484
+   },
+   "selfShare": {
+    "rule": 0.2665834265325566,
+    "monthly": 0.06938649662210616,
+    "hourly": 0.06938649662210616,
+    "oracle": 0.06938649662210616
+   },
+   "payback": {
+    "rule": 5.432566647059014,
+    "monthly": 4.836699112071958,
+    "hourly": 4.836699112071958,
+    "oracle": 4.836699112071958
+   },
+   "ms": {
+    "rule": 0.038100000000213186,
+    "monthly": 0.6696999999999207,
+    "hourly": 10.60209999999961
+   }
+  },
+  {
+   "index": 19,
+   "place": "orhei",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2281,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 55930.00718784136,
+    "monthly": 253322.22660170248,
+    "hourly": 253322.22660170248,
+    "oracle": 253322.22660170248
+   },
+   "savings": {
+    "rule": 8495.500637255522,
+    "monthly": 36563.860014181584,
+    "hourly": 36563.860014181584,
+    "oracle": 36563.860014181584
+   },
+   "selfShare": {
+    "rule": 0.3857538435474818,
+    "monthly": 0.09839119183544336,
+    "hourly": 0.09839119183544336,
+    "oracle": 0.09839119183544336
+   },
+   "payback": {
+    "rule": 5.098072781774343,
+    "monthly": 4.753083437920381,
+    "hourly": 4.753083437920381,
+    "oracle": 4.753083437920381
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.6947000000000116,
+    "hourly": 10.860799999999927
+   }
+  },
+  {
+   "index": 20,
+   "place": "orhei",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5264,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 130042.18870577135,
+    "monthly": 268206.28661109623,
+    "hourly": 268206.28661109623,
+    "oracle": 268206.28661109623
+   },
+   "savings": {
+    "rule": 18303.929857266965,
+    "monthly": 37805.963972938596,
+    "hourly": 37805.963972938596,
+    "oracle": 37805.963972938596
+   },
+   "selfShare": {
+    "rule": 0.29818392660386006,
+    "monthly": 0.1587489572438416,
+    "hourly": 0.1587489572438416,
+    "oracle": 0.1587489572438416
+   },
+   "payback": {
+    "rule": 4.577693881479131,
+    "monthly": 4.587938842707771,
+    "hourly": 4.587938842707771,
+    "oracle": 4.587938842707771
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.6965000000000146,
+    "hourly": 11.774899999999889
+   }
+  },
+  {
+   "index": 21,
+   "place": "edinet",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2157,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 50472.73016064686,
+    "monthly": 237842.2268059173,
+    "hourly": 237842.2268059173,
+    "oracle": 237842.2268059173
+   },
+   "savings": {
+    "rule": 8040.0801810605135,
+    "monthly": 35272.02371308045,
+    "hourly": 35272.02371308045,
+    "oracle": 35272.02371308045
+   },
+   "selfShare": {
+    "rule": 0.270826085308859,
+    "monthly": 0.07165792327888454,
+    "hourly": 0.07165792327888454,
+    "oracle": 0.07165792327888454
+   },
+   "payback": {
+    "rule": 5.407226880524185,
+    "monthly": 4.937795038550926,
+    "hourly": 4.937795038550926,
+    "oracle": 4.937795038550926
+   },
+   "ms": {
+    "rule": 0.03820000000041546,
+    "monthly": 0.7101000000002387,
+    "hourly": 10.638200000000325
+   }
+  },
+  {
+   "index": 22,
+   "place": "edinet",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 3127,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 76928.18315818142,
+    "monthly": 256663.1858643279,
+    "hourly": 256663.1858643279,
+    "oracle": 256663.1858643279
+   },
+   "savings": {
+    "rule": 10972.564051859288,
+    "monthly": 36842.66960803796,
+    "hourly": 36842.66960803796,
+    "oracle": 36842.66960803796
+   },
+   "selfShare": {
+    "rule": 0.41994245161346744,
+    "monthly": 0.13513168835357792,
+    "hourly": 0.13513168835357792,
+    "oracle": 0.13513168835357792
+   },
+   "payback": {
+    "rule": 4.670735876979544,
+    "monthly": 4.714998728632022,
+    "hourly": 4.714998728632022,
+    "oracle": 4.714998728632022
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.7035000000000764,
+    "hourly": 11.324400000000423
+   }
+  },
+  {
+   "index": 23,
+   "place": "edinet",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 6475,
+   "choice": {
+    "rule": {
+     "kwp": 5.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 163661.77573808396,
+    "monthly": 273495.09859343315,
+    "hourly": 273495.09859343315,
+    "oracle": 273495.09859343315
+   },
+   "savings": {
+    "rule": 22558.999248672357,
+    "monthly": 38247.32569119532,
+    "hourly": 38247.32569119532,
+    "oracle": 38247.32569119532
+   },
+   "selfShare": {
+    "rule": 0.30380114363296906,
+    "monthly": 0.1918973861593864,
+    "hourly": 0.1918973861593864,
+    "oracle": 0.1918973861593864
+   },
+   "payback": {
+    "rule": 4.4287812564353946,
+    "monthly": 4.531958659336083,
+    "hourly": 4.531958659336083,
+    "oracle": 4.531958659336083
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.7019999999997708,
+    "hourly": 12.188599999999951
+   }
+  },
+  {
+   "index": 24,
+   "place": "briceni",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3391,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 80404.66288763624,
+    "monthly": 243556.03166390624,
+    "hourly": 243556.03166390624,
+    "oracle": 243556.03166390624
+   },
+   "savings": {
+    "rule": 11987.407598281541,
+    "monthly": 35748.85191917435,
+    "hourly": 35748.85191917435,
+    "oracle": 35748.85191917435
+   },
+   "selfShare": {
+    "rule": 0.2784650933024734,
+    "monthly": 0.10652527435002347,
+    "hourly": 0.10652527435002347,
+    "oracle": 0.10652527435002347
+   },
+   "payback": {
+    "rule": 4.973446546430262,
+    "monthly": 4.86798551503885,
+    "hourly": 4.86798551503885,
+    "oracle": 4.86798551503885
+   },
+   "ms": {
+    "rule": 0.039800000000013824,
+    "monthly": 0.6977000000001681,
+    "hourly": 11.239700000000084
+   }
+  },
+  {
+   "index": 25,
+   "place": "briceni",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2076,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 42297.573631769425,
+    "monthly": 239844.05193525538,
+    "hourly": 239844.05193525538,
+    "oracle": 239844.05193525538
+   },
+   "savings": {
+    "rule": 6633.122853196963,
+    "monthly": 35439.079940771066,
+    "hourly": 35439.079940771066,
+    "oracle": 35439.079940771066
+   },
+   "selfShare": {
+    "rule": 0.45259523829952125,
+    "monthly": 0.09387145073313645,
+    "hourly": 0.09387145073313645,
+    "oracle": 0.09387145073313645
+   },
+   "payback": {
+    "rule": 5.306875259357182,
+    "monthly": 4.91311294948473,
+    "hourly": 4.91311294948473,
+    "oracle": 4.91311294948473
+   },
+   "ms": {
+    "rule": 0.03919999999970969,
+    "monthly": 0.7046000000000276,
+    "hourly": 10.917199999999866
+   }
+  },
+  {
+   "index": 26,
+   "place": "briceni",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 4110,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 98394.31022110242,
+    "monthly": 251415.2369204472,
+    "hourly": 251415.2369204472,
+    "oracle": 251415.2369204472
+   },
+   "savings": {
+    "rule": 14213.403405825376,
+    "monthly": 36404.71799037215,
+    "hourly": 36404.71799037215,
+    "oracle": 36404.71799037215
+   },
+   "selfShare": {
+    "rule": 0.3050862238029347,
+    "monthly": 0.1333166375456998,
+    "hourly": 0.1333166375456998,
+    "oracle": 0.1333166375456998
+   },
+   "payback": {
+    "rule": 4.758632345945106,
+    "monthly": 4.775095990366918,
+    "hourly": 4.775095990366918,
+    "oracle": 4.775095990366918
+   },
+   "ms": {
+    "rule": 0.03919999999970969,
+    "monthly": 0.6975000000002183,
+    "hourly": 11.490999999999985
+   }
+  },
+  {
+   "index": 27,
+   "place": "ocnita",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2625,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 52358.0816605464,
+    "monthly": 239836.21772555646,
+    "hourly": 239836.21772555646,
+    "oracle": 239836.21772555646
+   },
+   "savings": {
+    "rule": 8197.416456256644,
+    "monthly": 35438.42616062811,
+    "hourly": 35438.42616062811,
+    "oracle": 35438.42616062811
+   },
+   "selfShare": {
+    "rule": 0.30977397988667005,
+    "monthly": 0.08457001650032771,
+    "hourly": 0.08457001650032771,
+    "oracle": 0.08457001650032771
+   },
+   "payback": {
+    "rule": 5.296329370181599,
+    "monthly": 4.9132090675806195,
+    "hourly": 4.9132090675806195,
+    "oracle": 4.9132090675806195
+   },
+   "ms": {
+    "rule": 0.038299999999708234,
+    "monthly": 0.6721999999999753,
+    "hourly": 10.836099999999988
+   }
+  },
+  {
+   "index": 28,
+   "place": "ocnita",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2430,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 58394.08706642542,
+    "monthly": 246669.63242197334,
+    "hourly": 246669.63242197334,
+    "oracle": 246669.63242197334
+   },
+   "savings": {
+    "rule": 8701.132929113463,
+    "monthly": 36008.688000535425,
+    "hourly": 36008.688000535425,
+    "oracle": 36008.688000535425
+   },
+   "selfShare": {
+    "rule": 0.4119959807131707,
+    "monthly": 0.10771530136256065,
+    "hourly": 0.10771530136256065,
+    "oracle": 0.10771530136256065
+   },
+   "payback": {
+    "rule": 4.969783029374176,
+    "monthly": 4.830760740424348,
+    "hourly": 4.830760740424348,
+    "oracle": 4.830760740424348
+   },
+   "ms": {
+    "rule": 0.0385999999998603,
+    "monthly": 0.7698999999997795,
+    "hourly": 11.183199999999943
+   }
+  },
+  {
+   "index": 29,
+   "place": "ocnita",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 5875,
+   "choice": {
+    "rule": {
+     "kwp": 5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 146952.68090619444,
+    "monthly": 267489.4160961282,
+    "hourly": 267489.4160961282,
+    "oracle": 267489.4160961282
+   },
+   "savings": {
+    "rule": 20439.868055393767,
+    "monthly": 37746.13972444752,
+    "hourly": 37746.13972444752,
+    "oracle": 37746.13972444752
+   },
+   "selfShare": {
+    "rule": 0.3054171081461082,
+    "monthly": 0.17823346033816806,
+    "hourly": 0.17823346033816806,
+    "oracle": 0.17823346033816806
+   },
+   "payback": {
+    "rule": 4.493477987528895,
+    "monthly": 4.595632093644623,
+    "hourly": 4.595632093644623,
+    "oracle": 4.595632093644623
+   },
+   "ms": {
+    "rule": 0.03900000000021464,
+    "monthly": 0.6934000000001106,
+    "hourly": 12.139900000000125
+   }
+  },
+  {
+   "index": 30,
+   "place": "donduseni",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2227,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 51708.73097112628,
+    "monthly": 242750.29572672345,
+    "hourly": 242750.29572672345,
+    "oracle": 242750.29572672345
+   },
+   "savings": {
+    "rule": 8143.226869447581,
+    "monthly": 35681.61167715329,
+    "hourly": 35681.61167715329,
+    "oracle": 35681.61167715329
+   },
+   "selfShare": {
+    "rule": 0.2736067026054508,
+    "monthly": 0.07238222288323122,
+    "hourly": 0.07238222288323122,
+    "oracle": 0.07238222288323122
+   },
+   "payback": {
+    "rule": 5.334014573772887,
+    "monthly": 4.877711177340461,
+    "hourly": 4.877711177340461,
+    "oracle": 4.877711177340461
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.6972000000000662,
+    "hourly": 10.73239999999987
+   }
+  },
+  {
+   "index": 31,
+   "place": "donduseni",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2213,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 58319.82224203727,
+    "monthly": 250379.95039301654,
+    "hourly": 250379.95039301654,
+    "oracle": 250379.95039301654
+   },
+   "savings": {
+    "rule": 8694.93538406791,
+    "monthly": 36318.321302011725,
+    "hourly": 36318.321302011725,
+    "oracle": 36318.321302011725
+   },
+   "selfShare": {
+    "rule": 0.3838626951670651,
+    "monthly": 0.09783082474524842,
+    "hourly": 0.09783082474524842,
+    "oracle": 0.09783082474524842
+   },
+   "payback": {
+    "rule": 4.97354124036447,
+    "monthly": 4.787131099395746,
+    "hourly": 4.787131099395746,
+    "oracle": 4.787131099395746
+   },
+   "ms": {
+    "rule": 0.03900000000021464,
+    "monthly": 0.7118000000000393,
+    "hourly": 10.939900000000307
+   }
+  },
+  {
+   "index": 32,
+   "place": "donduseni",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 3579,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 86010.92328062351,
+    "monthly": 255959.4484391301,
+    "hourly": 255959.4484391301,
+    "oracle": 255959.4484391301
+   },
+   "savings": {
+    "rule": 12455.2610081413,
+    "monthly": 36783.94134160985,
+    "hourly": 36783.94134160985,
+    "oracle": 36783.94134160985
+   },
+   "selfShare": {
+    "rule": 0.30563789618700365,
+    "monthly": 0.11644115910189115,
+    "hourly": 0.11644115910189115,
+    "oracle": 0.11644115910189115
+   },
+   "payback": {
+    "rule": 4.775621172657888,
+    "monthly": 4.722970576938714,
+    "hourly": 4.722970576938714,
+    "oracle": 4.722970576938714
+   },
+   "ms": {
+    "rule": 0.03910000000041691,
+    "monthly": 0.6920999999997548,
+    "hourly": 11.33239999999978
+   }
+  },
+  {
+   "index": 33,
+   "place": "drochia",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2745,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 68023.5035528381,
+    "monthly": 249998.79901454912,
+    "hourly": 249998.79901454912,
+    "oracle": 249998.79901454912
+   },
+   "savings": {
+    "rule": 10229.451098654372,
+    "monthly": 36286.51347297978,
+    "hourly": 36286.51347297978,
+    "oracle": 36286.51347297978
+   },
+   "selfShare": {
+    "rule": 0.2700919051865819,
+    "monthly": 0.08629432333945122,
+    "hourly": 0.08629432333945122,
+    "oracle": 0.08629432333945122
+   },
+   "payback": {
+    "rule": 5.0313097770741395,
+    "monthly": 4.791577081392304,
+    "hourly": 4.791577081392304,
+    "oracle": 4.791577081392304
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.7004000000001724,
+    "hourly": 10.998800000000301
+   }
+  },
+  {
+   "index": 34,
+   "place": "drochia",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 1863,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 43027.09240856283,
+    "monthly": 249030.25286076523,
+    "hourly": 249030.25286076523,
+    "oracle": 249030.25286076523
+   },
+   "savings": {
+    "rule": 6694.00262390944,
+    "monthly": 36205.68639951363,
+    "hourly": 36205.68639951363,
+    "oracle": 36205.68639951363
+   },
+   "selfShare": {
+    "rule": 0.4172826439379294,
+    "monthly": 0.08308661712918533,
+    "hourly": 0.08308661712918533,
+    "oracle": 0.08308661712918533
+   },
+   "payback": {
+    "rule": 5.255308983489679,
+    "monthly": 4.802911647637012,
+    "hourly": 4.802911647637012,
+    "oracle": 4.802911647637012
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.4272999999998319,
+    "hourly": 10.776200000000244
+   }
+  },
+  {
+   "index": 35,
+   "place": "drochia",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 5511,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 137108.786249978,
+    "monthly": 274622.392083758,
+    "hourly": 274622.392083758,
+    "oracle": 274622.392083758
+   },
+   "savings": {
+    "rule": 18893.65126251943,
+    "monthly": 38341.400540808245,
+    "hourly": 38341.400540808245,
+    "oracle": 38341.400540808245
+   },
+   "selfShare": {
+    "rule": 0.31248005705165016,
+    "monthly": 0.16784464708855454,
+    "hourly": 0.16784464708855454,
+    "oracle": 0.16784464708855454
+   },
+   "payback": {
+    "rule": 4.426764368890538,
+    "monthly": 4.5202009109342915,
+    "hourly": 4.5202009109342915,
+    "oracle": 4.5202009109342915
+   },
+   "ms": {
+    "rule": 0.04030000000011569,
+    "monthly": 0.4236000000000786,
+    "hourly": 11.94990000000007
+   }
+  },
+  {
+   "index": 36,
+   "place": "riscani",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2368,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 52991.130080471674,
+    "monthly": 246088.18672995962,
+    "hourly": 246088.18672995962,
+    "oracle": 246088.18672995962
+   },
+   "savings": {
+    "rule": 8250.245586747771,
+    "monthly": 35960.16521875433,
+    "hourly": 35960.16521875433,
+    "oracle": 35960.16521875433
+   },
+   "selfShare": {
+    "rule": 0.2871891933481394,
+    "monthly": 0.07671213829798101,
+    "hourly": 0.07671213829798101,
+    "oracle": 0.07671213829798101
+   },
+   "payback": {
+    "rule": 5.26009228501623,
+    "monthly": 4.8376693899651055,
+    "hourly": 4.8376693899651055,
+    "oracle": 4.8376693899651055
+   },
+   "ms": {
+    "rule": 0.038100000000213186,
+    "monthly": 0.4143000000003667,
+    "hourly": 10.614599999999882
+   }
+  },
+  {
+   "index": 37,
+   "place": "riscani",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 1628,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 40969.80418929447,
+    "monthly": 245161.46334275012,
+    "hourly": 245161.46334275012,
+    "oracle": 245161.46334275012
+   },
+   "savings": {
+    "rule": 6522.317892737662,
+    "monthly": 35882.82833707023,
+    "hourly": 35882.82833707023,
+    "oracle": 35882.82833707023
+   },
+   "selfShare": {
+    "rule": 0.3759334526825451,
+    "monthly": 0.07363569789641616,
+    "hourly": 0.07363569789641616,
+    "oracle": 0.07363569789641616
+   },
+   "payback": {
+    "rule": 5.403335029058024,
+    "monthly": 4.848721091788166,
+    "hourly": 4.848721091788166,
+    "oracle": 4.848721091788166
+   },
+   "ms": {
+    "rule": 0.03839999999945576,
+    "monthly": 0.4139000000004671,
+    "hourly": 10.762899999999718
+   }
+  },
+  {
+   "index": 38,
+   "place": "riscani",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 3854,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 88195.60499798715,
+    "monthly": 260206.55178661257,
+    "hourly": 260206.55178661257,
+    "oracle": 260206.55178661257
+   },
+   "savings": {
+    "rule": 12637.576976233931,
+    "monthly": 37138.3704340637,
+    "hourly": 37138.3704340637,
+    "oracle": 37138.3704340637
+   },
+   "selfShare": {
+    "rule": 0.3219578186643679,
+    "monthly": 0.12358082561495203,
+    "hourly": 0.12358082561495203,
+    "oracle": 0.12358082561495203
+   },
+   "payback": {
+    "rule": 4.702686048066993,
+    "monthly": 4.675261104273027,
+    "hourly": 4.675261104273027,
+    "oracle": 4.675261104273027
+   },
+   "ms": {
+    "rule": 0.04150000000026921,
+    "monthly": 0.43990000000030705,
+    "hourly": 11.397299999999632
+   }
+  },
+  {
+   "index": 39,
+   "place": "glodeni",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3418,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 84713.29092555043,
+    "monthly": 256392.66366660837,
+    "hourly": 256392.66366660837,
+    "oracle": 256392.66366660837
+   },
+   "savings": {
+    "rule": 12346.97104665027,
+    "monthly": 36820.09400081069,
+    "hourly": 36820.09400081069,
+    "oracle": 36820.09400081069
+   },
+   "selfShare": {
+    "rule": 0.2761591211245619,
+    "monthly": 0.10442070155403486,
+    "hourly": 0.10442070155403486,
+    "oracle": 0.10442070155403486
+   },
+   "payback": {
+    "rule": 4.820011667385728,
+    "monthly": 4.718060017335199,
+    "hourly": 4.718060017335199,
+    "oracle": 4.718060017335199
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.423200000000179,
+    "hourly": 11.233100000000377
+   }
+  },
+  {
+   "index": 40,
+   "place": "glodeni",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 1986,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 43979.76217230739,
+    "monthly": 251407.2181743529,
+    "hourly": 251407.2181743529,
+    "oracle": 251407.2181743529
+   },
+   "savings": {
+    "rule": 6773.504781532321,
+    "monthly": 36404.048810305576,
+    "hourly": 36404.048810305576,
+    "oracle": 36404.048810305576
+   },
+   "selfShare": {
+    "rule": 0.4345770860659298,
+    "monthly": 0.08794397230695387,
+    "hourly": 0.08794397230695387,
+    "oracle": 0.08794397230695387
+   },
+   "payback": {
+    "rule": 5.189438373664464,
+    "monthly": 4.7751889774254375,
+    "hourly": 4.7751889774254375,
+    "oracle": 4.7751889774254375
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.42479999999977736,
+    "hourly": 10.787400000000162
+   }
+  },
+  {
+   "index": 41,
+   "place": "glodeni",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 4694,
+   "choice": {
+    "rule": {
+     "kwp": 4,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 119663.82385855018,
+    "monthly": 268921.65258599987,
+    "hourly": 268921.65258599987,
+    "oracle": 268921.65258599987
+   },
+   "savings": {
+    "rule": 16713.110480173975,
+    "monthly": 37865.662664614596,
+    "hourly": 37865.662664614596,
+    "oracle": 37865.662664614596
+   },
+   "selfShare": {
+    "rule": 0.30095889694397965,
+    "monthly": 0.14582858746616917,
+    "hourly": 0.14582858746616917,
+    "oracle": 0.14582858746616917
+   },
+   "payback": {
+    "rule": 4.522855931584673,
+    "monthly": 4.580287093580223,
+    "hourly": 4.580287093580223,
+    "oracle": 4.580287093580223
+   },
+   "ms": {
+    "rule": 0.03819999999996071,
+    "monthly": 0.4147999999995591,
+    "hourly": 11.724599999999555
+   }
+  },
+  {
+   "index": 42,
+   "place": "falesti",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3690,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 87669.28697151317,
+    "monthly": 263049.22075062303,
+    "hourly": 263049.22075062303,
+    "oracle": 263049.22075062303
+   },
+   "savings": {
+    "rule": 12593.654706111673,
+    "monthly": 37375.596726580974,
+    "hourly": 37375.596726580974,
+    "oracle": 37375.596726580974
+   },
+   "selfShare": {
+    "rule": 0.2912938740703963,
+    "monthly": 0.11090158770020597,
+    "hourly": 0.11090158770020597,
+    "oracle": 0.11090158770020597
+   },
+   "payback": {
+    "rule": 4.720054754208047,
+    "monthly": 4.643857464354435,
+    "hourly": 4.643857464354435,
+    "oracle": 4.643857464354435
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.4236000000000786,
+    "hourly": 11.362299999999777
+   }
+  },
+  {
+   "index": 43,
+   "place": "falesti",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2706,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 77315.57735792644,
+    "monthly": 264511.58855828235,
+    "hourly": 264511.58855828235,
+    "oracle": 264511.58855828235
+   },
+   "savings": {
+    "rule": 11004.892856553644,
+    "monthly": 37497.6341842307,
+    "hourly": 37497.6341842307,
+    "oracle": 37497.6341842307
+   },
+   "selfShare": {
+    "rule": 0.3712657194400604,
+    "monthly": 0.11568399253123161,
+    "hourly": 0.11568399253123161,
+    "oracle": 0.11568399253123161
+   },
+   "payback": {
+    "rule": 4.656213278056237,
+    "monthly": 4.627864366196997,
+    "hourly": 4.627864366196997,
+    "oracle": 4.627864366196997
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.42519999999967695,
+    "hourly": 11.090500000000247
+   }
+  },
+  {
+   "index": 44,
+   "place": "falesti",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 5152,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 137604.2339382101,
+    "monthly": 277277.41272200743,
+    "hourly": 277277.41272200743,
+    "oracle": 277277.41272200743
+   },
+   "savings": {
+    "rule": 18934.997342454724,
+    "monthly": 38562.96721302469,
+    "hourly": 38562.96721302469,
+    "oracle": 38562.96721302469
+   },
+   "selfShare": {
+    "rule": 0.2951704635471761,
+    "monthly": 0.15743227147499833,
+    "hourly": 0.15743227147499833,
+    "oracle": 0.15743227147499833
+   },
+   "payback": {
+    "rule": 4.416550953509701,
+    "monthly": 4.492745828668293,
+    "hourly": 4.492745828668293,
+    "oracle": 4.492745828668293
+   },
+   "ms": {
+    "rule": 0.03809999999975844,
+    "monthly": 0.42810000000008586,
+    "hourly": 11.809199999999691
+   }
+  },
+  {
+   "index": 45,
+   "place": "singerei",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3256,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 72513.0911252177,
+    "monthly": 260424.78193097905,
+    "hourly": 260424.78193097905,
+    "oracle": 260424.78193097905
+   },
+   "savings": {
+    "rule": 10604.11597459007,
+    "monthly": 37156.58216702276,
+    "hourly": 37156.58216702276,
+    "oracle": 37156.58216702276
+   },
+   "selfShare": {
+    "rule": 0.305437765482666,
+    "monthly": 0.09968616178350234,
+    "hourly": 0.09968616178350234,
+    "oracle": 0.09968616178350234
+   },
+   "payback": {
+    "rule": 4.84281016306525,
+    "monthly": 4.672835382058881,
+    "hourly": 4.672835382058881,
+    "oracle": 4.672835382058881
+   },
+   "ms": {
+    "rule": 0.039099999999962165,
+    "monthly": 0.4236000000000786,
+    "hourly": 11.155999999999949
+   }
+  },
+  {
+   "index": 46,
+   "place": "singerei",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2979,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 79723.004481839,
+    "monthly": 268290.7460560319,
+    "hourly": 268290.7460560319,
+    "oracle": 268290.7460560319
+   },
+   "savings": {
+    "rule": 11205.797365077768,
+    "monthly": 37813.01227903537,
+    "hourly": 37813.01227903537,
+    "oracle": 37813.01227903537
+   },
+   "selfShare": {
+    "rule": 0.3995820199218471,
+    "monthly": 0.12536383956440855,
+    "hourly": 0.12536383956440855,
+    "oracle": 0.12536383956440855
+   },
+   "payback": {
+    "rule": 4.567929081641224,
+    "monthly": 4.587034125252872,
+    "hourly": 4.587034125252872,
+    "oracle": 4.587034125252872
+   },
+   "ms": {
+    "rule": 0.03819999999996071,
+    "monthly": 0.41519999999945867,
+    "hourly": 10.997299999999996
+   }
+  },
+  {
+   "index": 47,
+   "place": "singerei",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 4277,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 106144.81360304344,
+    "monthly": 270588.0511425014,
+    "hourly": 270588.0511425014,
+    "oracle": 270588.0511425014
+   },
+   "savings": {
+    "rule": 14860.19809269124,
+    "monthly": 38004.72688785686,
+    "hourly": 38004.72688785686,
+    "oracle": 38004.72688785686
+   },
+   "selfShare": {
+    "rule": 0.3070511500701732,
+    "monthly": 0.13286316944145404,
+    "hourly": 0.13286316944145404,
+    "oracle": 0.13286316944145404
+   },
+   "payback": {
+    "rule": 4.539700158914632,
+    "monthly": 4.562560363636445,
+    "hourly": 4.562560363636445,
+    "oracle": 4.562560363636445
+   },
+   "ms": {
+    "rule": 0.03819999999996071,
+    "monthly": 0.5177000000003318,
+    "hourly": 11.38299999999981
+   }
+  },
+  {
+   "index": 48,
+   "place": "floresti",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3974,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 101091.14236634003,
+    "monthly": 261675.15131003785,
+    "hourly": 261675.15131003785,
+    "oracle": 261675.15131003785
+   },
+   "savings": {
+    "rule": 14438.45933018934,
+    "monthly": 37260.92794059915,
+    "hourly": 37260.92794059915,
+    "oracle": 37260.92794059915
+   },
+   "selfShare": {
+    "rule": 0.27608868458171815,
+    "monthly": 0.11837539689888943,
+    "hourly": 0.11837539689888943,
+    "oracle": 0.11837539689888943
+   },
+   "payback": {
+    "rule": 4.680123184017577,
+    "monthly": 4.658984855084262,
+    "hourly": 4.658984855084262,
+    "oracle": 4.658984855084262
+   },
+   "ms": {
+    "rule": 0.03930000000036671,
+    "monthly": 0.4227000000000771,
+    "hourly": 12.807400000000598
+   }
+  },
+  {
+   "index": 49,
+   "place": "floresti",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 3341,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 94801.154438172,
+    "monthly": 268476.1551591239,
+    "hourly": 268476.1551591239,
+    "oracle": 268476.1551591239
+   },
+   "savings": {
+    "rule": 13188.823014226287,
+    "monthly": 37828.48503181888,
+    "hourly": 37828.48503181888,
+    "oracle": 37828.48503181888
+   },
+   "selfShare": {
+    "rule": 0.3831586785228779,
+    "monthly": 0.140799116331937,
+    "hourly": 0.140799116331937,
+    "oracle": 0.140799116331937
+   },
+   "payback": {
+    "rule": 4.49498461310345,
+    "monthly": 4.58504928678727,
+    "hourly": 4.58504928678727,
+    "oracle": 4.58504928678727
+   },
+   "ms": {
+    "rule": 0.03900000000066939,
+    "monthly": 0.42929999999978463,
+    "hourly": 11.389599999999518
+   }
+  },
+  {
+   "index": 50,
+   "place": "floresti",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 4733,
+   "choice": {
+    "rule": {
+     "kwp": 4,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 120461.41815004738,
+    "monthly": 270297.79636873555,
+    "hourly": 270297.79636873555,
+    "oracle": 270297.79636873555
+   },
+   "savings": {
+    "rule": 16779.67128591686,
+    "monthly": 37980.50455851156,
+    "hourly": 37980.50455851156,
+    "oracle": 37980.50455851156
+   },
+   "selfShare": {
+    "rule": 0.3036043551953954,
+    "monthly": 0.14680528428867615,
+    "hourly": 0.14680528428867615,
+    "oracle": 0.14680528428867615
+   },
+   "payback": {
+    "rule": 4.5038878947415615,
+    "monthly": 4.56563825377119,
+    "hourly": 4.56563825377119,
+    "oracle": 4.56563825377119
+   },
+   "ms": {
+    "rule": 0.040600000000267755,
+    "monthly": 0.4236000000000786,
+    "hourly": 11.771699999999328
+   }
+  },
+  {
+   "index": 51,
+   "place": "rezina",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3329,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 80229.10473400989,
+    "monthly": 251816.7602431538,
+    "hourly": 251816.7602431538,
+    "oracle": 251816.7602431538
+   },
+   "savings": {
+    "rule": 11972.756926524391,
+    "monthly": 36438.225898050056,
+    "hourly": 36438.225898050056,
+    "oracle": 36438.225898050056
+   },
+   "selfShare": {
+    "rule": 0.27064699787861224,
+    "monthly": 0.10113862601266929,
+    "hourly": 0.10113862601266929,
+    "oracle": 0.10113862601266929
+   },
+   "payback": {
+    "rule": 4.9799035990700204,
+    "monthly": 4.770444419717002,
+    "hourly": 4.770444419717002,
+    "oracle": 4.770444419717002
+   },
+   "ms": {
+    "rule": 0.03930000000036671,
+    "monthly": 0.426499999999578,
+    "hourly": 11.223899999999958
+   }
+  },
+  {
+   "index": 52,
+   "place": "rezina",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 1692,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 38742.16704571488,
+    "monthly": 245454.19451607135,
+    "hourly": 245454.19451607135,
+    "oracle": 245454.19451607135
+   },
+   "savings": {
+    "rule": 6336.417210197544,
+    "monthly": 35907.25732680853,
+    "hourly": 35907.25732680853,
+    "oracle": 35907.25732680853
+   },
+   "selfShare": {
+    "rule": 0.384610535629683,
+    "monthly": 0.0752081865928428,
+    "hourly": 0.0752081865928428,
+    "oracle": 0.0752081865928428
+   },
+   "payback": {
+    "rule": 5.573174697457042,
+    "monthly": 4.845224710793962,
+    "hourly": 4.845224710793962,
+    "oracle": 4.845224710793962
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.42329999999947177,
+    "hourly": 10.76550000000043
+   }
+  },
+  {
+   "index": 53,
+   "place": "rezina",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 4800,
+   "choice": {
+    "rule": {
+     "kwp": 4,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 114045.81135181879,
+    "monthly": 263313.1758952694,
+    "hourly": 263313.1758952694,
+    "oracle": 263313.1758952694
+   },
+   "savings": {
+    "rule": 16244.276333405327,
+    "monthly": 37397.62430036747,
+    "hourly": 37397.62430036747,
+    "oracle": 37397.62430036747
+   },
+   "selfShare": {
+    "rule": 0.3049055815357982,
+    "monthly": 0.14799191168377532,
+    "hourly": 0.14799191168377532,
+    "oracle": 0.14799191168377532
+   },
+   "payback": {
+    "rule": 4.66107210350374,
+    "monthly": 4.6409626525495336,
+    "hourly": 4.6409626525495336,
+    "oracle": 4.6409626525495336
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.4286000000001877,
+    "hourly": 11.772700000000441
+   }
+  },
+  {
+   "index": 54,
+   "place": "soldanesti",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2512,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 50483.80904492708,
+    "monthly": 243551.30296887644,
+    "hourly": 243551.30296887644,
+    "oracle": 243551.30296887644
+   },
+   "savings": {
+    "rule": 8041.004735652095,
+    "monthly": 35748.45730031279,
+    "hourly": 35748.45730031279,
+    "oracle": 35748.45730031279
+   },
+   "selfShare": {
+    "rule": 0.2986345188719086,
+    "monthly": 0.0794922833172781,
+    "hourly": 0.0794922833172781,
+    "oracle": 0.0794922833172781
+   },
+   "payback": {
+    "rule": 5.406561842329089,
+    "monthly": 4.868042480927316,
+    "hourly": 4.868042480927316,
+    "oracle": 4.868042480927316
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.42450000000008004,
+    "hourly": 10.873499999999694
+   }
+  },
+  {
+   "index": 55,
+   "place": "soldanesti",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2636,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 57049.16380107823,
+    "monthly": 251837.40052845905,
+    "hourly": 251837.40052845905,
+    "oracle": 251837.40052845905
+   },
+   "savings": {
+    "rule": 8588.896448539088,
+    "monthly": 36439.94837028353,
+    "hourly": 36439.94837028353,
+    "oracle": 36439.94837028353
+   },
+   "selfShare": {
+    "rule": 0.43334160569774816,
+    "monthly": 0.11349489566235432,
+    "hourly": 0.11349489566235432,
+    "oracle": 0.11349489566235432
+   },
+   "payback": {
+    "rule": 5.038931219426724,
+    "monthly": 4.770205548298884,
+    "hourly": 4.770205548298884,
+    "oracle": 4.770205548298884
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.43099999999958527,
+    "hourly": 11.078499999999622
+   }
+  },
+  {
+   "index": 56,
+   "place": "soldanesti",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5398,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 128214.73100546682,
+    "monthly": 263883.29128910915,
+    "hourly": 263883.29128910915,
+    "oracle": 263883.29128910915
+   },
+   "savings": {
+    "rule": 18151.424933034155,
+    "monthly": 37445.20154657514,
+    "hourly": 37445.20154657514,
+    "oracle": 37445.20154657514
+   },
+   "selfShare": {
+    "rule": 0.3050995818853743,
+    "monthly": 0.16292609665175475,
+    "hourly": 0.16292609665175475,
+    "oracle": 0.16292609665175475
+   },
+   "payback": {
+    "rule": 4.618395581518839,
+    "monthly": 4.634722330261677,
+    "hourly": 4.634722330261677,
+    "oracle": 4.634722330261677
+   },
+   "ms": {
+    "rule": 0.03949999999986176,
+    "monthly": 0.4236000000000786,
+    "hourly": 11.996000000000095
+   }
+  },
+  {
+   "index": 57,
+   "place": "telenesti",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3723,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 82397.04651236636,
+    "monthly": 255454.23704752405,
+    "hourly": 255454.23704752405,
+    "oracle": 255454.23704752405
+   },
+   "savings": {
+    "rule": 12153.675913921095,
+    "monthly": 36741.78046150543,
+    "hourly": 36741.78046150543,
+    "oracle": 36741.78046150543
+   },
+   "selfShare": {
+    "rule": 0.29487459311083974,
+    "monthly": 0.11122554673032088,
+    "hourly": 0.11122554673032088,
+    "oracle": 0.11122554673032088
+   },
+   "payback": {
+    "rule": 4.901311295421026,
+    "monthly": 4.728710013619524,
+    "hourly": 4.728710013619524,
+    "oracle": 4.728710013619524
+   },
+   "ms": {
+    "rule": 0.03900000000066939,
+    "monthly": 0.42630000000008295,
+    "hourly": 12.140800000000127
+   }
+  },
+  {
+   "index": 58,
+   "place": "telenesti",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2069,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 41299.543023147446,
+    "monthly": 250244.89215239827,
+    "hourly": 250244.89215239827,
+    "oracle": 250244.89215239827
+   },
+   "savings": {
+    "rule": 6549.835244228198,
+    "monthly": 36307.050427315655,
+    "hourly": 36307.050427315655,
+    "oracle": 36307.050427315655
+   },
+   "selfShare": {
+    "rule": 0.4484636526453498,
+    "monthly": 0.09005107737290909,
+    "hourly": 0.09005107737290909,
+    "oracle": 0.09005107737290909
+   },
+   "payback": {
+    "rule": 5.379058929846151,
+    "monthly": 4.788705566769238,
+    "hourly": 4.788705566769238,
+    "oracle": 4.788705566769238
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.4242999999996755,
+    "hourly": 12.957300000000032
+   }
+  },
+  {
+   "index": 59,
+   "place": "telenesti",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 6624,
+   "choice": {
+    "rule": {
+     "kwp": 5.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 161610.27076607122,
+    "monthly": 275268.6780635748,
+    "hourly": 275268.6780635748,
+    "oracle": 275268.6780635748
+   },
+   "savings": {
+    "rule": 22387.797140810755,
+    "monthly": 38395.33437159857,
+    "hourly": 38395.33437159857,
+    "oracle": 38395.33437159857
+   },
+   "selfShare": {
+    "rule": 0.30426692632288,
+    "monthly": 0.19176547690874254,
+    "hourly": 0.19176547690874254,
+    "oracle": 0.19176547690874254
+   },
+   "payback": {
+    "rule": 4.464582240971199,
+    "monthly": 4.513487275271154,
+    "hourly": 4.513487275271154,
+    "oracle": 4.513487275271154
+   },
+   "ms": {
+    "rule": 0.03980000000046857,
+    "monthly": 0.4224000000003798,
+    "hourly": 14.1225000000004
+   }
+  },
+  {
+   "index": 60,
+   "place": "calarasi",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 1847,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 35877.37166808547,
+    "monthly": 244996.24230019256,
+    "hourly": 244996.24230019256,
+    "oracle": 244996.24230019256
+   },
+   "savings": {
+    "rule": 6097.344425128384,
+    "monthly": 35869.040317477375,
+    "hourly": 35869.040317477375,
+    "oracle": 35869.040317477375
+   },
+   "selfShare": {
+    "rule": 0.291488720095452,
+    "monthly": 0.05985337458062397,
+    "hourly": 0.05985337458062397,
+    "oracle": 0.05985337458062397
+   },
+   "payback": {
+    "rule": 5.807712307854429,
+    "monthly": 4.8506966975229355,
+    "hourly": 4.8506966975229355,
+    "oracle": 4.8506966975229355
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.4238999999997759,
+    "hourly": 12.328099999999722
+   }
+  },
+  {
+   "index": 61,
+   "place": "calarasi",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2338,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 56594.062406625104,
+    "monthly": 255095.75145931268,
+    "hourly": 255095.75145931268,
+    "oracle": 255095.75145931268
+   },
+   "savings": {
+    "rule": 8550.917345839334,
+    "monthly": 36711.86413706212,
+    "hourly": 36711.86413706212,
+    "oracle": 36711.86413706212
+   },
+   "selfShare": {
+    "rule": 0.39352738635810125,
+    "monthly": 0.10069666983804963,
+    "hourly": 0.10069666983804963,
+    "oracle": 0.10069666983804963
+   },
+   "payback": {
+    "rule": 5.062817066717827,
+    "monthly": 4.732790955250971,
+    "hourly": 4.732790955250971,
+    "oracle": 4.732790955250971
+   },
+   "ms": {
+    "rule": 0.03840000000036525,
+    "monthly": 0.4138999999995576,
+    "hourly": 12.888600000000224
+   }
+  },
+  {
+   "index": 62,
+   "place": "calarasi",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 4711,
+   "choice": {
+    "rule": {
+     "kwp": 4,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 114887.1253387125,
+    "monthly": 265665.67182679434,
+    "hourly": 265665.67182679434,
+    "oracle": 265665.67182679434
+   },
+   "savings": {
+    "rule": 16314.485633355664,
+    "monthly": 37593.9446933021,
+    "hourly": 37593.9446933021,
+    "oracle": 37593.9446933021
+   },
+   "selfShare": {
+    "rule": 0.2981399242560834,
+    "monthly": 0.1434423490205489,
+    "hourly": 0.1434423490205489,
+    "oracle": 0.1434423490205489
+   },
+   "payback": {
+    "rule": 4.639844352567059,
+    "monthly": 4.615319532399081,
+    "hourly": 4.615319532399081,
+    "oracle": 4.615319532399081
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.42439999999987776,
+    "hourly": 13.656199999999444
+   }
+  },
+  {
+   "index": 63,
+   "place": "nisporeni",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3408,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 81710.28078297553,
+    "monthly": 255451.84207606746,
+    "hourly": 255451.84207606746,
+    "oracle": 255451.84207606746
+   },
+   "savings": {
+    "rule": 12096.36396874776,
+    "monthly": 36741.580596446736,
+    "hourly": 36741.580596446736,
+    "oracle": 36741.580596446736
+   },
+   "selfShare": {
+    "rule": 0.2774560083314652,
+    "monthly": 0.10382254204747561,
+    "hourly": 0.10382254204747561,
+    "oracle": 0.10382254204747561
+   },
+   "payback": {
+    "rule": 4.925940877421037,
+    "monthly": 4.728737254479662,
+    "hourly": 4.728737254479662,
+    "oracle": 4.728737254479662
+   },
+   "ms": {
+    "rule": 0.038800000000264845,
+    "monthly": 0.42299999999977445,
+    "hourly": 13.256900000000314
+   }
+  },
+  {
+   "index": 64,
+   "place": "nisporeni",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 1531,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 38181.203484189595,
+    "monthly": 246641.56596956003,
+    "hourly": 246641.56596956003,
+    "oracle": 246641.56596956003
+   },
+   "savings": {
+    "rule": 6289.603702320712,
+    "monthly": 36006.345800112365,
+    "hourly": 36006.345800112365,
+    "oracle": 36006.345800112365
+   },
+   "selfShare": {
+    "rule": 0.3555252666873284,
+    "monthly": 0.06815928290362813,
+    "hourly": 0.06815928290362813,
+    "oracle": 0.06815928290362813
+   },
+   "payback": {
+    "rule": 5.6176163319877075,
+    "monthly": 4.831093773153676,
+    "hourly": 4.831093773153676,
+    "oracle": 4.831093773153676
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.4234999999998763,
+    "hourly": 12.639599999999518
+   }
+  },
+  {
+   "index": 65,
+   "place": "nisporeni",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 6199,
+   "choice": {
+    "rule": {
+     "kwp": 5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 147748.9970042941,
+    "monthly": 274583.5071755825,
+    "hourly": 274583.5071755825,
+    "oracle": 274583.5071755825
+   },
+   "savings": {
+    "rule": 20506.322193394237,
+    "monthly": 38338.1555190635,
+    "hourly": 38338.1555190635,
+    "oracle": 38338.1555190635
+   },
+   "selfShare": {
+    "rule": 0.31099453055267323,
+    "monthly": 0.18126591862828076,
+    "hourly": 0.18126591862828076,
+    "oracle": 0.18126591862828076
+   },
+   "payback": {
+    "rule": 4.478085263228918,
+    "monthly": 4.5206054783762095,
+    "hourly": 4.5206054783762095,
+    "oracle": 4.5206054783762095
+   },
+   "ms": {
+    "rule": 0.03889999999955762,
+    "monthly": 0.42110000000047876,
+    "hourly": 14.014400000000023
+   }
+  },
+  {
+   "index": 66,
+   "place": "hincesti",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2647,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 54079.06393097893,
+    "monthly": 258587.1467177698,
+    "hourly": 258587.1467177698,
+    "oracle": 258587.1467177698
+   },
+   "savings": {
+    "rule": 8341.035797330635,
+    "monthly": 37003.22790940502,
+    "hourly": 37003.22790940502,
+    "oracle": 37003.22790940502
+   },
+   "selfShare": {
+    "rule": 0.30482828087036057,
+    "monthly": 0.08123815132801514,
+    "hourly": 0.08123815132801514,
+    "oracle": 0.08123815132801514
+   },
+   "payback": {
+    "rule": 5.198945449545179,
+    "monthly": 4.693339630891531,
+    "hourly": 4.693339630891531,
+    "oracle": 4.693339630891531
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.42590000000018335,
+    "hourly": 12.886700000000019
+   }
+  },
+  {
+   "index": 67,
+   "place": "hincesti",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2006,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 42692.21740200806,
+    "monthly": 259823.7856237042,
+    "hourly": 259823.7856237042,
+    "oracle": 259823.7856237042
+   },
+   "savings": {
+    "rule": 6666.056648747559,
+    "monthly": 37106.42784810754,
+    "hourly": 37106.42784810754,
+    "oracle": 37106.42784810754
+   },
+   "selfShare": {
+    "rule": 0.4348941652817485,
+    "monthly": 0.08614557960283058,
+    "hourly": 0.08614557960283058,
+    "oracle": 0.08614557960283058
+   },
+   "payback": {
+    "rule": 5.278856521263394,
+    "monthly": 4.679521738149493,
+    "hourly": 4.679521738149493,
+    "oracle": 4.679521738149493
+   },
+   "ms": {
+    "rule": 0.03899999999975989,
+    "monthly": 0.4230999999999767,
+    "hourly": 12.760599999999613
+   }
+  },
+  {
+   "index": 68,
+   "place": "hincesti",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 6425,
+   "choice": {
+    "rule": {
+     "kwp": 5.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 166872.19309633633,
+    "monthly": 284721.4590717063,
+    "hourly": 284721.4590717063,
+    "oracle": 284721.4590717063
+   },
+   "savings": {
+    "rule": 22826.914864937724,
+    "monthly": 39184.18746034269,
+    "hourly": 39184.18746034269,
+    "oracle": 39184.18746034269
+   },
+   "selfShare": {
+    "rule": 0.2952370388109647,
+    "monthly": 0.18494850911552865,
+    "hourly": 0.18494850911552865,
+    "oracle": 0.18494850911552865
+   },
+   "payback": {
+    "rule": 4.373881451991602,
+    "monthly": 4.417497979543978,
+    "hourly": 4.417497979543978,
+    "oracle": 4.417497979543978
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.42299999999977445,
+    "hourly": 13.9979000000003
+   }
+  },
+  {
+   "index": 69,
+   "place": "straseni",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2287,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 52013.586361993555,
+    "monthly": 254052.4771982801,
+    "hourly": 254052.4771982801,
+    "oracle": 254052.4771982801
+   },
+   "savings": {
+    "rule": 8168.667648885832,
+    "monthly": 36624.80085668835,
+    "hourly": 36624.80085668835,
+    "oracle": 36624.80085668835
+   },
+   "selfShare": {
+    "rule": 0.27305644434813725,
+    "monthly": 0.0715025450320436,
+    "hourly": 0.0715025450320436,
+    "oracle": 0.0715025450320436
+   },
+   "payback": {
+    "rule": 5.316256600674702,
+    "monthly": 4.744707173090326,
+    "hourly": 4.744707173090326,
+    "oracle": 4.744707173090326
+   },
+   "ms": {
+    "rule": 0.038200000000870205,
+    "monthly": 0.41489999999976135,
+    "hourly": 12.600099999999657
+   }
+  },
+  {
+   "index": 70,
+   "place": "straseni",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 1587,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 39575.8824414029,
+    "monthly": 253509.70087894765,
+    "hourly": 253509.70087894765,
+    "oracle": 253509.70087894765
+   },
+   "savings": {
+    "rule": 6405.9923928296475,
+    "monthly": 36579.50510979289,
+    "hourly": 36579.50510979289,
+    "oracle": 36579.50510979289
+   },
+   "selfShare": {
+    "rule": 0.3620804005185422,
+    "monthly": 0.06933839817967508,
+    "hourly": 0.06933839817967508,
+    "oracle": 0.06933839817967508
+   },
+   "payback": {
+    "rule": 5.508391750768201,
+    "monthly": 4.75093024265971,
+    "hourly": 4.75093024265971,
+    "oracle": 4.75093024265971
+   },
+   "ms": {
+    "rule": 0.038900000000467116,
+    "monthly": 0.42340000000058353,
+    "hourly": 12.589500000000044
+   }
+  },
+  {
+   "index": 71,
+   "place": "straseni",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5241,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 133403.93268907673,
+    "monthly": 275393.03615438245,
+    "hourly": 275393.03615438245,
+    "oracle": 275393.03615438245
+   },
+   "savings": {
+    "rule": 18584.47397677171,
+    "monthly": 38405.71229783631,
+    "hourly": 38405.71229783631,
+    "oracle": 38405.71229783631
+   },
+   "selfShare": {
+    "rule": 0.2948190470106543,
+    "monthly": 0.15659119361035495,
+    "hourly": 0.15659119361035495,
+    "oracle": 0.15659119361035495
+   },
+   "payback": {
+    "rule": 4.504644282011791,
+    "monthly": 4.512197702147093,
+    "hourly": 4.512197702147093,
+    "oracle": 4.512197702147093
+   },
+   "ms": {
+    "rule": 0.03809999999975844,
+    "monthly": 0.41449999999986176,
+    "hourly": 13.815299999999297
+   }
+  },
+  {
+   "index": 72,
+   "place": "criuleni",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3556,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 85158.03108658691,
+    "monthly": 265681.44890750974,
+    "hourly": 265681.44890750974,
+    "oracle": 265681.44890750974
+   },
+   "savings": {
+    "rule": 12384.085484128549,
+    "monthly": 37595.261321587794,
+    "hourly": 37595.261321587794,
+    "oracle": 37595.261321587794
+   },
+   "selfShare": {
+    "rule": 0.2796900509042729,
+    "monthly": 0.10489789070747661,
+    "hourly": 0.10489789070747661,
+    "oracle": 0.10489789070747661
+   },
+   "payback": {
+    "rule": 4.8047059355589035,
+    "monthly": 4.615148502362115,
+    "hourly": 4.615148502362115,
+    "oracle": 4.615148502362115
+   },
+   "ms": {
+    "rule": 0.039399999999659485,
+    "monthly": 0.4246999999995751,
+    "hourly": 13.301000000001295
+   }
+  },
+  {
+   "index": 73,
+   "place": "criuleni",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2752,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 74773.237121072,
+    "monthly": 267994.47855475324,
+    "hourly": 267994.47855475324,
+    "oracle": 267994.47855475324
+   },
+   "savings": {
+    "rule": 10792.729584522283,
+    "monthly": 37788.28817580298,
+    "hourly": 37788.28817580298,
+    "oracle": 37788.28817580298
+   },
+   "selfShare": {
+    "rule": 0.3693686874981964,
+    "monthly": 0.1140537562467873,
+    "hourly": 0.1140537562467873,
+    "oracle": 0.1140537562467873
+   },
+   "payback": {
+    "rule": 4.7531846828298905,
+    "monthly": 4.590209253606249,
+    "hourly": 4.590209253606249,
+    "oracle": 4.590209253606249
+   },
+   "ms": {
+    "rule": 0.23870000000169966,
+    "monthly": 0.42259999999987485,
+    "hourly": 13.154500000000553
+   }
+  },
+  {
+   "index": 74,
+   "place": "criuleni",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5509,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 135923.1286556988,
+    "monthly": 279997.02883260796,
+    "hourly": 279997.02883260796,
+    "oracle": 279997.02883260796
+   },
+   "savings": {
+    "rule": 18794.70581412329,
+    "monthly": 38789.924503921415,
+    "hourly": 38789.924503921415,
+    "oracle": 38789.924503921415
+   },
+   "selfShare": {
+    "rule": 0.30272964313702294,
+    "monthly": 0.16156449031955145,
+    "hourly": 0.16156449031955145,
+    "oracle": 0.16156449031955145
+   },
+   "payback": {
+    "rule": 4.451396790008126,
+    "monthly": 4.46496265144733,
+    "hourly": 4.46496265144733,
+    "oracle": 4.46496265144733
+   },
+   "ms": {
+    "rule": 0.23870000000169966,
+    "monthly": 0.42810000000099535,
+    "hourly": 13.882899999998699
+   }
+  },
+  {
+   "index": 75,
+   "place": "anenii-noi",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3256,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 71665.51978370857,
+    "monthly": 268487.33159951307,
+    "hourly": 268487.33159951307,
+    "oracle": 268487.33159951307
+   },
+   "savings": {
+    "rule": 10533.384486141822,
+    "monthly": 37829.417727658816,
+    "hourly": 37829.417727658816,
+    "oracle": 37829.417727658816
+   },
+   "selfShare": {
+    "rule": 0.2984170813795221,
+    "monthly": 0.09648062670985959,
+    "hourly": 0.09648062670985959,
+    "oracle": 0.09648062670985959
+   },
+   "payback": {
+    "rule": 4.877288700972596,
+    "monthly": 4.584929695235455,
+    "hourly": 4.584929695235455,
+    "oracle": 4.584929695235455
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.43000000000029104,
+    "hourly": 13.168600000000879
+   }
+  },
+  {
+   "index": 76,
+   "place": "anenii-noi",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 3076,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 78308.4006741192,
+    "monthly": 275809.1730687362,
+    "hourly": 275809.1730687362,
+    "oracle": 275809.1730687362
+   },
+   "savings": {
+    "rule": 11087.74590677052,
+    "monthly": 38440.43973835842,
+    "hourly": 38440.43973835842,
+    "oracle": 38440.43973835842
+   },
+   "selfShare": {
+    "rule": 0.40245300439824755,
+    "monthly": 0.1251479529804336,
+    "hourly": 0.1251479529804336,
+    "oracle": 0.1251479529804336
+   },
+   "payback": {
+    "rule": 4.619399109105869,
+    "monthly": 4.507887724596815,
+    "hourly": 4.507887724596815,
+    "oracle": 4.507887724596815
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.4224000000012893,
+    "hourly": 13.21230000000105
+   }
+  },
+  {
+   "index": 77,
+   "place": "anenii-noi",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5116,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 136307.7264569691,
+    "monthly": 282154.4995148631,
+    "hourly": 282154.4995148631,
+    "oracle": 282154.4995148631
+   },
+   "savings": {
+    "rule": 18826.801253888083,
+    "monthly": 38969.96965784044,
+    "hourly": 38969.96965784044,
+    "oracle": 38969.96965784044
+   },
+   "selfShare": {
+    "rule": 0.2845201771678052,
+    "monthly": 0.1499919139278051,
+    "hourly": 0.1499919139278051,
+    "oracle": 0.1499919139278051
+   },
+   "payback": {
+    "rule": 4.443376998995653,
+    "monthly": 4.443162803944305,
+    "hourly": 4.443162803944305,
+    "oracle": 4.443162803944305
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.42259999999987485,
+    "hourly": 13.780500000000757
+   }
+  },
+  {
+   "index": 78,
+   "place": "ialoveni",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 1924,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 37957.21852406995,
+    "monthly": 256200.33618436463,
+    "hourly": 256200.33618436463,
+    "oracle": 256200.33618436463
+   },
+   "savings": {
+    "rule": 6270.911718716033,
+    "monthly": 36804.04389573708,
+    "hourly": 36804.04389573708,
+    "oracle": 36804.04389573708
+   },
+   "selfShare": {
+    "rule": 0.29723289877033576,
+    "monthly": 0.060855878578949356,
+    "hourly": 0.060855878578949356,
+    "oracle": 0.060855878578949356
+   },
+   "payback": {
+    "rule": 5.635557216630343,
+    "monthly": 4.720238830606398,
+    "hourly": 4.720238830606398,
+    "oracle": 4.720238830606398
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42809999999917636,
+    "hourly": 12.592000000000553
+   }
+  },
+  {
+   "index": 79,
+   "place": "ialoveni",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 1846,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 42078.57851021225,
+    "monthly": 260883.27232225108,
+    "hourly": 260883.27232225108,
+    "oracle": 260883.27232225108
+   },
+   "savings": {
+    "rule": 6614.847281393102,
+    "monthly": 37194.84408814453,
+    "hourly": 37194.84408814453,
+    "oracle": 37194.84408814453
+   },
+   "selfShare": {
+    "rule": 0.40558676671134586,
+    "monthly": 0.07932360205734411,
+    "hourly": 0.07932360205734411,
+    "oracle": 0.07932360205734411
+   },
+   "payback": {
+    "rule": 5.322550244784847,
+    "monthly": 4.667747166650152,
+    "hourly": 4.667747166650152,
+    "oracle": 4.667747166650152
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.4228999999995722,
+    "hourly": 12.755300000000716
+   }
+  },
+  {
+   "index": 80,
+   "place": "ialoveni",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 6989,
+   "choice": {
+    "rule": {
+     "kwp": 6,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 184353.25767467794,
+    "monthly": 290531.2855905438,
+    "hourly": 290531.2855905438,
+    "oracle": 290531.2855905438
+   },
+   "savings": {
+    "rule": 25010.468445488586,
+    "monthly": 39669.028862096326,
+    "hourly": 39669.028862096326,
+    "oracle": 39669.028862096326
+   },
+   "selfShare": {
+    "rule": 0.29146934395571594,
+    "monthly": 0.19624411828945293,
+    "hourly": 0.19624411828945293,
+    "oracle": 0.19624411828945293
+   },
+   "payback": {
+    "rule": 4.313878999184151,
+    "monthly": 4.360479322436666,
+    "hourly": 4.360479322436666,
+    "oracle": 4.360479322436666
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42259999999987485,
+    "hourly": 14.168799999999464
+   }
+  },
+  {
+   "index": 81,
+   "place": "causeni",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2064,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 39288.86741034929,
+    "monthly": 262298.7415445235,
+    "hourly": 262298.7415445235,
+    "oracle": 262298.7415445235
+   },
+   "savings": {
+    "rule": 6382.040426358842,
+    "monthly": 37312.96776699113,
+    "hourly": 37312.96776699113,
+    "oracle": 37312.96776699113
+   },
+   "selfShare": {
+    "rule": 0.3079387212701926,
+    "monthly": 0.06359120393025042,
+    "hourly": 0.06359120393025042,
+    "oracle": 0.06359120393025042
+   },
+   "payback": {
+    "rule": 5.530525564555339,
+    "monthly": 4.652107566799865,
+    "hourly": 4.652107566799865,
+    "oracle": 4.652107566799865
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.4234999999989668,
+    "hourly": 12.603000000000975
+   }
+  },
+  {
+   "index": 82,
+   "place": "causeni",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2183,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 58995.9568587178,
+    "monthly": 269394.8525105926,
+    "hourly": 269394.8525105926,
+    "oracle": 269394.8525105926
+   },
+   "savings": {
+    "rule": 8751.36014206415,
+    "monthly": 37905.15212510113,
+    "hourly": 37905.15212510113,
+    "oracle": 37905.15212510113
+   },
+   "selfShare": {
+    "rule": 0.36442117822440334,
+    "monthly": 0.09123729699231457,
+    "hourly": 0.09123729699231457,
+    "oracle": 0.09123729699231457
+   },
+   "payback": {
+    "rule": 4.939531271158046,
+    "monthly": 4.575239475988257,
+    "hourly": 4.575239475988257,
+    "oracle": 4.575239475988257
+   },
+   "ms": {
+    "rule": 0.23870000000169966,
+    "monthly": 0.4231999999992695,
+    "hourly": 12.850999999998749
+   }
+  },
+  {
+   "index": 83,
+   "place": "causeni",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 3930,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 104239.1151787146,
+    "monthly": 276765.7074906879,
+    "hourly": 276765.7074906879,
+    "oracle": 276765.7074906879
+   },
+   "savings": {
+    "rule": 14701.163826801294,
+    "monthly": 38520.26440927776,
+    "hourly": 38520.26440927776,
+    "oracle": 38520.26440927776
+   },
+   "selfShare": {
+    "rule": 0.28256027470805567,
+    "monthly": 0.11995377897814959,
+    "hourly": 0.11995377897814959,
+    "oracle": 0.11995377897814959
+   },
+   "payback": {
+    "rule": 4.5916623542328905,
+    "monthly": 4.4980115904611955,
+    "hourly": 4.4980115904611955,
+    "oracle": 4.4980115904611955
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.43029999999998836,
+    "hourly": 13.347400000000562
+   }
+  },
+  {
+   "index": 84,
+   "place": "stefan-voda",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3746,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 88813.43674106793,
+    "monthly": 275735.8582613506,
+    "hourly": 275735.8582613506,
+    "oracle": 275735.8582613506
+   },
+   "savings": {
+    "rule": 12689.13624523997,
+    "monthly": 38434.32147409237,
+    "hourly": 38434.32147409237,
+    "oracle": 38434.32147409237
+   },
+   "selfShare": {
+    "rule": 0.2876005616747034,
+    "monthly": 0.10805829120017899,
+    "hourly": 0.10805829120017899,
+    "oracle": 0.10805829120017899
+   },
+   "payback": {
+    "rule": 4.682458035604526,
+    "monthly": 4.508646463429426,
+    "hourly": 4.508646463429426,
+    "oracle": 4.508646463429426
+   },
+   "ms": {
+    "rule": 0.23909999999887077,
+    "monthly": 0.433099999998376,
+    "hourly": 13.26090000000113
+   }
+  },
+  {
+   "index": 85,
+   "place": "stefan-voda",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2553,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 61711.30548723934,
+    "monthly": 274964.3210903411,
+    "hourly": 274964.3210903411,
+    "oracle": 274964.3210903411
+   },
+   "savings": {
+    "rule": 8977.961303223363,
+    "monthly": 38369.93518608801,
+    "hourly": 38369.93518608801,
+    "oracle": 38369.93518608801
+   },
+   "selfShare": {
+    "rule": 0.40810816136685946,
+    "monthly": 0.10506562725152159,
+    "hourly": 0.10506562725152159,
+    "oracle": 0.10506562725152159
+   },
+   "payback": {
+    "rule": 4.807462647128338,
+    "monthly": 4.516646484786982,
+    "hourly": 4.516646484786982,
+    "oracle": 4.516646484786982
+   },
+   "ms": {
+    "rule": 0.23870000000169966,
+    "monthly": 0.4236000000000786,
+    "hourly": 13.161300000001575
+   }
+  },
+  {
+   "index": 86,
+   "place": "stefan-voda",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 4424,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 107201.68567303258,
+    "monthly": 282023.0220781519,
+    "hourly": 282023.0220781519,
+    "oracle": 282023.0220781519
+   },
+   "savings": {
+    "rule": 14948.39613685424,
+    "monthly": 38958.997608243546,
+    "hourly": 38958.997608243546,
+    "oracle": 38958.997608243546
+   },
+   "selfShare": {
+    "rule": 0.30677732437420546,
+    "monthly": 0.13244515057740266,
+    "hourly": 0.13244515057740266,
+    "oracle": 0.13244515057740266
+   },
+   "payback": {
+    "rule": 4.511381063468005,
+    "monthly": 4.4444852738622105,
+    "hourly": 4.4444852738622105,
+    "oracle": 4.4444852738622105
+   },
+   "ms": {
+    "rule": 0.23880000000099244,
+    "monthly": 0.42629999999917345,
+    "hourly": 13.611499999999069
+   }
+  },
+  {
+   "index": 87,
+   "place": "cimislia",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2093,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 39582.05762064979,
+    "monthly": 263494.67460333253,
+    "hourly": 263494.67460333253,
+    "oracle": 263494.67460333253
+   },
+   "savings": {
+    "rule": 6406.507723632114,
+    "monthly": 37412.77072302716,
+    "hourly": 37412.77072302716,
+    "oracle": 37412.77072302716
+   },
+   "selfShare": {
+    "rule": 0.3108860976368699,
+    "monthly": 0.06416177026816947,
+    "hourly": 0.06416177026816947,
+    "oracle": 0.06416177026816947
+   },
+   "payback": {
+    "rule": 5.507917458193614,
+    "monthly": 4.638974215998569,
+    "hourly": 4.638974215998569,
+    "oracle": 4.638974215998569
+   },
+   "ms": {
+    "rule": 0.23890000000028522,
+    "monthly": 0.4239999999990687,
+    "hourly": 12.63090000000011
+   }
+  },
+  {
+   "index": 88,
+   "place": "cimislia",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2204,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 59366.74809174473,
+    "monthly": 270574.35770644434,
+    "hourly": 270574.35770644434,
+    "oracle": 270574.35770644434
+   },
+   "savings": {
+    "rule": 8782.303396668369,
+    "monthly": 38003.5841437988,
+    "hourly": 38003.5841437988,
+    "oracle": 38003.5841437988
+   },
+   "selfShare": {
+    "rule": 0.36684514124335965,
+    "monthly": 0.09167929297998251,
+    "hourly": 0.09167929297998251,
+    "oracle": 0.09167929297998251
+   },
+   "payback": {
+    "rule": 4.921075026843534,
+    "monthly": 4.562705477923464,
+    "hourly": 4.562705477923464,
+    "oracle": 4.562705477923464
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.4235000000007858,
+    "hourly": 12.9312000000009
+   }
+  },
+  {
+   "index": 89,
+   "place": "cimislia",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 4348,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 106293.91913162844,
+    "monthly": 280333.92847795476,
+    "hourly": 280333.92847795476,
+    "oracle": 280333.92847795476
+   },
+   "savings": {
+    "rule": 14872.641241080262,
+    "monthly": 38818.039439155815,
+    "hourly": 38818.039439155815,
+    "oracle": 38818.039439155815
+   },
+   "selfShare": {
+    "rule": 0.30078892379108013,
+    "monthly": 0.12961308273458902,
+    "hourly": 0.12961308273458902,
+    "oracle": 0.12961308273458902
+   },
+   "payback": {
+    "rule": 4.53568356268778,
+    "monthly": 4.461544573160849,
+    "hourly": 4.461544573160849,
+    "oracle": 4.461544573160849
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42479999999886786,
+    "hourly": 13.520399999999427
+   }
+  },
+  {
+   "index": 90,
+   "place": "basarabeasca",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3188,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 73439.95102579804,
+    "monthly": 275643.46903554694,
+    "hourly": 275643.46903554694,
+    "oracle": 275643.46903554694
+   },
+   "savings": {
+    "rule": 10681.464248582339,
+    "monthly": 38426.6114122514,
+    "hourly": 38426.6114122514,
+    "oracle": 38426.6114122514
+   },
+   "selfShare": {
+    "rule": 0.292157272335054,
+    "monthly": 0.09387573193190449,
+    "hourly": 0.09387573193190449,
+    "oracle": 0.09387573193190449
+   },
+   "payback": {
+    "rule": 4.8056543235326705,
+    "monthly": 4.509602964208942,
+    "hourly": 4.509602964208942,
+    "oracle": 4.509602964208942
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42510000000038417,
+    "hourly": 13.02810000000136
+   }
+  },
+  {
+   "index": 91,
+   "place": "basarabeasca",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2044,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 45099.43977928645,
+    "monthly": 273546.91505169886,
+    "hourly": 273546.91505169886,
+    "oracle": 273546.91505169886
+   },
+   "savings": {
+    "rule": 6866.944070764057,
+    "monthly": 38251.64987612201,
+    "hourly": 38251.64987612201,
+    "oracle": 38251.64987612201
+   },
+   "selfShare": {
+    "rule": 0.4329973887343269,
+    "monthly": 0.0858064922867719,
+    "hourly": 0.0858064922867719,
+    "oracle": 0.0858064922867719
+   },
+   "payback": {
+    "rule": 5.114071324732251,
+    "monthly": 4.531416883924586,
+    "hourly": 4.531416883924586,
+    "oracle": 4.531416883924586
+   },
+   "ms": {
+    "rule": 0.23919999999998254,
+    "monthly": 0.42770000000018626,
+    "hourly": 12.750500000000102
+   }
+  },
+  {
+   "index": 92,
+   "place": "basarabeasca",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 3905,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 106028.04063019864,
+    "monthly": 282099.5766222324,
+    "hourly": 282099.5766222324,
+    "oracle": 282099.5766222324
+   },
+   "savings": {
+    "rule": 14850.453159403227,
+    "monthly": 38965.386234881924,
+    "hourly": 38965.386234881924,
+    "oracle": 38965.386234881924
+   },
+   "selfShare": {
+    "rule": 0.27850615249843885,
+    "monthly": 0.11872406862774451,
+    "hourly": 0.11872406862774451,
+    "oracle": 0.11872406862774451
+   },
+   "payback": {
+    "rule": 4.5428506984703825,
+    "monthly": 4.443715152931742,
+    "hourly": 4.443715152931742,
+    "oracle": 4.443715152931742
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.424300000000585,
+    "hourly": 13.92989999999918
+   }
+  },
+  {
+   "index": 93,
+   "place": "leova",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 1882,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 39280.05140347442,
+    "monthly": 265289.67571683484,
+    "hourly": 265289.67571683484,
+    "oracle": 265289.67571683484
+   },
+   "savings": {
+    "rule": 6381.304713318665,
+    "monthly": 37562.56708152392,
+    "hourly": 37562.56708152392,
+    "oracle": 37562.56708152392
+   },
+   "selfShare": {
+    "rule": 0.2887063251347674,
+    "monthly": 0.05846462987882468,
+    "hourly": 0.05846462987882468,
+    "oracle": 0.05846462987882468
+   },
+   "payback": {
+    "rule": 5.531208208705997,
+    "monthly": 4.619399198151335,
+    "hourly": 4.619399198151335,
+    "oracle": 4.619399198151335
+   },
+   "ms": {
+    "rule": 0.30709999999999127,
+    "monthly": 0.41820000000006985,
+    "hourly": 12.786700000000565
+   }
+  },
+  {
+   "index": 94,
+   "place": "leova",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 3488,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 97130.16997487842,
+    "monthly": 286494.6724145492,
+    "hourly": 286494.6724145492,
+    "oracle": 286494.6724145492
+   },
+   "savings": {
+    "rule": 13383.18392222611,
+    "monthly": 39332.16558670579,
+    "hourly": 39332.16558670579,
+    "oracle": 39332.16558670579
+   },
+   "selfShare": {
+    "rule": 0.3843539116512626,
+    "monthly": 0.1402877602170429,
+    "hourly": 0.1402877602170429,
+    "oracle": 0.1402877602170429
+   },
+   "payback": {
+    "rule": 4.426014937317121,
+    "monthly": 4.399939669924259,
+    "hourly": 4.399939669924259,
+    "oracle": 4.399939669924259
+   },
+   "ms": {
+    "rule": 0.24049999999988358,
+    "monthly": 0.4230999999999767,
+    "hourly": 13.289500000000771
+   }
+  },
+  {
+   "index": 95,
+   "place": "leova",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5093,
+   "choice": {
+    "rule": {
+     "kwp": 4,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 125301.34423829759,
+    "monthly": 288710.7892092402,
+    "hourly": 288710.7892092402,
+    "oracle": 288710.7892092402
+   },
+   "savings": {
+    "rule": 17183.572597152688,
+    "monthly": 39517.104873568125,
+    "hourly": 39517.104873568125,
+    "oracle": 39517.104873568125
+   },
+   "selfShare": {
+    "rule": 0.30798305300709655,
+    "monthly": 0.14883902838848437,
+    "hourly": 0.14883902838848437,
+    "oracle": 0.14883902838848437
+   },
+   "payback": {
+    "rule": 4.392078273810097,
+    "monthly": 4.3781888036932655,
+    "hourly": 4.3781888036932655,
+    "oracle": 4.3781888036932655
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.4228999999995722,
+    "hourly": 13.732299999999668
+   }
+  },
+  {
+   "index": 96,
+   "place": "cantemir",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2580,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 56800.018114297694,
+    "monthly": 271890.33961750293,
+    "hourly": 271890.33961750293,
+    "oracle": 271890.33961750293
+   },
+   "savings": {
+    "rule": 8568.10475301636,
+    "monthly": 38113.4054116751,
+    "hourly": 38113.4054116751,
+    "oracle": 38113.4054116751
+   },
+   "selfShare": {
+    "rule": 0.29596494868051937,
+    "monthly": 0.07811327359318707,
+    "hourly": 0.07811327359318707,
+    "oracle": 0.07811327359318707
+   },
+   "payback": {
+    "rule": 5.051979972113886,
+    "monthly": 4.548801138419403,
+    "hourly": 4.548801138419403,
+    "oracle": 4.548801138419403
+   },
+   "ms": {
+    "rule": 0.23359999999956926,
+    "monthly": 0.41640000000006694,
+    "hourly": 13.038399999999456
+   }
+  },
+  {
+   "index": 97,
+   "place": "cantemir",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2697,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 63852.733610472926,
+    "monthly": 280408.47054400184,
+    "hourly": 280408.47054400184,
+    "oracle": 280408.47054400184
+   },
+   "savings": {
+    "rule": 9156.667674172104,
+    "monthly": 38824.26012056079,
+    "hourly": 38824.26012056079,
+    "oracle": 38824.26012056079
+   },
+   "selfShare": {
+    "rule": 0.4315860699241256,
+    "monthly": 0.11087337763474144,
+    "hourly": 0.11087337763474144,
+    "oracle": 0.11087337763474144
+   },
+   "payback": {
+    "rule": 4.7081380119526335,
+    "monthly": 4.460788991737208,
+    "hourly": 4.460788991737208,
+    "oracle": 4.460788991737208
+   },
+   "ms": {
+    "rule": 0.23359999999956926,
+    "monthly": 0.42119999999886204,
+    "hourly": 13.11120000000119
+   }
+  },
+  {
+   "index": 98,
+   "place": "cantemir",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 6665,
+   "choice": {
+    "rule": {
+     "kwp": 5.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 175682.17710710719,
+    "monthly": 299920.2455945266,
+    "hourly": 299920.2455945266,
+    "oracle": 299920.2455945266
+   },
+   "savings": {
+    "rule": 23562.1252853108,
+    "monthly": 40452.555963048486,
+    "hourly": 40452.555963048486,
+    "oracle": 40452.555963048486
+   },
+   "selfShare": {
+    "rule": 0.2959513085848979,
+    "monthly": 0.1859142271129507,
+    "hourly": 0.1859142271129507,
+    "oracle": 0.1859142271129507
+   },
+   "payback": {
+    "rule": 4.2299147802054184,
+    "monthly": 4.271348503918279,
+    "hourly": 4.271348503918279,
+    "oracle": 4.271348503918279
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.4246999999995751,
+    "hourly": 14.107600000001185
+   }
+  },
+  {
+   "index": 99,
+   "place": "taraclia",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 3043,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 73920.06728386038,
+    "monthly": 279201.39902374824,
+    "hourly": 279201.39902374824,
+    "oracle": 279201.39902374824
+   },
+   "savings": {
+    "rule": 10721.530890642804,
+    "monthly": 38723.52763810214,
+    "hourly": 38723.52763810214,
+    "oracle": 38723.52763810214
+   },
+   "selfShare": {
+    "rule": 0.2794661171199499,
+    "monthly": 0.08943612490521488,
+    "hourly": 0.08943612490521488,
+    "oracle": 0.08943612490521488
+   },
+   "payback": {
+    "rule": 4.786628464287287,
+    "monthly": 4.473055455665719,
+    "hourly": 4.473055455665719,
+    "oracle": 4.473055455665719
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.42400000000088767,
+    "hourly": 12.924600000000282
+   }
+  },
+  {
+   "index": 100,
+   "place": "taraclia",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 3266,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 82911.56113932587,
+    "monthly": 289913.6543865904,
+    "hourly": 289913.6543865904,
+    "oracle": 289913.6543865904
+   },
+   "savings": {
+    "rule": 11471.888663049282,
+    "monthly": 39617.48632847323,
+    "hourly": 39617.48632847323,
+    "oracle": 39617.48632847323
+   },
+   "selfShare": {
+    "rule": 0.4164868457575615,
+    "monthly": 0.130246947299216,
+    "hourly": 0.130246947299216,
+    "oracle": 0.130246947299216
+   },
+   "payback": {
+    "rule": 4.455974178260995,
+    "monthly": 4.366471638291284,
+    "hourly": 4.366471638291284,
+    "oracle": 4.366471638291284
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42439999999987776,
+    "hourly": 13.220499999999447
+   }
+  },
+  {
+   "index": 101,
+   "place": "taraclia",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 3962,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 107962.52504946153,
+    "monthly": 286987.5870842149,
+    "hourly": 286987.5870842149,
+    "oracle": 286987.5870842149
+   },
+   "savings": {
+    "rule": 15011.889672948839,
+    "monthly": 39373.3002812807,
+    "hourly": 39373.3002812807,
+    "oracle": 39373.3002812807
+   },
+   "selfShare": {
+    "rule": 0.2796939099509592,
+    "monthly": 0.11909941496866924,
+    "hourly": 0.11909941496866924,
+    "oracle": 0.11909941496866924
+   },
+   "payback": {
+    "rule": 4.491209587435855,
+    "monthly": 4.395083328131845,
+    "hourly": 4.395083328131845,
+    "oracle": 4.395083328131845
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42550000000119326,
+    "hourly": 13.687799999999697
+   }
+  },
+  {
+   "index": 102,
+   "place": "ceadir-lunga",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2989,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 72659.91694724135,
+    "monthly": 274822.58579600416,
+    "hourly": 274822.58579600416,
+    "oracle": 274822.58579600416
+   },
+   "savings": {
+    "rule": 10616.368877001658,
+    "monthly": 38358.10709818186,
+    "hourly": 38358.10709818186,
+    "oracle": 38358.10709818186
+   },
+   "selfShare": {
+    "rule": 0.27781081713752775,
+    "monthly": 0.08860476937564685,
+    "hourly": 0.08860476937564685,
+    "oracle": 0.08860476937564685
+   },
+   "payback": {
+    "rule": 4.836886373565082,
+    "monthly": 4.518119182851129,
+    "hourly": 4.518119182851129,
+    "oracle": 4.518119182851129
+   },
+   "ms": {
+    "rule": 0.24020000000018626,
+    "monthly": 0.42450000000098953,
+    "hourly": 13.01220000000103
+   }
+  },
+  {
+   "index": 103,
+   "place": "ceadir-lunga",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2433,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 62042.16907426294,
+    "monthly": 277894.34932149586,
+    "hourly": 277894.34932149586,
+    "oracle": 277894.34932149586
+   },
+   "savings": {
+    "rule": 9005.572517568857,
+    "monthly": 38614.451780544776,
+    "hourly": 38614.451780544776,
+    "oracle": 38614.451780544776
+   },
+   "selfShare": {
+    "rule": 0.39584725405721316,
+    "monthly": 0.10041329478051854,
+    "hourly": 0.10041329478051854,
+    "oracle": 0.10041329478051854
+   },
+   "payback": {
+    "rule": 4.7918464374683865,
+    "monthly": 4.486413359724558,
+    "hourly": 4.486413359724558,
+    "oracle": 4.486413359724558
+   },
+   "ms": {
+    "rule": 0.24050000000170257,
+    "monthly": 0.42400000000088767,
+    "hourly": 13.123499999999694
+   }
+  },
+  {
+   "index": 104,
+   "place": "ceadir-lunga",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5870,
+   "choice": {
+    "rule": {
+     "kwp": 5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 157815.60753559196,
+    "monthly": 295215.73693246127,
+    "hourly": 295215.73693246127,
+    "oracle": 295215.73693246127
+   },
+   "savings": {
+    "rule": 21346.40055805405,
+    "monthly": 40059.955501247736,
+    "hourly": 40059.955501247736,
+    "oracle": 40059.955501247736
+   },
+   "selfShare": {
+    "rule": 0.2882825780248747,
+    "monthly": 0.1670004665971988,
+    "hourly": 0.1670004665971988,
+    "oracle": 0.1670004665971988
+   },
+   "payback": {
+    "rule": 4.292121206582711,
+    "monthly": 4.315554256558451,
+    "hourly": 4.315554256558451,
+    "oracle": 4.315554256558451
+   },
+   "ms": {
+    "rule": 0.23890000000028522,
+    "monthly": 0.4238000000004831,
+    "hourly": 13.911799999999857
+   }
+  },
+  {
+   "index": 105,
+   "place": "vulcanesti",
+   "supplier": "premier",
+   "archetype": "family",
+   "annualKwh": 2247,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 57947.087786512195,
+    "monthly": 282283.48743255856,
+    "hourly": 282283.48743255856,
+    "oracle": 282283.48743255856
+   },
+   "savings": {
+    "rule": 8663.82996374035,
+    "monthly": 38980.733952199655,
+    "hourly": 38980.733952199655,
+    "oracle": 38980.733952199655
+   },
+   "selfShare": {
+    "rule": 0.26203387692317504,
+    "monthly": 0.06770303752965111,
+    "hourly": 0.06770303752965111,
+    "oracle": 0.06770303752965111
+   },
+   "payback": {
+    "rule": 4.992488977699239,
+    "monthly": 4.441866130918064,
+    "hourly": 4.441866130918064,
+    "oracle": 4.441866130918064
+   },
+   "ms": {
+    "rule": 0.23879999999917345,
+    "monthly": 0.4349000000001979,
+    "hourly": 12.613499999999476
+   }
+  },
+  {
+   "index": 106,
+   "place": "vulcanesti",
+   "supplier": "premier",
+   "archetype": "homeDay",
+   "annualKwh": 2588,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 65825.06235645605,
+    "monthly": 291992.9716694179,
+    "hourly": 291992.9716694179,
+    "oracle": 291992.9716694179
+   },
+   "savings": {
+    "rule": 9321.26237090201,
+    "monthly": 39791.009428143734,
+    "hourly": 39791.009428143734,
+    "oracle": 39791.009428143734
+   },
+   "selfShare": {
+    "rule": 0.40927586047145714,
+    "monthly": 0.10399774007211271,
+    "hourly": 0.10399774007211271,
+    "oracle": 0.10399774007211271
+   },
+   "payback": {
+    "rule": 4.620183312806875,
+    "monthly": 4.346362470772479,
+    "hourly": 4.346362470772479,
+    "oracle": 4.346362470772479
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.4250000000010914,
+    "hourly": 12.967900000001464
+   }
+  },
+  {
+   "index": 107,
+   "place": "vulcanesti",
+   "supplier": "premier",
+   "archetype": "electric",
+   "annualKwh": 5543,
+   "choice": {
+    "rule": {
+     "kwp": 4.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 148238.09878150106,
+    "monthly": 306078.6647370606,
+    "hourly": 306078.6647370606,
+    "oracle": 306078.6647370606
+   },
+   "savings": {
+    "rule": 19822.414190438576,
+    "monthly": 40966.488101980925,
+    "hourly": 40966.488101980925,
+    "oracle": 40966.488101980925
+   },
+   "selfShare": {
+    "rule": 0.29476233750166264,
+    "monthly": 0.15665100439831076,
+    "hourly": 0.15665100439831076,
+    "oracle": 0.15665100439831076
+   },
+   "payback": {
+    "rule": 4.208047568221217,
+    "monthly": 4.214816304120528,
+    "hourly": 4.214816304120528,
+    "oracle": 4.214816304120528
+   },
+   "ms": {
+    "rule": 0.24220000000059372,
+    "monthly": 0.42560000000048603,
+    "hourly": 13.782099999998536
+   }
+  },
+  {
+   "index": 108,
+   "place": "otaci",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2861,
+   "choice": {
+    "rule": {
+     "kwp": 2.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 63550.65166012003,
+    "monthly": 233455.17885258424,
+    "hourly": 233455.17885258424,
+    "oracle": 233455.17885258424
+   },
+   "savings": {
+    "rule": 9856.182847963866,
+    "monthly": 34905.91596918176,
+    "hourly": 34905.91596918176,
+    "oracle": 34905.91596918176
+   },
+   "selfShare": {
+    "rule": 0.27849829036336915,
+    "monthly": 0.09140924590926358,
+    "hourly": 0.09140924590926358,
+    "oracle": 0.09140924590926358
+   },
+   "payback": {
+    "rule": 5.235006733010442,
+    "monthly": 4.992754328718757,
+    "hourly": 4.992754328718757,
+    "oracle": 4.992754328718757
+   },
+   "ms": {
+    "rule": 0.2393000000010943,
+    "monthly": 0.4290000000000873,
+    "hourly": 13.1867000000002
+   }
+  },
+  {
+   "index": 109,
+   "place": "otaci",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2018,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 40649.986382206,
+    "monthly": 233439.93900283668,
+    "hourly": 233439.93900283668,
+    "oracle": 233439.93900283668
+   },
+   "savings": {
+    "rule": 6495.628470361316,
+    "monthly": 34904.644173872526,
+    "hourly": 34904.644173872526,
+    "oracle": 34904.644173872526
+   },
+   "selfShare": {
+    "rule": 0.43911652747660274,
+    "monthly": 0.09135659074481506,
+    "hourly": 0.09135659074481506,
+    "oracle": 0.09135659074481506
+   },
+   "payback": {
+    "rule": 5.427088033041647,
+    "monthly": 4.992947358702539,
+    "hourly": 4.992947358702539,
+    "oracle": 4.992947358702539
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.4261000000005879,
+    "hourly": 13.042699999999968
+   }
+  },
+  {
+   "index": 110,
+   "place": "otaci",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 6709,
+   "choice": {
+    "rule": {
+     "kwp": 5.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 158611.878230769,
+    "monthly": 264613.56744269875,
+    "hourly": 264613.56744269875,
+    "oracle": 264613.56744269875
+   },
+   "savings": {
+    "rule": 22137.575411278907,
+    "monthly": 37506.14452186461,
+    "hourly": 37506.14452186461,
+    "oracle": 37506.14452186461
+   },
+   "selfShare": {
+    "rule": 0.3126719294513178,
+    "monthly": 0.1990645116770854,
+    "hourly": 0.1990645116770854,
+    "oracle": 0.1990645116770854
+   },
+   "payback": {
+    "rule": 4.517949061559412,
+    "monthly": 4.626753143863011,
+    "hourly": 4.626753143863011,
+    "oracle": 4.626753143863011
+   },
+   "ms": {
+    "rule": 0.26820000000043365,
+    "monthly": 0.4279999999998836,
+    "hourly": 14.487800000000789
+   }
+  },
+  {
+   "index": 111,
+   "place": "lipcani",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3636,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 82355.7978330758,
+    "monthly": 247927.93153615962,
+    "hourly": 247927.93153615962,
+    "oracle": 247927.93153615962
+   },
+   "savings": {
+    "rule": 12150.233630847259,
+    "monthly": 36113.695526038864,
+    "hourly": 36113.695526038864,
+    "oracle": 36113.695526038864
+   },
+   "selfShare": {
+    "rule": 0.2895499081722804,
+    "monthly": 0.1115435295521073,
+    "hourly": 0.1115435295521073,
+    "oracle": 0.1115435295521073
+   },
+   "payback": {
+    "rule": 4.902783719230925,
+    "monthly": 4.815876476746302,
+    "hourly": 4.815876476746302,
+    "oracle": 4.815876476746302
+   },
+   "ms": {
+    "rule": 0.23979999999937718,
+    "monthly": 0.42519999999967695,
+    "hourly": 13.36449999999968
+   }
+  },
+  {
+   "index": 112,
+   "place": "lipcani",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 1964,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 42081.808009136366,
+    "monthly": 241352.03896471992,
+    "hourly": 241352.03896471992,
+    "oracle": 241352.03896471992
+   },
+   "savings": {
+    "rule": 6615.116789403411,
+    "monthly": 35564.92441182735,
+    "hourly": 35564.92441182735,
+    "oracle": 35564.92441182735
+   },
+   "selfShare": {
+    "rule": 0.43562029174900124,
+    "monthly": 0.0892770820490038,
+    "hourly": 0.0892770820490038,
+    "oracle": 0.0892770820490038
+   },
+   "payback": {
+    "rule": 5.322318424167092,
+    "monthly": 4.894680485153652,
+    "hourly": 4.894680485153652,
+    "oracle": 4.894680485153652
+   },
+   "ms": {
+    "rule": 0.23919999999998254,
+    "monthly": 0.4228999999995722,
+    "hourly": 13.180999999998676
+   }
+  },
+  {
+   "index": 113,
+   "place": "lipcani",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 3966,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 98450.68917706942,
+    "monthly": 252836.69539693478,
+    "hourly": 252836.69539693478,
+    "oracle": 252836.69539693478
+   },
+   "savings": {
+    "rule": 14218.10834012106,
+    "monthly": 36523.34148421319,
+    "hourly": 36523.34148421319,
+    "oracle": 36523.34148421319
+   },
+   "selfShare": {
+    "rule": 0.2945158111666715,
+    "monthly": 0.1281649587533572,
+    "hourly": 0.1281649587533572,
+    "oracle": 0.1281649587533572
+   },
+   "payback": {
+    "rule": 4.756964403082313,
+    "monthly": 4.758668889341534,
+    "hourly": 4.758668889341534,
+    "oracle": 4.758668889341534
+   },
+   "ms": {
+    "rule": 0.23890000000028522,
+    "monthly": 0.4312000000008993,
+    "hourly": 13.582000000000335
+   }
+  },
+  {
+   "index": 114,
+   "place": "costesti",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 2477,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 54627.57011049974,
+    "monthly": 252291.80248832254,
+    "hourly": 252291.80248832254,
+    "oracle": 252291.80248832254
+   },
+   "savings": {
+    "rule": 8386.809712280958,
+    "monthly": 36477.869103796904,
+    "hourly": 36477.869103796904,
+    "oracle": 36477.869103796904
+   },
+   "selfShare": {
+    "rule": 0.29283300670038304,
+    "monthly": 0.07858751006709348,
+    "hourly": 0.07858751006709348,
+    "oracle": 0.07858751006709348
+   },
+   "payback": {
+    "rule": 5.1686452393744275,
+    "monthly": 4.76495271418251,
+    "hourly": 4.76495271418251,
+    "oracle": 4.76495271418251
+   },
+   "ms": {
+    "rule": 0.2386000000005879,
+    "monthly": 0.42439999999987776,
+    "hourly": 12.972900000000664
+   }
+  },
+  {
+   "index": 115,
+   "place": "costesti",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 1924,
+   "choice": {
+    "rule": {
+     "kwp": 1.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 44197.46339889586,
+    "monthly": 254285.9814752977,
+    "hourly": 254285.9814752977,
+    "oracle": 254285.9814752977
+   },
+   "savings": {
+    "rule": 6791.672375266902,
+    "monthly": 36644.28724593209,
+    "hourly": 36644.28724593209,
+    "oracle": 36644.28724593209
+   },
+   "selfShare": {
+    "rule": 0.42413130539964594,
+    "monthly": 0.08512218103741342,
+    "hourly": 0.08512218103741342,
+    "oracle": 0.08512218103741342
+   },
+   "payback": {
+    "rule": 5.174613662385605,
+    "monthly": 4.742034946570371,
+    "hourly": 4.742034946570371,
+    "oracle": 4.742034946570371
+   },
+   "ms": {
+    "rule": 0.24029999999947904,
+    "monthly": 0.42739999999866995,
+    "hourly": 13.313700000000608
+   }
+  },
+  {
+   "index": 116,
+   "place": "costesti",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 3670,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 88807.76620848465,
+    "monthly": 263966.67378897243,
+    "hourly": 263966.67378897243,
+    "oracle": 263966.67378897243
+   },
+   "savings": {
+    "rule": 12688.663028189954,
+    "monthly": 37452.15997949639,
+    "hourly": 37452.15997949639,
+    "oracle": 37452.15997949639
+   },
+   "selfShare": {
+    "rule": 0.30702767307378653,
+    "monthly": 0.11684457880013502,
+    "hourly": 0.11684457880013502,
+    "oracle": 0.11684457880013502
+   },
+   "payback": {
+    "rule": 4.682642907821952,
+    "monthly": 4.633811040217697,
+    "hourly": 4.633811040217697,
+    "oracle": 4.633811040217697
+   },
+   "ms": {
+    "rule": 0.23890000000028522,
+    "monthly": 0.4239999999990687,
+    "hourly": 13.544800000001487
+   }
+  },
+  {
+   "index": 117,
+   "place": "cupcini",
+   "supplier": "nord",
+   "archetype": "family",
+   "annualKwh": 3657,
+   "choice": {
+    "rule": {
+     "kwp": 3,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 83921.70975114127,
+    "monthly": 251821.35169413048,
+    "hourly": 251821.35169413048,
+    "oracle": 251821.35169413048
+   },
+   "savings": {
+    "rule": 12280.91204730529,
+    "monthly": 36438.60906362658,
+    "hourly": 36438.60906362658,
+    "oracle": 36438.60906362658
+   },
+   "selfShare": {
+    "rule": 0.2935443943866535,
+    "monthly": 0.1125501446276003,
+    "hourly": 0.1125501446276003,
+    "oracle": 0.1125501446276003
+   },
+   "payback": {
+    "rule": 4.847494013129991,
+    "monthly": 4.770391280496977,
+    "hourly": 4.770391280496977,
+    "oracle": 4.770391280496977
+   },
+   "ms": {
+    "rule": 0.24530000000049768,
+    "monthly": 0.4242000000012922,
+    "hourly": 13.560499999999593
+   }
+  },
+  {
+   "index": 118,
+   "place": "cupcini",
+   "supplier": "nord",
+   "archetype": "homeDay",
+   "annualKwh": 2145,
+   "choice": {
+    "rule": {
+     "kwp": 2,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 57062.597753636015,
+    "monthly": 246991.9880952525,
+    "hourly": 246991.9880952525,
+    "oracle": 246991.9880952525
+   },
+   "savings": {
+    "rule": 8590.017538190921,
+    "monthly": 36035.58921281589,
+    "hourly": 36035.58921281589,
+    "oracle": 36035.58921281589
+   },
+   "selfShare": {
+    "rule": 0.3745781383121941,
+    "monthly": 0.0963322486677265,
+    "hourly": 0.0963322486677265,
+    "oracle": 0.0963322486677265
+   },
+   "payback": {
+    "rule": 5.03822951647266,
+    "monthly": 4.82693896713557,
+    "hourly": 4.82693896713557,
+    "oracle": 4.82693896713557
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.42510000000038417,
+    "hourly": 13.619400000001406
+   }
+  },
+  {
+   "index": 119,
+   "place": "cupcini",
+   "supplier": "nord",
+   "archetype": "electric",
+   "annualKwh": 4326,
+   "choice": {
+    "rule": {
+     "kwp": 3.5,
+     "batteryKwh": 0
+    },
+    "monthly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "hourly": {
+     "kwp": 10,
+     "batteryKwh": 0
+    },
+    "oracle": {
+     "kwp": 10,
+     "batteryKwh": 0
+    }
+   },
+   "npv": {
+    "rule": 101904.14890473749,
+    "monthly": 259309.2759518155,
+    "hourly": 259309.2759518155,
+    "oracle": 259309.2759518155
+   },
+   "savings": {
+    "rule": 14506.306318121495,
+    "monthly": 37063.49100830251,
+    "hourly": 37063.49100830251,
+    "oracle": 37063.49100830251
+   },
+   "selfShare": {
+    "rule": 0.31407596327924425,
+    "monthly": 0.13769597887267243,
+    "hourly": 0.13769597887267243,
+    "oracle": 0.13769597887267243
+   },
+   "payback": {
+    "rule": 4.65695564092558,
+    "monthly": 4.685260949635598,
+    "hourly": 4.685260949635598,
+    "oracle": 4.685260949635598
+   },
+   "ms": {
+    "rule": 0.23869999999988067,
+    "monthly": 0.4246000000002823,
+    "hourly": 13.773299999998926
+   }
+  }
+ ]
+}
