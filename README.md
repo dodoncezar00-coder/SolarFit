@@ -83,7 +83,7 @@ The SHA-256 of `research/PREREGISTRATION.md` is stored in each result file. Expe
 | Aurora Solar Basic | ≈ US$159 / user / month (as reported from the vendor page) |
 | PVGIS (EU) | free, energy only, no Moldovan net billing |
 
-**Cost to build:** AI-assistant subscription (amount: _to be filled in by the author_), GitHub and Vercel free plans; working hours: _to be filled in by the author_.
+**Cost to build:** US$24 (Claude Pro subscription for the AI assistant); GitHub and Vercel free plans, so US$0 for hosting. Working time: about 6 hours by the author (his estimate), not priced.
 
 ## 6. Infomatrix checklist
 

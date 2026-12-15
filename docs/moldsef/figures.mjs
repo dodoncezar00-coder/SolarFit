@@ -171,7 +171,7 @@ export function tableCosts() {
     ['5 kWp system (780 €/kWp + 500 €)', `${n0(pv5)} lei`],
     ['10 kWp system (household limit)', `${n0(pv10)} lei`],
     ['5 kWh battery + hybrid inverter (assumption)', `${n0((e.batteryEurPerKwh * 5 + e.hybridPremiumEur) * e.leiPerEur)} lei`],
-    ['SolarFit (this project)', '0 lei to use; build cost: AI assistant subscription, free hosting'],
+    ['SolarFit (this project)', '0 lei to use; built for US$24 (AI assistant) + about 6 hours; free hosting'],
     ['PVsyst Professional (engineering)', '≈ CHF 700 per year (secondary sources)'],
     ['Aurora Solar Basic (installers)', '≈ US$159 per user per month (vendor page, as reported)'],
   ]

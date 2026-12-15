@@ -104,7 +104,7 @@ At the April 2024 credit, exports alone no longer pay for every panel, so the si
 
 ## 6. Economic analysis (30-point block)
 
-- **Unit cost of the product:** 0 lei per user. SolarFit is a static website on a free hosting plan; all calculations run in the user's browser, so there is no server cost per user. Build cost: an AI-assistant subscription (amount to be confirmed by the author) and the author's working hours.
+- **Unit cost of the product:** 0 lei per user. SolarFit is a static website on a free hosting plan; all calculations run in the user's browser, so there is no server cost per user. Build cost: US$24 (Claude Pro subscription for the AI assistant) and about 6 hours of the author's work (his estimate); hosting and code storage use free plans.
 - **Benefit per household:** +180,900 lei of 20-year value compared with the rule of thumb at 2026 prices (+216 %), from the registered experiment; at the 2024 credit level, +11,800 lei (+33 %).
 - **Scale:** 1,000 households choosing with SolarFit instead of the rule ≈ 181 million lei of extra value over 20 years (if each had the roof and connection for 10 kWp, which many will not; the planner limits the size by roof area).
 - **Commercial alternatives:** PVsyst Professional ≈ CHF 700/year; Aurora Solar Basic ≈ US$159/user/month; OpenSolar core app free but for installers; PVGIS free but without money or net billing. SolarFit is the only option in this list that is free, made for families and includes Moldovan net billing.
