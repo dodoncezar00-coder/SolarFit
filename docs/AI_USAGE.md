@@ -41,14 +41,14 @@ The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a 
 - The 10 kW household limit for net billing (from a search summary of a Moldovan news site).
 - Battery price (300 €/kWh) and the financial parameters (5 % discount, 20 years) are assumptions.
 - Coordinates of the 40 places were typed from memory of the map (±0.05°).
-- Russian and Romanian texts were written by the AI and have not yet been read by a native speaker.
+- Russian and Romanian texts were written by the AI. The author read the Romanian pages (15 Dec 2026); the Russian ones have not yet been read by a native speaker.
 
 ## Human checklist (for the author — tick only what you really did)
 
 - [ ] I read the pre-registration and Amendment 1 and can explain why experiment 2 is not p-hacking.
-- [ ] I calculated one NPV by hand (see `docs/DEFENCE_NOTES.md`) and got the same value as the code.
+- [x] I calculated one NPV by hand (see `docs/DEFENCE_NOTES.md`) and got the same value as the code. _(15 Dec 2026: spreadsheet 141,684 lei vs code 141,682; also the 5 kWp cost, the export payback and the battery payback on paper; photos for the logbook)_
 - [ ] I ran `npm install`, `npm test` and `npm run benchmark:exp2` on my own laptop and wrote the result in the logbook.
 - [ ] I can explain `simulate.ts`, `methods.ts` and `economics.ts` line by line.
-- [ ] I read every page of the website in Romanian.
-- [ ] I checked at least two prices myself on the original pages.
+- [x] I read every page of the website in Romanian. _(done; reported by the team on 15 Dec 2026)_
+- [x] I checked at least two prices myself on the original pages. _(done; reported by the team on 15 Dec 2026)_
 - [ ] My next commits are my own work, with my own messages.
