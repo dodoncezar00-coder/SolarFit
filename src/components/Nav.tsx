@@ -32,9 +32,9 @@ export function Nav() {
       <div className={`pointer-events-auto mx-auto flex max-w-[1500px] items-center gap-2 rounded-xl p-1.5 transition-colors ${scrolled || open ? 'bg-ink/70 backdrop-blur-md' : 'bg-transparent'}`}>
         <Link to={ROUTES.home} className="flex items-center gap-2 px-2 text-paper" aria-label="SolarFit">
           <Logo className="h-8 w-8" />
-          <span className="hidden text-lg font-medium tracking-tight sm:inline">solarfit</span>
+          <span className="hidden text-lg font-medium tracking-tight sm:inline lg:hidden xl:inline">solarfit</span>
         </Link>
-        <nav aria-label="Main" className="ml-2 hidden flex-1 gap-1.5 overflow-x-auto xl:flex">
+        <nav aria-label="Main" className="ml-2 hidden flex-1 gap-1.5 overflow-x-auto lg:flex">
           {NAV.map((key) => (
             <NavLink key={key} to={ROUTES[key]} end={key === 'home'} className={tab}>
               {({ isActive }) => (
@@ -60,16 +60,16 @@ export function Nav() {
               </button>
             ))}
           </div>
-          <Link to={ROUTES.planner} className="hidden rounded-md bg-lime px-4 py-2 text-[0.82rem] font-semibold text-night hover:bg-lime-2 sm:block">
+          <Link to={ROUTES.planner} className="hidden rounded-md bg-lime px-4 py-2 text-[0.82rem] font-semibold text-night hover:bg-lime-2 sm:block lg:hidden xl:block">
             {t.common.cta}
           </Link>
-          <button type="button" className="rounded-md bg-paper/90 px-3 py-2 text-[0.82rem] font-medium xl:hidden" aria-expanded={open} onClick={() => setOpen(!open)}>
+          <button type="button" className="rounded-md bg-paper/90 px-3 py-2 text-[0.82rem] font-medium lg:hidden" aria-expanded={open} onClick={() => setOpen(!open)}>
             {open ? t.common.close : t.common.menu}
           </button>
         </div>
       </div>
       {open && (
-        <nav aria-label="Main" className="pointer-events-auto mx-auto mt-2 grid max-w-[1500px] gap-1.5 rounded-xl bg-ink/90 p-2 backdrop-blur-md sm:grid-cols-2 xl:hidden">
+        <nav aria-label="Main" className="pointer-events-auto mx-auto mt-2 grid max-w-[1500px] gap-1.5 rounded-xl bg-ink/90 p-2 backdrop-blur-md sm:grid-cols-2 lg:hidden">
           {NAV.map((key) => (
             <NavLink key={key} to={ROUTES[key]} end={key === 'home'} className={tab}>
               {t.nav[key]}

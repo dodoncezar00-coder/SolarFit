@@ -146,6 +146,9 @@ export const ro: Translation = {
     winter: 'Ianuarie',
     months: ['ian', 'feb', 'mar', 'apr', 'mai', 'iun', 'iul', 'aug', 'sep', 'oct', 'nov', 'dec'],
     timing: 'Calculat în {ms} ms pe acest dispozitiv.',
+    kwpExplain: 'kWp (kilowatt-vârf) este puterea panourilor în plin soare. 1 kWp înseamnă cam 2 panouri, ocupă circa 5 m² de acoperiș și produce cam 1.250 kWh pe an în Moldova.',
+    researchLink: 'De unde știm că funcționează? Vezi cercetarea',
+    roofPresets: 'Alegere rapidă:',
     disclaimer: 'O estimare pentru învățare și planificare, nu o ofertă. Orientarea acoperișului, umbrele și oferta unui instalator pot schimba rezultatul. Profilul de consum este un model, nu contorul tău.',
   },
   atlas: {
@@ -182,6 +185,8 @@ export const ro: Translation = {
     stars: ['Încearcă să muți panourile din umbră.', 'Bine! Câteva panouri sunt încă în umbră.', 'Acoperiș perfect! Umbrele nu te ating.'],
     showBest: 'Arată cea mai bună așezare',
     next: 'Nivelul următor',
+    preview: 'Vezi umbrele',
+    tip: 'Sfat: apasă „Vezi umbrele” sau mută cursorul orei înainte să pui panourile. Țiglele întunecate sunt în umbră la ora aceea.',
     lesson: 'De ce contează: un singur panou umbrit dintr-un șir le poate trage în jos pe celelalte. Instalatorii verifică umbrele înainte de ofertă. Datele reale SolarFit includ deja umbra dealurilor de la orizont (din PVGIS), dar nu și coșul tău.',
     north: 'N',
     south: 'S',

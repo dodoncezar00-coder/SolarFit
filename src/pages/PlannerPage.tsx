@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { ROUTES } from '../constants/routes'
 import { Container } from '../components/Container'
 import { PageHeader } from '../components/PageHeader'
 import { useLanguage } from '../i18n/LanguageContext'
@@ -157,6 +159,14 @@ export function PlannerPage() {
               </span>
               <input type="range" min={5} max={80} step={5} value={roof} onChange={(e) => setRoof(+e.target.value)} className="mt-3" />
               <span className="mt-1 block text-sm text-ink/60">{fill(p.roofHint, { kwp: fmt(lang, maxKwp, 1) })}</span>
+              <span className="mt-2 flex flex-wrap items-center gap-2 text-sm">
+                <span className="text-ink/60">{p.roofPresets}</span>
+                {[10, 20, 40, 60].map((m) => (
+                  <button key={m} type="button" onClick={() => setRoof(m)} aria-pressed={roof === m} className={`rounded-md border px-3 py-1.5 ${roof === m ? 'border-night bg-night text-paper' : 'border-sand bg-paper hover:bg-white'}`}>
+                    {m} m²
+                  </button>
+                ))}
+              </span>
             </label>
 
             <details className="rounded-md border border-sand p-4">
@@ -187,6 +197,7 @@ export function PlannerPage() {
                     <>
                       <h2 className="mt-4 text-[clamp(2.2rem,5vw,4rem)] leading-none">{fill(p.resultTitle, { kwp: fmt(lang, best.kwp, 1) })}</h2>
                       <p className="mt-2 text-xl text-lime">{best.batteryKwh > 0 ? fill(p.withBattery, { kwh: best.batteryKwh }) : p.noBattery}</p>
+                      <p className="mt-3 max-w-2xl text-sm text-paper/65">{p.kwpExplain}</p>
                       <dl className="mt-8 grid gap-px overflow-hidden rounded-xl bg-paper/10 sm:grid-cols-3">
                         <Stat k={p.cost} v={`${lei(lang, capexLei(best.kwp, best.batteryKwh, econ))} ${t.common.lei}`} />
                         <Stat k={p.savings} v={`${lei(lang, best.savings)} ${t.common.lei}`} />
@@ -260,6 +271,9 @@ export function PlannerPage() {
                   </div>
                 </div>
                 <p className="text-sm text-ink/60">{p.disclaimer}</p>
+                <Link to={ROUTES.research} className="btn-lime">
+                  {p.researchLink} →
+                </Link>
               </>
             )}
           </div>

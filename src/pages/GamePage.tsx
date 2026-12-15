@@ -70,6 +70,23 @@ export function GamePage() {
     setLayout((l) => (l.includes(cell) ? l.filter((c) => c !== cell) : l.length < level.panels ? [...l, cell] : l))
   }
 
+  /** Plays the day without scoring, so players can see where the shadows fall. */
+  function preview() {
+    cancelAnimationFrame(raf.current)
+    setPlaying(true)
+    const t0 = performance.now()
+    const tick = (now: number) => {
+      const f = Math.min(1, (now - t0) / 5000)
+      setHour(DAY_START + f * (DAY_END - DAY_START))
+      if (f < 1) raf.current = requestAnimationFrame(tick)
+      else {
+        setPlaying(false)
+        setHour(12)
+      }
+    }
+    raf.current = requestAnimationFrame(tick)
+  }
+
   function play() {
     if (layout.length !== level.panels) return
     cancelAnimationFrame(raf.current)
@@ -192,6 +209,7 @@ export function GamePage() {
               </svg>
             </div>
             <p className="mt-3 text-sm text-ink/60">{g.hint}</p>
+            <p className="mt-1 text-sm font-medium text-ink/80">{g.tip}</p>
           </div>
 
           <aside className="space-y-4">
@@ -211,6 +229,9 @@ export function GamePage() {
               <div className="mt-5 grid gap-2">
                 <button type="button" className="btn-lime disabled:opacity-40" disabled={playing || layout.length !== level.panels} onClick={play}>
                   {result === null ? g.play : g.replay}
+                </button>
+                <button type="button" className="rounded-md border border-lime/60 px-4 py-2.5 text-sm text-lime hover:bg-paper/10 disabled:opacity-40" disabled={playing} onClick={preview}>
+                  {g.preview}
                 </button>
                 <button type="button" className="rounded-md border border-paper/25 px-4 py-2.5 text-sm hover:bg-paper/10 disabled:opacity-40" disabled={playing} onClick={() => (setLayout([]), setResult(null), setCollected(0))}>
                   {g.clear}

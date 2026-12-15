@@ -144,6 +144,9 @@ export const en = {
     winter: 'January',
     months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     timing: 'Computed in {ms} ms on this device.',
+    kwpExplain: 'kWp (kilowatt-peak) is the power of the panels in full sun. 1 kWp is about 2 panels, needs about 5 m² of roof and makes about 1,250 kWh a year in Moldova.',
+    researchLink: 'How do we know this works? See the research',
+    roofPresets: 'Quick choice:',
     disclaimer: 'An estimate for learning and planning, not an offer. Your roof’s direction, shading and an installer’s quote can change the result. The use profile is a model, not your meter.',
   },
   atlas: {
@@ -180,6 +183,8 @@ export const en = {
     stars: ['Try moving panels out of the shadows.', 'Good! A few panels still sit in shade.', 'Perfect roof! Shadows can’t touch you.'],
     showBest: 'Show the best layout',
     next: 'Next level',
+    preview: 'Preview the shadows',
+    tip: 'Tip: press “Preview the shadows” or drag the time slider before placing panels. Dark tiles are in shade at that hour.',
     lesson: 'Why it matters: one shaded panel in a string can pull the others down. Installers check shading before they quote. SolarFit’s real data already includes the shadow of hills on the horizon (from PVGIS), but not your chimney.',
     north: 'N',
     south: 'S',
