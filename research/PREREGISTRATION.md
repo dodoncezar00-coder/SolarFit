@@ -99,4 +99,29 @@ the lowest and highest 2026 months) and to battery price (150 €/kWh).
 
 ## Amendments
 
-(none)
+### Amendment 1 — 2026-12-15, written after the registered run and before experiment 2
+
+**What the registered run showed (reported unchanged in `results/benchmark.json`):** at an export
+credit of 2.87 lei/kWh every extra kWp pays for itself from exported energy alone, so B, C and the
+oracle all chose the 10 kWp maximum in all 120 homes. H2 is therefore *not supported* (C = B exactly),
+and H3/H4 hold only trivially (no method or oracle ever chose a battery). H1 is supported. These verdicts
+stand.
+
+**Why a second experiment:** the advantage of hourly sizing can only appear when an exported kWh is
+worth too little to pay for a panel, which is when self-consumption decides the size. That happened in
+real life recently: Premier Energy's credit was 1.19–1.27 lei/kWh from January to June 2024. A second,
+separately registered experiment tests that regime. Nothing else changes (same 120 homes, seeds,
+years, prices, code).
+
+**Experiment 2:** export credit = **1.19 lei/kWh** (lowest monthly value of 2024, Apr 2024).
+
+- **H6** — C beats B: mean NPV(C) − NPV(B) > 0 with paired-bootstrap CI lower bound > 0, **and** the gain is
+  ≥ 5 % of |mean NPV(B)|.
+- **H7** — C beats A: same rule, gain ≥ 10 % of |mean NPV(A)|.
+- **H8** — C keeps ≥ 95 % of the hindsight optimum (mean NPV(C) / mean NPV(oracle) ≥ 0.95).
+- **H9** — C's battery decision matches the oracle in ≥ 90 % of homes.
+
+Verdict rules as in section 2. Written to `results/benchmark_exp2.json`.
+
+**Exploratory (not hypotheses):** a sweep of the export credit from 0.75 to 3.00 lei/kWh in 0.25 steps,
+reporting mean NPV of A, B, C and the oracle, to show at which credit the methods start to differ.
