@@ -13,9 +13,12 @@
     "test": "vitest run",
     "data:fetch": "node research/fetchPvgis.ts",
     "benchmark": "node research/benchmark.ts",
+    "benchmark:exp2": "node research/benchmarkExp2.ts",
     "docs:moldsef": "node docs/moldsef/build.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.1",
+    "@fontsource/geist-mono": "^5.3.1",
     "@tailwindcss/vite": "^4.3.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
