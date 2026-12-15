@@ -1,7 +1,7 @@
 **THEMATIC CATEGORY:** III. Information Technology\
 **PROJECT TITLE:** SolarFit — Hour-by-Hour Rooftop Solar Sizing for Moldovan Households under Net Billing, with a Free Interactive Web Planner (UN SDG 7)\
 **AUTHORS:** Cezar DODON\
-**GRADE:** ______\
+**GRADE:** Grade 12\
 **INSTITUTION:** Liceul Teoretic „Orizont”, filiala Durlești
 
 ## 1. AIM OF THE RESEARCH & SCIENTIFIC HYPOTHESIS

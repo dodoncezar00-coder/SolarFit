@@ -1,7 +1,7 @@
 # Laboratory Logbook (Jurnalul de evidență — Anexa 3) — SolarFit
 
 **Author:** Cezar DODON · **Supervisor:** Azamat Jauysh\
-**Authorship:** single author (assumed; to be confirmed). The track guide asks for teams of two (Role A: Tech & AI; Role B: Research, UI & Economics), so here one author covers both roles. Supervisor's approval to work alone: ☐ (signature: ______________)
+**Authorship:** single author (confirmed by the team on 15 December 2026). The track guide asks for teams of two (Role A: Tech & AI; Role B: Research, UI & Economics), so here one author covers both roles. Supervisor's approval to work alone: ☐ (signature: ______________)
 
 **How to read it.** Entry #1 was drafted on 15 December 2026 by the AI coding assistant (Claude Code; see `docs/AI_USAGE.md`) from the Git history and the result files, so it says what was done, not who typed it. **The author writes in the "Author's own part" column, in their own words, what they personally did and checked.** Every new entry is written by the author on the day it happens. Dates are never added afterwards.
 
