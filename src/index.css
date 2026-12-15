@@ -1,0 +1,147 @@
+@import '@fontsource-variable/outfit';
+@import '@fontsource/geist-mono/400.css';
+@import '@fontsource/geist-mono/500.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #efebe1;
+  --color-paper-2: #e6e0d2;
+  --color-sand: #cec5b0;
+  --color-ink: #373735;
+  --color-night: #20201b;
+  --color-night-2: #2b2b25;
+  --color-lime: #d4ff8f;
+  --color-lime-2: #b9ec67;
+  --color-sun: #ffc857;
+  --color-ember: #f08a4b;
+  --color-sky: #8fd3ff;
+  --font-sans: 'Outfit Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'Cascadia Mono', monospace;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-night);
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.025em;
+  font-weight: 500;
+}
+
+/* "■ THE TECH"-style section label */
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.label::before {
+  content: '';
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--color-lime-2);
+  flex: none;
+}
+.label-dark::before {
+  background: var(--color-lime);
+}
+
+.btn-lime {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.45rem;
+  background: var(--color-lime);
+  color: var(--color-night);
+  padding: 0.85rem 1.3rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-lime:hover {
+  background: var(--color-lime-2);
+}
+.btn-lime:active {
+  transform: translateY(1px);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.45rem;
+  border: 1px solid color-mix(in srgb, var(--color-ink) 25%, transparent);
+  padding: 0.8rem 1.2rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+.btn-ghost:hover {
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+}
+
+.card {
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, white 45%, var(--color-paper));
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type='range'] {
+  accent-color: var(--color-ink);
+  width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-night);
+  outline-offset: 2px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media print {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

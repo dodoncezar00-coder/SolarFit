@@ -10,6 +10,8 @@ export interface SizingInput {
   startUtcMs: number
   tariff: number
   econ?: Econ
+  /** largest system that fits (roof or connection); default and benchmark: 10 kWp */
+  maxKwp?: number
 }
 
 export interface Choice {
@@ -24,6 +26,7 @@ export const MAX_KWP = 10
 export const KWP_STEP = 0.5
 export const BATTERY_OPTIONS = [0, 5, 10] as const
 const SIZES = Array.from({ length: MAX_KWP / KWP_STEP + 1 }, (_, i) => i * KWP_STEP)
+const sizesFor = (input: SizingInput) => SIZES.filter((k) => k <= (input.maxKwp ?? MAX_KWP) + 1e-9)
 
 const sum = (xs: ArrayLike<number>) => {
   let s = 0
@@ -35,7 +38,8 @@ const years = (input: SizingInput) => Math.min(input.pv.length, input.load.lengt
 /** A — installer rule of thumb: cover the yearly use, assuming 1,200 kWh per kWp. */
 export function ruleOfThumb(input: SizingInput): Choice {
   const annual = sum(input.load) / years(input)
-  const kwp = Math.min(MAX_KWP, Math.round(annual / 1200 / KWP_STEP) * KWP_STEP)
+  const cap = Math.floor((input.maxKwp ?? MAX_KWP) / KWP_STEP) * KWP_STEP
+  const kwp = Math.min(cap, Math.round(annual / 1200 / KWP_STEP) * KWP_STEP)
   return { kwp, batteryKwh: 0 }
 }
 
@@ -47,7 +51,7 @@ export function monthlyBalance(input: SizingInput): Choice {
   const loadM = monthlyTotals(input.load, input.startUtcMs, 1 / y)
   let best: Choice = { kwp: 0, batteryKwh: 0 }
   let bestValue = 0
-  for (const kwp of SIZES) {
+  for (const kwp of sizesFor(input)) {
     let self = 0
     let exp = 0
     for (let m = 0; m < 12; m++) {
@@ -71,7 +75,7 @@ export function hourlyOptimiser(input: SizingInput): Choice {
   let best: Choice = { kwp: 0, batteryKwh: 0 }
   let bestValue = 0
   for (const batteryKwh of BATTERY_OPTIONS) {
-    for (const kwp of SIZES) {
+    for (const kwp of sizesFor(input)) {
       if (kwp === 0 && batteryKwh > 0) continue // a battery with no panels earns nothing under net billing
       const f = simulate(input.pv, input.load, kwp, batteryKwh)
       const value = npv(kwp, batteryKwh, yearlySavings(f.self, f.export, input.tariff, e), e)
@@ -97,4 +101,25 @@ export function valueOf(choice: Choice, input: SizingInput): { npv: number; savi
   const f = simulate(input.pv, input.load, choice.kwp, choice.batteryKwh)
   const savings = yearlySavings(f.self, f.export, input.tariff, e)
   return { npv: npv(choice.kwp, choice.batteryKwh, savings, e), savings, selfShare: f.pv > 0 ? (f.pv - f.export) / f.pv : 0 }
+}
+
+export interface GridPoint extends Choice {
+  npv: number
+  savings: number
+  flows: ReturnType<typeof simulate>
+}
+
+/** Every size × battery option with its 20-year value (used by the planner's chart). */
+export function valueGrid(input: SizingInput): GridPoint[] {
+  const e = input.econ ?? defaultEcon()
+  const out: GridPoint[] = []
+  for (const batteryKwh of BATTERY_OPTIONS) {
+    for (const kwp of sizesFor(input)) {
+      if (kwp === 0 && batteryKwh > 0) continue
+      const flows = simulate(input.pv, input.load, kwp, batteryKwh)
+      const savings = kwp === 0 ? 0 : yearlySavings(flows.self, flows.export, input.tariff, e)
+      out.push({ kwp, batteryKwh, npv: npv(kwp, batteryKwh, savings, e), savings, flows })
+    }
+  }
+  return out
 }
