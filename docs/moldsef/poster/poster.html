@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>SolarFit — A0 poster</title><style>
+@font-face { font-family: Outfit; src: url(file:///D:/IT/SolarFit/node_modules/@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900 }
+@page { size: 841mm 1189mm; margin: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+body { width: 841mm; height: 1189mm; overflow: hidden; background: #efebe1; color: #20201b; font-family: Outfit, 'Segoe UI', sans-serif; font-size: 17pt; line-height: 1.32 }
+header { background: #20201b; color: #efebe1; padding: 26mm 30mm 20mm; position: relative; overflow: hidden }
+header .glow { position: absolute; inset: 0; background: radial-gradient(circle at 85% 20%, rgba(212,255,143,.35), transparent 45%), radial-gradient(circle at 70% 90%, rgba(255,200,87,.25), transparent 40%) }
+.label { font-family: Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; font-size: 14pt; display: flex; align-items: center; gap: 4mm }
+.label::before { content: ''; width: 4mm; height: 4mm; background: #b9ec67 }
+header h1 { font-size: 118pt; font-weight: 500; letter-spacing: -.03em; line-height: 1; margin-top: 8mm; position: relative }
+header .sub { font-size: 30pt; max-width: 640mm; margin-top: 6mm; color: #e6e0d2; position: relative }
+header .who { margin-top: 10mm; font-size: 18pt; color: #cec5b0; position: relative }
+main { padding: 14mm 22mm 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10mm }
+section { background: #f7f4ed; border-radius: 6mm; padding: 9mm 10mm }
+section.dark { background: #20201b; color: #efebe1 }
+section h2 { font-size: 32pt; font-weight: 500; letter-spacing: -.02em; margin: 3mm 0 4mm; line-height: 1.05 }
+.num { font-size: 15pt; font-family: Consolas, monospace; color: #7a756a }
+.dark .num { color: #b9ec67 }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 3mm }
+.fact b { display: block; font-size: 36pt; font-weight: 500; line-height: 1 }
+.fact span { font-size: 13.5pt; color: #4b4840 }
+.dark .fact span { color: #cec5b0 }
+ul { padding-left: 7mm } li { margin-bottom: 2mm }
+table { width: 100%; border-collapse: collapse; font-size: 13.5pt; margin-top: 3mm }
+th, td { text-align: left; padding: 1.6mm 2mm; border-bottom: .4mm solid #ddd6c6 } th { font-weight: 600 }
+.chip { font-family: Consolas, monospace; font-size: 11pt; text-transform: uppercase; padding: .6mm 2mm; border-radius: 1.5mm; white-space: nowrap }
+.supported { background: #d4ff8f } .partially-supported { background: #ffc857 } .not-supported { background: #f0a37a }
+svg { width: 100%; height: auto; display: block; margin-top: 3mm }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 4mm }
+.shots img { width: 100%; border-radius: 3mm; display: block; aspect-ratio: 1440 / 900; object-fit: cover; object-position: top }
+.big { font-size: 58pt; font-weight: 500; line-height: 1; color: #20201b }
+.dark .big { color: #d4ff8f }
+.span2 { grid-column: span 2 }
+footer { padding: 8mm 22mm; font-size: 11.5pt; color: #5d594f; display: flex; justify-content: space-between; gap: 10mm }
+</style></head><body>
+<header><div class="glow"></div>
+<p class="label" style="position:relative">UN Sustainable Development Goal 7 · Affordable and clean energy</p>
+<h1>SolarFit</h1>
+<p class="sub">Hour-by-hour rooftop solar sizing for Moldovan homes under net billing, with a free web planner.</p>
+<p class="who">Cezar DODON · Liceul Teoretic „Orizont”, filiala Durlești · Supervisor: Azamat Jauysh · MoldSEF III. Information Technology · Infomatrix: Software Development</p>
+</header>
+<main>
+<section class="dark"><p class="label">01 · The problem</p><h2>Power got expensive. Solar got confusing.</h2>
+<div class="facts">
+<div class="fact"><b>≈ 80 %</b><span>of Moldova's electricity was imported in 2025 (IES Lublin)</span></div>
+<div class="fact"><b>4.58–4.99</b><span>lei/kWh: household tariffs approved by ANRE on 25 Nov 2026 (+26–29 %)</span></div>
+<div class="fact"><b>2.87</b><span>lei/kWh: average net-billing credit for an exported kWh in 2026 (Premier Energy)</span></div>
+<div class="fact"><b>1,200</b><span>kWh per kWp: the rule of thumb most families still hear (size = yearly use / 1,200)</span></div>
+</div></section>
+
+<section><p class="label">02 · Hypotheses (registered before any code)</p><h2>Does hourly sizing pay?</h2>
+<table><tbody>
+<tr><td>H1 · C beats rule of thumb A by ≥ 10 %</td><td><span class="chip supported">supported</span></td></tr>
+<tr><td>H2 · C beats monthly balance B by ≥ 5 %</td><td><span class="chip not-supported">not supported</span></td></tr>
+<tr><td>H3 · C keeps ≥ 95 % of hindsight optimum</td><td><span class="chip supported">supported</span></td></tr>
+<tr><td>H4 · battery decision right in ≥ 90 %</td><td><span class="chip supported">supported</span></td></tr>
+<tr><td>H5 · C runs in &lt; 250 ms per home</td><td><span class="chip supported">supported</span></td></tr>
+<tr><td colspan="2"><i>Amendment 1, registered before experiment 2 (credit 1.19 lei):</i></td></tr>
+<tr><td>H6 · C beats B by ≥ 5 %</td><td><span class="chip partially-supported">partially supported</span></td></tr>
+<tr><td>H7 · C beats A by ≥ 10 %</td><td><span class="chip supported">supported</span></td></tr>
+<tr><td>H8 · C keeps ≥ 95 % of optimum</td><td><span class="chip supported">supported</span></td></tr>
+<tr><td>H9 · battery decision right in ≥ 90 %</td><td><span class="chip supported">supported</span></td></tr>
+</tbody></table></section>
+
+<section class="span2"><p class="label">03 · Method</p><h2>120 homes · 40 places · sized on 2015–2019, judged on 2020–2023</h2>
+<div style="display:grid;grid-template-columns:1.15fr 1fr;gap:8mm;align-items:center">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" font-family="Times New Roman, serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#20201b"/></marker></defs><rect x="8" y="10" width="150" height="44" rx="6" fill="#f3f0e8" stroke="#20201b"/><text x="83" y="28" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">PVGIS 5.3 (EU JRC)</text><text x="83" y="44" font-size="10.5" text-anchor="middle" fill="#333">hourly PV, 40 places, 2015–23</text><rect x="8" y="82" width="150" height="44" rx="6" fill="#f3f0e8" stroke="#20201b"/><text x="83" y="100" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Load model</text><text x="83" y="116" font-size="10.5" text-anchor="middle" fill="#333">3 household types, seeded</text><rect x="8" y="154" width="150" height="44" rx="6" fill="#f3f0e8" stroke="#20201b"/><text x="83" y="172" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Prices (ANRE, Premier)</text><text x="83" y="188" font-size="10.5" text-anchor="middle" fill="#333">tariff, credit, € costs</text><rect x="220" y="60" width="190" height="90" rx="6" fill="#20201b" stroke="#20201b"/><text x="315" y="78" font-size="12" font-weight="bold" text-anchor="middle" fill="#d4ff8f">Sizing engine (TypeScript)</text><text x="315" y="94" font-size="10.5" text-anchor="middle" fill="#efebe1">simulate · net billing · NPV</text><text x="315" y="120" font-size="10.5" text-anchor="middle" fill="#efebe1">methods A, B, C · 63 options</text><text x="315" y="136" font-size="10.5" text-anchor="middle" fill="#efebe1">36 unit tests</text><rect x="470" y="10" width="162" height="44" rx="6" fill="#f3f0e8" stroke="#20201b"/><text x="551" y="28" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Web app (React)</text><text x="551" y="44" font-size="10.5" text-anchor="middle" fill="#333">planner · atlas · game</text><rect x="470" y="82" width="162" height="44" rx="6" fill="#f3f0e8" stroke="#20201b"/><text x="551" y="100" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Benchmark (Node)</text><text x="551" y="116" font-size="10.5" text-anchor="middle" fill="#333">120 homes · 2 experiments</text><rect x="470" y="154" width="162" height="44" rx="6" fill="#f3f0e8" stroke="#20201b"/><text x="551" y="172" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Documents & poster</text><text x="551" y="188" font-size="10.5" text-anchor="middle" fill="#333">built from result files</text><line x1="158" y1="32" x2="220" y2="85" stroke="#20201b" marker-end="url(#a)"/><line x1="158" y1="104" x2="220" y2="105" stroke="#20201b" marker-end="url(#a)"/><line x1="158" y1="176" x2="220" y2="125" stroke="#20201b" marker-end="url(#a)"/><line x1="410" y1="85" x2="470" y2="32" stroke="#20201b" marker-end="url(#a)"/><line x1="410" y1="105" x2="470" y2="104" stroke="#20201b" marker-end="url(#a)"/><line x1="560" y1="126" x2="560" y2="154" stroke="#20201b" marker-end="url(#a)"/></svg>
+<ul>
+<li><b>Sun:</b> PVGIS 5.3 hourly PV, 1 kWp south 35°, 78,888 hours per place.</li>
+<li><b>Homes:</b> 3 synthetic types (away at work, home all day, electric-heavy), 1,500–7,000 kWh/year.</li>
+<li><b>A</b> rule of thumb · <b>B</b> monthly balance · <b>C</b> SolarFit: 21 sizes × 3 batteries, every hour, net billing, 20-year NPV.</li>
+<li>Paired bootstrap 95 % CI, 10,000 resamples · 36 unit tests · SHA-256 of the plan stored with the results.</li>
+</ul></div></section>
+
+<section><p class="label">04 · Experiment 1 · 2026 prices</p><h2>The rule of thumb leaves most of the roof unused.</h2>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" font-family="Times New Roman, serif"><line x1="58" x2="630" y1="220" y2="220" stroke="#ddd"/><text x="52" y="224" font-size="11" text-anchor="end">0k</text><line x1="58" x2="630" y1="168.5" y2="168.5" stroke="#ddd"/><text x="52" y="172.5" font-size="11" text-anchor="end">66k</text><line x1="58" x2="630" y1="117" y2="117" stroke="#ddd"/><text x="52" y="121" font-size="11" text-anchor="end">132k</text><line x1="58" x2="630" y1="65.5" y2="65.5" stroke="#ddd"/><text x="52" y="69.5" font-size="11" text-anchor="end">198k</text><line x1="58" x2="630" y1="14" y2="14" stroke="#ddd"/><text x="52" y="18" font-size="11" text-anchor="end">265k</text><rect x="78" y="154.80814217986247" width="55.5" height="65.19185782013753" fill="#b8ae96"/><text x="105.75" y="150.80814217986247" font-size="10.5" text-anchor="middle">84k</text><rect x="139.5" y="14" width="55.5" height="206" fill="#7aa63a"/><text x="167.25" y="10" font-size="10.5" text-anchor="middle">265k</text><rect x="201" y="14" width="55.5" height="206" fill="#20201b"/><text x="228.75" y="10" font-size="10.5" text-anchor="middle">265k</text><rect x="262.5" y="14" width="55.5" height="206" fill="#d08a2e"/><text x="290.25" y="10" font-size="10.5" text-anchor="middle">265k</text><text x="201" y="238" font-size="12" text-anchor="middle">Experiment 1 · credit 2.87 lei/kWh</text><rect x="364" y="191.89509218854695" width="55.5" height="28.104907811453046" fill="#b8ae96"/><text x="391.75" y="187.89509218854695" font-size="10.5" text-anchor="middle">36k</text><rect x="425.5" y="183.21213697228816" width="55.5" height="36.787863027711836" fill="#7aa63a"/><text x="453.25" y="179.21213697228816" font-size="10.5" text-anchor="middle">47k</text><rect x="487" y="182.73037431992998" width="55.5" height="37.26962568007002" fill="#20201b"/><text x="514.75" y="178.73037431992998" font-size="10.5" text-anchor="middle">48k</text><rect x="548.5" y="182.66172335535114" width="55.5" height="37.33827664464886" fill="#d08a2e"/><text x="576.25" y="178.66172335535114" font-size="10.5" text-anchor="middle">48k</text><text x="487" y="238" font-size="12" text-anchor="middle">Experiment 2 · credit 1.19 lei/kWh</text><rect x="58" y="248" width="12" height="9" fill="#b8ae96"/><text x="74" y="256" font-size="11">A · rule of thumb</text><rect x="208" y="248" width="12" height="9" fill="#7aa63a"/><text x="224" y="256" font-size="11">B · monthly balance</text><rect x="358" y="248" width="12" height="9" fill="#20201b"/><text x="374" y="256" font-size="11">C · SolarFit hourly</text><rect x="508" y="248" width="12" height="9" fill="#d08a2e"/><text x="524" y="256" font-size="11">hindsight optimum</text><text x="12" y="94" font-size="11" transform="rotate(-90 12 94)" text-anchor="middle">mean 20-year NPV, lei</text></svg>
+<p style="margin-top:3mm"><span class="big">+180,902 lei</span><br>per home over 20 years, C vs A (95 % CI 175,614–186,031). B = C: at 2.87 lei an exported kWh already pays for a panel, so both build the 10 kW maximum.</p></section>
+
+<section><p class="label">05 · When does hourly matter? (exploratory)</p><h2>Only when the export credit is low.</h2>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" font-family="Times New Roman, serif"><line x1="58" x2="628" y1="214" y2="214" stroke="#ddd"/><text x="52" y="218" font-size="11" text-anchor="end">0k</text><line x1="58" x2="628" y1="113" y2="113" stroke="#ddd"/><text x="52" y="117" font-size="11" text-anchor="end">141k</text><line x1="58" x2="628" y1="12" y2="12" stroke="#ddd"/><text x="52" y="16" font-size="11" text-anchor="end">281k</text><text x="58" y="230" font-size="10.5" text-anchor="middle">0.75</text><text x="121.33333333333333" y="230" font-size="10.5" text-anchor="middle">1.00</text><text x="184.66666666666666" y="230" font-size="10.5" text-anchor="middle">1.25</text><text x="248" y="230" font-size="10.5" text-anchor="middle">1.50</text><text x="311.3333333333333" y="230" font-size="10.5" text-anchor="middle">1.75</text><text x="374.6666666666667" y="230" font-size="10.5" text-anchor="middle">2.00</text><text x="438" y="230" font-size="10.5" text-anchor="middle">2.25</text><text x="501.3333333333333" y="230" font-size="10.5" text-anchor="middle">2.50</text><text x="564.6666666666666" y="230" font-size="10.5" text-anchor="middle">2.75</text><text x="628" y="230" font-size="10.5" text-anchor="middle">3.00</text><text x="349" y="246" font-size="11.5" text-anchor="middle">net billing credit for exported energy, lei/kWh (2026 average: 2.87)</text><polyline fill="none" stroke="#b8ae96" stroke-width="2" points="58,197.042119854126 121.33333333333333,191.9534707878248 184.66666666666666,186.8648217215236 248,181.7761726552224 311.3333333333333,176.6875235889212 374.6666666666667,171.59887452262 438,166.51022545631886 501.3333333333333,161.4215763900176 564.6666666666666,156.3329273237164 628,151.2442782574152"/><polyline fill="none" stroke="#7aa63a" stroke-width="2" stroke-dasharray="6 4" points="58,203.91509874815023 121.33333333333333,193.1884904842303 184.66666666666666,174.49719194440158 248,151.14656882338315 311.3333333333333,127.95547401948595 374.6666666666667,104.76437921558876 438,81.57328441169155 501.3333333333333,58.38218960779442 564.6666666666666,35.19109480389728 628,12"/><polyline fill="none" stroke="#20201b" stroke-width="2.6" points="58,196.55632824387465 121.33333333333333,191.0187487123724 184.66666666666666,174.2153428030743 248,151.14656882338315 311.3333333333333,127.95547401948595 374.6666666666667,104.76437921558876 438,81.57328441169155 501.3333333333333,58.38218960779442 564.6666666666666,35.19109480389728 628,12"/><rect x="68" y="18" width="14" height="3" fill="#b8ae96"/><text x="86" y="23" font-size="11">A · rule of thumb</text><rect x="68" y="33" width="14" height="3" fill="#7aa63a"/><text x="86" y="38" font-size="11">B · monthly balance</text><rect x="68" y="48" width="14" height="3" fill="#20201b"/><text x="86" y="53" font-size="11">C · SolarFit hourly</text></svg>
+<p style="margin-top:3mm">At 1.19 lei (April 2024) C beat B by just <b>+1.3 %</b> (CI 438–808 lei); at 1.00 lei by +10 %; at 0.75 lei by +73 %.</p></section>
+
+<section><p class="label">06 · Batteries and speed</p><h2>Right about batteries in 97.5 % of homes.</h2>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="640" font-family="Times New Roman, serif"><text x="8" y="14" font-size="11.5" font-weight="bold">A (acc. 84.2 %)</text><rect x="8" y="22" width="52" height="40" fill="#e3f6c4" stroke="#999" stroke-width="0.5"/><text x="34" y="40" font-size="14" text-anchor="middle">0</text><text x="34" y="55" font-size="9.5" text-anchor="middle">TP</text><rect x="64" y="22" width="52" height="40" fill="#f1eee6" stroke="#999" stroke-width="0.5"/><text x="90" y="40" font-size="14" text-anchor="middle">0</text><text x="90" y="55" font-size="9.5" text-anchor="middle">FP</text><rect x="8" y="66" width="52" height="40" fill="#f6c9ae" stroke="#999" stroke-width="0.5"/><text x="34" y="84" font-size="14" text-anchor="middle">19</text><text x="34" y="99" font-size="9.5" text-anchor="middle">FN</text><rect x="64" y="66" width="52" height="40" fill="#e3f6c4" stroke="#999" stroke-width="0.5"/><text x="90" y="84" font-size="14" text-anchor="middle">101</text><text x="90" y="99" font-size="9.5" text-anchor="middle">TN</text><text x="143" y="14" font-size="11.5" font-weight="bold">B (acc. 84.2 %)</text><rect x="143" y="22" width="52" height="40" fill="#e3f6c4" stroke="#999" stroke-width="0.5"/><text x="169" y="40" font-size="14" text-anchor="middle">0</text><text x="169" y="55" font-size="9.5" text-anchor="middle">TP</text><rect x="199" y="22" width="52" height="40" fill="#f1eee6" stroke="#999" stroke-width="0.5"/><text x="225" y="40" font-size="14" text-anchor="middle">0</text><text x="225" y="55" font-size="9.5" text-anchor="middle">FP</text><rect x="143" y="66" width="52" height="40" fill="#f6c9ae" stroke="#999" stroke-width="0.5"/><text x="169" y="84" font-size="14" text-anchor="middle">19</text><text x="169" y="99" font-size="9.5" text-anchor="middle">FN</text><rect x="199" y="66" width="52" height="40" fill="#e3f6c4" stroke="#999" stroke-width="0.5"/><text x="225" y="84" font-size="14" text-anchor="middle">101</text><text x="225" y="99" font-size="9.5" text-anchor="middle">TN</text><text x="278" y="14" font-size="11.5" font-weight="bold">C (acc. 97.5 %)</text><rect x="278" y="22" width="52" height="40" fill="#e3f6c4" stroke="#999" stroke-width="0.5"/><text x="304" y="40" font-size="14" text-anchor="middle">16</text><text x="304" y="55" font-size="9.5" text-anchor="middle">TP</text><rect x="334" y="22" width="52" height="40" fill="#f1eee6" stroke="#999" stroke-width="0.5"/><text x="360" y="40" font-size="14" text-anchor="middle">0</text><text x="360" y="55" font-size="9.5" text-anchor="middle">FP</text><rect x="278" y="66" width="52" height="40" fill="#f6c9ae" stroke="#999" stroke-width="0.5"/><text x="304" y="84" font-size="14" text-anchor="middle">3</text><text x="304" y="99" font-size="9.5" text-anchor="middle">FN</text><rect x="334" y="66" width="52" height="40" fill="#e3f6c4" stroke="#999" stroke-width="0.5"/><text x="360" y="84" font-size="14" text-anchor="middle">101</text><text x="360" y="99" font-size="9.5" text-anchor="middle">TN</text><text x="8" y="144" font-size="10">rows: method says buy / skip · columns: hindsight buy / skip</text><text x="430" y="14" font-size="11.5" font-weight="bold">Median run time per home (ms, log scale)</text><text x="430" y="38" font-size="10.5">A</text><rect x="444" y="28" width="25.750449348973355" height="14" fill="#b8ae96"/><text x="473.75044934897335" y="39" font-size="10.5">0.04</text><text x="430" y="70" font-size="10.5">B</text><rect x="444" y="60" width="70.35855832538063" height="14" fill="#7aa63a"/><text x="518.3585583253806" y="71" font-size="10.5">0.43</text><text x="430" y="102" font-size="10.5">C</text><rect x="444" y="92" width="133.9364634941224" height="14" fill="#20201b"/><text x="581.9364634941223" y="103" font-size="10.5">12.6</text><line x1="634" x2="634" y1="24" y2="122" stroke="#c33" stroke-dasharray="3 3"/><text x="630" y="144" font-size="10" text-anchor="end">limit H5: 250 ms</text></svg>
+<p style="margin-top:3mm">Only C can recommend a battery: 16 of 120 homes at 1.19 lei, all electric-heavy, no false alarm. At 2026 prices no battery paid, even at 150 €/kWh. C needs 12.6 ms per home (≈ 40 ms in a browser).</p></section>
+
+<section class="dark"><p class="label">07 · Economic benefit</p><h2>Free tool, six-figure difference.</h2>
+<table><tbody>
+<tr><td>SolarFit</td><td><b>0 lei</b> · open source, runs in the browser</td></tr>
+<tr><td>PVsyst Professional</td><td>≈ CHF 700 / year (engineers)</td></tr>
+<tr><td>Aurora Solar Basic</td><td>≈ US$159 / user / month (installers)</td></tr>
+<tr><td>PVGIS (EU)</td><td>free, energy only, no net billing</td></tr>
+<tr><td>10 kWp system</td><td>≈ 164,300 lei · median payback 4.6 years</td></tr>
+<tr><td>1,000 homes with SolarFit</td><td><b>≈ 181 million lei</b> more value than with the rule</td></tr>
+</tbody></table></section>
+
+<section class="span2"><p class="label">08 · The product · solarfit (EN / RO / RU)</p><h2>Roof planner · sun atlas · shadow game · open research</h2>
+<div class="shots" style="grid-template-columns:1fr 1fr 1fr 1fr"><img src="file:///D:/IT/SolarFit/docs/moldsef/poster/img/home.png"><img src="file:///D:/IT/SolarFit/docs/moldsef/poster/img/planner.png"><img src="file:///D:/IT/SolarFit/docs/moldsef/poster/img/atlas.png"><img src="file:///D:/IT/SolarFit/docs/moldsef/poster/img/game.png"></div></section>
+
+<section><p class="label">09 · Conclusions</p><h2>Build as big as the roof allows.</h2>
+<ul><li>At 2026 prices the best home system is the largest allowed; sizing to the yearly bill wastes ≈ 181,000 lei per home (H1 supported).</li>
+<li>Hourly sizing ≈ monthly spreadsheet at 2026 prices (H2 not supported); ahead only at low credits and for batteries.</li>
+<li>Limits: synthetic loads, south roofs only, price snapshot. Next: real meter data from volunteer families.</li></ul></section>
+
+<section><p class="label">10 · Responsible AI & reproducibility</p><h2>Every number can be re-run.</h2>
+<ul><li>AI assistant (Claude, Anthropic) helped write code and text; all prompts and checks in <b>docs/AI_USAGE.md</b>.</li>
+<li>No personal data; the site has no server and no AI.</li>
+<li><b>npm run benchmark</b> · plan SHA-256 c60f272cafeefe38…</li>
+<li>github.com/dodoncezar00-coder/SolarFit</li></ul></section>
+</main>
+<footer><span>[1] UN A/RES/70/1, Goal 7 · [2] Huld et al. (2012) Solar Energy 86 · [3] Luthander et al. (2015) Applied Energy 142 · [4] ANRE, 25 Nov 2026 · [5] Premier Energy, net billing FAQ · [6] Efron &amp; Tibshirani (1993)</span><span>Sun data: PVGIS © European Union</span></footer>
+</body></html>

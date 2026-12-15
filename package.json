@@ -14,7 +14,8 @@
     "data:fetch": "node research/fetchPvgis.ts",
     "benchmark": "node research/benchmark.ts",
     "benchmark:exp2": "node research/benchmarkExp2.ts",
-    "docs:moldsef": "node docs/moldsef/build.mjs"
+    "docs:moldsef": "node docs/moldsef/build.mjs",
+    "poster": "node docs/moldsef/poster/build.mjs"
   },
   "dependencies": {
     "@fontsource-variable/outfit": "^5.3.1",

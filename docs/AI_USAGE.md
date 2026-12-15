@@ -1,0 +1,54 @@
+# Responsible AI — how AI was used in SolarFit
+
+Infomatrix criterion 09 and the MoldSEF rules ask that every AI model, dataset, licence and prompt is cited and that AI output is checked by people. This file is that record.
+
+## Models
+
+| Date | Tool | Model | Used for |
+|---|---|---|---|
+| 2026-12-15 | Claude Code (desktop app) | Claude Opus 5.5 (`claude-opus-5-5`), Anthropic | Topic suggestion, research of prices and rules, pre-registration draft, all code, tests, website texts in EN/RO/RU, documents, poster |
+
+No AI model runs inside the website. Nothing a visitor types is sent anywhere.
+
+## Prompts (as typed, in order)
+
+The prompts were typed by a classmate who helps the author with the project, in one session on 15 December 2026. GitHub sign-in messages are summarised; an e-mail address is left out.
+
+1. "Jarvis, new project incoming"
+2. "So, project has the same guidelines, give me an idea that wont need a much implications from me/Dodon(friend that im helping), it also should solve a UN Nations Problem"
+3. "sure,the site needs to have the same structure as the other ones, problem, solution, some sort of entertaining page/minigame, and RESPECT THE PROFS GUIDELINES. Project design idea: https://www.genomines.com but before everything happens let me give you Dodons Github and you push everything there without asking"
+4. (the author's e-mail address) "he will add you as collaborator on repo"
+5. "Dodon signs in"
+6. "done, he's logged in"
+
+The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a flood-risk map); SolarFit was chosen.
+
+## What the AI produced and how it was checked
+
+| Output | Check |
+|---|---|
+| Sizing engine, methods, load model (`src/utils/solar/`) | 27 unit tests on made-up data (energy balance, battery losses, NPV, payback, rule of thumb); results reproduced exactly on a second run of experiment 2 |
+| Shadow game physics (`src/utils/game/`) | 9 tests (sun at noon due south with the textbook elevation, shadow length, best layout = 100 %). One test the AI first wrote was wrong (it assumed December shadows always cost more than June ones); it failed and was replaced by a true statement |
+| Pre-registration and Amendment 1 | Committed to Git before the code and before each run; SHA-256 stored in the results |
+| Benchmark results | Produced by scripts only; no number in the documents is typed by hand (documents and poster read the result files) |
+| Prices and rules | Read on the sources: ANRE tariffs (TV8, Moldova1, 25 Nov 2026), Premier Energy net-billing FAQ and monthly prices, installer price lists; PVsyst and Aurora prices only from secondary pages (marked as such) |
+| Website | Opened in a browser on desktop and phone sizes; console checked; every page in EN, RO and RU |
+
+## Not verified (honest list)
+
+- References [2] Huld et al. 2012, [3] Luthander et al. 2015 and [6] Efron & Tibshirani 1993 were cited from the assistant's knowledge; their full texts were not read.
+- Whether the ANRE tariffs include VAT; the exact date they take effect.
+- The 10 kW household limit for net billing (from a search summary of a Moldovan news site).
+- Battery price (300 €/kWh) and the financial parameters (5 % discount, 20 years) are assumptions.
+- Coordinates of the 40 places were typed from memory of the map (±0.05°).
+- Russian and Romanian texts were written by the AI and have not yet been read by a native speaker.
+
+## Human checklist (for the author — tick only what you really did)
+
+- [ ] I read the pre-registration and Amendment 1 and can explain why experiment 2 is not p-hacking.
+- [ ] I calculated one NPV by hand (see `docs/DEFENCE_NOTES.md`) and got the same value as the code.
+- [ ] I ran `npm install`, `npm test` and `npm run benchmark:exp2` on my own laptop and wrote the result in the logbook.
+- [ ] I can explain `simulate.ts`, `methods.ts` and `economics.ts` line by line.
+- [ ] I read every page of the website in Romanian.
+- [ ] I checked at least two prices myself on the original pages.
+- [ ] My next commits are my own work, with my own messages.
