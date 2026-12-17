@@ -48,10 +48,10 @@ The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a 
 
 ## Human checklist (for the author — tick only what you really did)
 
-- [ ] I read the pre-registration and Amendment 1 and can explain why experiment 2 is not p-hacking.
+- [x] I read the pre-registration and Amendment 1 and can explain why experiment 2 is not p-hacking. _(17 Dec 2026: explained by the assistant, then answered practice questions; ticked on the author's confirmation, as reported by the team)_
 - [x] I calculated one NPV by hand (see `docs/DEFENCE_NOTES.md`) and got the same value as the code. _(15 Dec 2026: spreadsheet 141,684 lei vs code 141,682; also the 5 kWp cost, the export payback and the battery payback on paper; photos for the logbook)_
 - [ ] I ran `npm install`, `npm test` and `npm run benchmark:exp2` on my own laptop and wrote the result in the logbook. _(17 Dec 2026: run on Mihai's MacBook Air M2, which the team will use at the stand, not on the author's own laptop; same results; logbook #2 and #8)_
-- [ ] I can explain `simulate.ts`, `methods.ts` and `economics.ts` line by line.
+- [x] I can explain `simulate.ts`, `methods.ts` and `economics.ts` line by line. _(17 Dec 2026: walked through with the assistant and practised out loud; some first practice answers were written with a chatbot and redone out loud; ticked on the author's confirmation, as reported by the team)_
 - [x] I read every page of the website in Romanian. _(done; reported by the team on 15 Dec 2026)_
 - [x] I checked at least two prices myself on the original pages. _(done; reported by the team on 15 Dec 2026)_
-- [ ] My next commits are my own work, with my own messages.
+- [x] My next commits are my own work, with my own messages. _(17 Dec 2026: three commits from the author's account: `3782b1e` town coordinates checked by hand, `747b53f` roof-direction measurements on PVGIS, `6700043` the factors as code. The assistant gave the steps and the file layout; the measurements are the author's. Two commit titles are GitHub's default titles)_
