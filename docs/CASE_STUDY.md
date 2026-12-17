@@ -31,7 +31,7 @@ Rule of thumb (method A) would give 3.0 kWp and 87,600 lei of 20-year value; the
 ## Limits
 
 - Only the **yearly total** goes into the planner; the hour-by-hour use is SolarFit's model of a "home all day" family, not this family's meter. Their real winter-heavy months (360 kWh in January, 230 in May) are not used directly.
-- The roof faces south-east; the planner assumes south. A south-east roof gives a few per cent less energy (not computed here).
+- The roof faces south-east; the planner assumes south. The author measured the difference on PVGIS for Orhei (`docs/ORIENTATION.md`): a south-east roof makes **94.5 %** of the energy of a south one. So this family would get about 5 % less energy and roughly 5 % less savings than shown; at today's export credit the recommendation (fill the roof, no battery) does not change.
 - Prices are the 2026 values in the planner; no installer quote was asked for.
 - The first note of the result (6.5 kWp, ~108,000 lei, ~10,700 lei/yr, ~10 years) was not read from the site; it was checked against the planner and replaced by the screenshot values above.
 

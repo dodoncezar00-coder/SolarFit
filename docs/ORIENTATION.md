@@ -11,3 +11,5 @@ Measured by Cezar Dodon on PVGIS 5.3 (PVGIS-SARAH3, 14 % loss), 17 Dec 2026.
 | West | 90 | 944.66 | 78.6 % |
 
 Comment: I was surprised to see that east actually makes more power than west in Orhei, even though both lose 20% compared to south.
+
+Handwritten notes: [case-study/orientation-notes-2026-12-17.webp](case-study/orientation-notes-2026-12-17.webp).
