@@ -99,9 +99,10 @@ const styles = {
     body { font-size: 10pt; line-height: 1.18 }
     h1 { font-size: 14pt; margin-bottom: 5pt }
     p { margin-bottom: 4pt }
-    table { font-size: 9.5pt; margin: 4pt 0; table-layout: fixed } td:first-child { font-weight: bold }
+    table { font-size: 9pt; margin: 4pt 0; table-layout: fixed } td:first-child { font-weight: bold }
     th:nth-child(1) { width: 8% } th:nth-child(2) { width: 11% } th:nth-child(3) { width: 16% } th:nth-child(4) { width: 16% }
-    th:nth-child(5) { width: 21% } th:nth-child(6) { width: 10% } th:nth-child(7) { width: 18% }`,
+    th:nth-child(5) { width: 18% } th:nth-child(6) { width: 8% } th:nth-child(7) { width: 23% }
+`,
   annex: `@page { size: A4 portrait; margin: 10mm 13mm 8mm }
     body { line-height: 1.12 }
     h1 { font-size: 14pt; text-align: center }
