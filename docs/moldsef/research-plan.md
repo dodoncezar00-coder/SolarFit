@@ -66,4 +66,4 @@ Paired bootstrap 95 % confidence intervals (10,000 resamples, seed 20261215) for
 | 17 Dec 2026 | Tests and experiment 2 repeated on a second computer (MacBook Air, Apple M2): identical results | done |
 | 17 Dec 2026 | Usability test with 6 real people (31/36 tasks, rating 3.7/5) | done |
 | next weekly review | Supervisor reviews hypotheses and Amendment 1 | open |
-| before the competition | Author's checks: hand calculation of one NPV, re-run on own laptop, real meter data from at least one family, usability test | open |
+| before the competition | Real hourly meter data from at least one family; a field (classroom) test; re-test the usability fixes | open |
