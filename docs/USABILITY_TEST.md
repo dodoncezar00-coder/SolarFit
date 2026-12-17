@@ -54,6 +54,13 @@ Run by the author, Cezar Dodon, on 17 December 2026 with six people who had not 
 4. Shadow game: one person could not reach two stars and felt lost (task 5).
 5. Research: hard to see which hypothesis was not supported (task 6).
 
+**Fixed on 17 December 2026** (code changes by the AI assistant, from the problems above; not yet re-tested with people):
+1. Planner: steps numbered 1–4 with "go from top to bottom"; the result shows the number of panels next to kWp ("4 kWp, about 8 panels").
+2. Roof area and yearly use: a box to type the number, next to each slider.
+3. Sun atlas: the sunniest and the least sunny place shown at the top; the ranking moved above the year chart; the top place marked on the map and in the table.
+4. Shadow game: a "Show the sun map" button that shades each tile by how much sun it gets over the whole day (with a %); the 1-star message points to it.
+5. Research: a "Verdicts at a glance" row at the top (H2 not supported in red, H6 partly in yellow); those rows are also marked in the lists.
+
 Limits: six people, no times, people chosen by the author, one session. It shows where people get stuck; it is not a statistical result.
 
 ## Example (simulated) results — 15 December 2026

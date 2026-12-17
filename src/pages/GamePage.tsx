@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Container } from '../components/Container'
 import { PageHeader } from '../components/PageHeader'
 import { useLanguage } from '../i18n/LanguageContext'
-import { bestLayout, COLS, DAY_END, DAY_START, isBlocked, LEVELS, lightAt, ROWS, score, sunPosition, type Obstacle } from '../utils/game/shadows'
+import { bestLayout, COLS, dailyEnergy, DAY_END, DAY_START, isBlocked, LEVELS, lightAt, ROWS, score, sunPosition, type Obstacle } from '../utils/game/shadows'
 import { fmt } from '../utils/format'
 import { fill } from '../utils/text'
 
@@ -50,6 +50,7 @@ export function GamePage() {
   const [playing, setPlaying] = useState(false)
   const [collected, setCollected] = useState(0)
   const [result, setResult] = useState<number | null>(null)
+  const [showMap, setShowMap] = useState(false)
   const raf = useRef(0)
 
   useEffect(() => {
@@ -63,6 +64,12 @@ export function GamePage() {
   const sun = sunPosition(level.declination, hour)
   const light = useMemo(() => lightAt(level, hour), [level, hour])
   const best = useMemo(() => bestLayout(level), [level])
+  /** Share of the brightest tile's daily energy, per tile: the "sun map". */
+  const sunMap = useMemo(() => {
+    const e = dailyEnergy(level)
+    const max = Math.max(...e)
+    return e.map((v) => (max > 0 ? v / max : 0))
+  }, [level])
 
   function toggle(cell: number) {
     if (playing || isBlocked(level, cell)) return
@@ -159,6 +166,14 @@ export function GamePage() {
                   return (
                     <g key={cell} onClick={() => toggle(cell)} className={blocked ? '' : 'cursor-pointer'}>
                       <rect x={sx(x) + 2} y={sy(y) + 2} width={CELL - 4} height={CELL - 4} rx="3" fill={panel ? (lit ? '#2b4f78' : '#16263a') : lit ? '#a5654a' : '#5d3b2e'} stroke={panel ? (lit ? '#8fd3ff' : '#35506d') : 'transparent'} strokeWidth="2" />
+                      {showMap && !blocked && (
+                        <>
+                          <rect x={sx(x) + 2} y={sy(y) + 2} width={CELL - 4} height={CELL - 4} rx="3" fill="#0b0d08" opacity={(1 - sunMap[cell]) * 0.85} pointerEvents="none" />
+                          <text x={sx(x) + CELL / 2} y={sy(y) + CELL - 7} textAnchor="middle" fontSize="10" fontFamily="Geist Mono" fill="#efebe1" pointerEvents="none">
+                            {Math.round(sunMap[cell] * 100)}
+                          </text>
+                        </>
+                      )}
                       {panel && lit && <rect x={sx(x) + 8} y={sy(y) + 8} width={CELL - 16} height={4} rx="2" fill="#d4ff8f" opacity="0.9" />}
                       {showBest && <rect x={sx(x) + 6} y={sy(y) + 6} width={CELL - 12} height={CELL - 12} rx="3" fill="none" stroke="#d4ff8f" strokeDasharray="4 3" strokeWidth="2" />}
                     </g>
@@ -209,7 +224,7 @@ export function GamePage() {
               </svg>
             </div>
             <p className="mt-3 text-sm text-ink/60">{g.hint}</p>
-            <p className="mt-1 text-sm font-medium text-ink/80">{g.tip}</p>
+            <p className="mt-1 text-sm font-medium text-ink/80">{showMap ? g.sunMapNote : g.tip}</p>
           </div>
 
           <aside className="space-y-4">
@@ -232,6 +247,9 @@ export function GamePage() {
                 </button>
                 <button type="button" className="rounded-md border border-lime/60 px-4 py-2.5 text-sm text-lime hover:bg-paper/10 disabled:opacity-40" disabled={playing} onClick={preview}>
                   {g.preview}
+                </button>
+                <button type="button" aria-pressed={showMap} className={`rounded-md border px-4 py-2.5 text-sm disabled:opacity-40 ${showMap ? 'border-lime bg-lime text-night' : 'border-lime/60 text-lime hover:bg-paper/10'}`} disabled={playing} onClick={() => setShowMap((v) => !v)}>
+                  {showMap ? g.hideMap : g.sunMap}
                 </button>
                 <button type="button" className="rounded-md border border-paper/25 px-4 py-2.5 text-sm hover:bg-paper/10 disabled:opacity-40" disabled={playing} onClick={() => (setLayout([]), setResult(null), setCollected(0))}>
                   {g.clear}

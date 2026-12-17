@@ -64,7 +64,27 @@ export function AtlasPage() {
   return (
     <>
       <PageHeader label={a.label} title={a.title} intro={a.intro} palette="sun" />
-      <section className="py-16 sm:py-20">
+      <section className="pt-10 sm:pt-14">
+        <Container className="grid gap-3 sm:grid-cols-2">
+          <p className="rounded-2xl bg-lime p-5 text-night">
+            <span className="block font-mono text-xs uppercase tracking-wide text-night/70">☀ 1 / {rows.length}</span>
+            <span className="mt-1 block text-2xl">{fill(a.sunniest, { place: rows[0].name })}</span>
+            <span className="num text-night/75">
+              {fmt(lang, hi)} {a.unit}
+            </span>
+          </p>
+          <p className="card p-5">
+            <span className="block font-mono text-xs uppercase tracking-wide text-ink/55">
+              {rows.length} / {rows.length}
+            </span>
+            <span className="mt-1 block text-2xl">{fill(a.leastSun, { place: rows[rows.length - 1].name })}</span>
+            <span className="num text-ink/65">
+              {fmt(lang, lo)} {a.unit}
+            </span>
+          </p>
+        </Container>
+      </section>
+      <section className="py-10 sm:py-14">
         <Container className="grid gap-8 lg:grid-cols-2">
           <Reveal className="rounded-2xl bg-night p-6 text-paper">
             <h2 className="text-2xl">{a.mapTitle}</h2>
@@ -74,7 +94,7 @@ export function AtlasPage() {
                 <g key={r.id}>
                   <circle cx={x(r.lon)} cy={y(r.lat)} r="16" fill={colour(r.avg, lo, hi)} opacity="0.18" />
                   <circle cx={x(r.lon)} cy={y(r.lat)} r="6.5" fill={colour(r.avg, lo, hi)} />
-                  <text x={x(r.lon) + 10} y={y(r.lat) + 4} fontSize="11" fill="#efebe1" opacity="0.75">
+                  <text x={x(r.lon) + 10} y={y(r.lat) + 4} fontSize={r.id === rows[0].id ? 13 : 11} fontWeight={r.id === rows[0].id ? 700 : 400} fill={r.id === rows[0].id ? '#d4ff8f' : '#efebe1'} opacity={r.id === rows[0].id ? 1 : 0.75}>
                     {r.name}
                   </text>
                 </g>
@@ -90,6 +110,33 @@ export function AtlasPage() {
           </Reveal>
 
           <div className="space-y-8">
+            <Reveal className="card max-h-[34rem] overflow-auto p-6">
+              <h2 className="text-2xl">{a.rankTitle}</h2>
+              <table className="mt-4 w-full text-left">
+                <thead className="sticky top-0 bg-[#f6f3ec] font-mono text-xs uppercase tracking-wide text-ink/55">
+                  <tr>
+                    {a.rankHead.map((h) => (
+                      <th key={h} className="py-2 pr-3 font-normal">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="num">
+                  {rows.map((r, i) => (
+                    <tr key={r.id} className={`border-t border-sand ${i === 0 ? 'bg-lime/40 font-semibold' : ''}`}>
+                      <td className="py-2 pr-3">
+                        <span className="mr-2 font-mono text-xs text-ink/40">{i + 1}</span>
+                        {r.name}
+                      </td>
+                      <td className="py-2 pr-3 font-medium">{fmt(lang, r.avg)}</td>
+                      <td className="py-2 pr-3 text-ink/70">{fmt(lang, r.min)}</td>
+                      <td className="py-2 pr-3 text-ink/70">{fmt(lang, r.max)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </Reveal>
             <Reveal className="card p-6">
               <h2 className="text-2xl">{a.yearsTitle}</h2>
               <svg viewBox="0 0 460 220" className="mt-4 w-full" role="img" aria-label={a.yearsTitle}>
@@ -112,33 +159,6 @@ export function AtlasPage() {
               <p className="mt-2 text-sm text-ink/65">{a.yearsNote}</p>
             </Reveal>
 
-            <Reveal className="card max-h-[34rem] overflow-auto p-6">
-              <h2 className="text-2xl">{a.rankTitle}</h2>
-              <table className="mt-4 w-full text-left">
-                <thead className="sticky top-0 bg-[#f6f3ec] font-mono text-xs uppercase tracking-wide text-ink/55">
-                  <tr>
-                    {a.rankHead.map((h) => (
-                      <th key={h} className="py-2 pr-3 font-normal">
-                        {h}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody className="num">
-                  {rows.map((r, i) => (
-                    <tr key={r.id} className="border-t border-sand">
-                      <td className="py-2 pr-3">
-                        <span className="mr-2 font-mono text-xs text-ink/40">{i + 1}</span>
-                        {r.name}
-                      </td>
-                      <td className="py-2 pr-3 font-medium">{fmt(lang, r.avg)}</td>
-                      <td className="py-2 pr-3 text-ink/70">{fmt(lang, r.min)}</td>
-                      <td className="py-2 pr-3 text-ink/70">{fmt(lang, r.max)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </Reveal>
           </div>
         </Container>
       </section>

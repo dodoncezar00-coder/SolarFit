@@ -105,8 +105,11 @@ export function PlannerPage() {
         <Container className="grid gap-8 lg:grid-cols-[minmax(0,26rem)_1fr]">
           {/* inputs */}
           <form className="card h-fit space-y-7 p-6 lg:sticky lg:top-24" onSubmit={(e) => e.preventDefault()}>
+            <p className="text-sm text-ink/70">{p.stepsHint}</p>
             <label className="block">
-              <span className="label">{p.place}</span>
+              <span className="label">
+                <Step n={1} /> {p.place}
+              </span>
               <select value={placeId} onChange={(e) => setPlaceId(e.target.value)} className="mt-3 w-full rounded-md border border-sand bg-paper px-3 py-2.5">
                 {[...PLACES].sort((a, b) => a.name.localeCompare(b.name, 'ro')).map((x) => (
                   <option key={x.id} value={x.id}>
@@ -120,7 +123,9 @@ export function PlannerPage() {
             </label>
 
             <fieldset>
-              <legend className="label">{p.household}</legend>
+              <legend className="label">
+                <Step n={2} /> {p.household}
+              </legend>
               <div className="mt-3 grid gap-2">
                 {ARCHETYPES.map((a) => (
                   <button
@@ -143,7 +148,9 @@ export function PlannerPage() {
 
             <label className="block">
               <span className="flex items-baseline justify-between">
-                <span className="label">{p.usage}</span>
+                <span className="label">
+                  <Step n={3} /> {p.usage}
+                </span>
                 <span className="num font-medium">
                   {fmt(lang, annual)} {t.common.kwh}
                 </span>
@@ -151,10 +158,13 @@ export function PlannerPage() {
               <input type="range" min={1000} max={8000} step={100} value={annual} onChange={(e) => setAnnual(+e.target.value)} className="mt-3" />
               <span className="mt-1 block text-sm text-ink/60">{fill(p.usageHint, { bill: fmt(lang, (annual / 12) * tariff) })}</span>
             </label>
+            <TypeIn label={p.typeValue} unit={t.common.kwh} value={annual} min={1000} max={8000} onChange={setAnnual} />
 
             <label className="block">
               <span className="flex items-baseline justify-between">
-                <span className="label">{p.roof}</span>
+                <span className="label">
+                  <Step n={4} /> {p.roof}
+                </span>
                 <span className="num font-medium">{roof} m²</span>
               </span>
               <input type="range" min={5} max={80} step={5} value={roof} onChange={(e) => setRoof(+e.target.value)} className="mt-3" />
@@ -168,6 +178,7 @@ export function PlannerPage() {
                 ))}
               </span>
             </label>
+            <TypeIn label={p.typeValue} unit="m²" value={roof} min={5} max={80} onChange={setRoof} />
 
             <details className="rounded-md border border-sand p-4">
               <summary className="cursor-pointer font-medium">{p.advanced}</summary>
@@ -195,7 +206,7 @@ export function PlannerPage() {
                     <p className="mt-5 text-3xl">{p.noSystem}</p>
                   ) : (
                     <>
-                      <h2 className="mt-4 text-[clamp(2.2rem,5vw,4rem)] leading-none">{fill(p.resultTitle, { kwp: fmt(lang, best.kwp, 1) })}</h2>
+                      <h2 className="mt-4 text-[clamp(2.2rem,5vw,4rem)] leading-none">{fill(p.resultTitle, { kwp: fmt(lang, best.kwp, 1), panels: Math.round(best.kwp * 2) })}</h2>
                       <p className="mt-2 text-xl text-lime">{best.batteryKwh > 0 ? fill(p.withBattery, { kwh: best.batteryKwh }) : p.noBattery}</p>
                       <p className="mt-3 max-w-2xl text-sm text-paper/65">{p.kwpExplain}</p>
                       <dl className="mt-8 grid gap-px overflow-hidden rounded-xl bg-paper/10 sm:grid-cols-3">
@@ -280,6 +291,37 @@ export function PlannerPage() {
         </Container>
       </section>
     </>
+  )
+}
+
+function Step({ n }: { n: number }) {
+  return <span className="mr-1.5 inline-grid size-5 place-items-center rounded-full bg-night align-[1px] font-mono text-[0.7rem] text-paper">{n}</span>
+}
+
+/** A number box next to a slider: typing is easier than dragging on a phone. Applies the value when it is in range. */
+function TypeIn({ label, unit, value, min, max, onChange }: { label: string; unit: string; value: number; min: number; max: number; onChange: (v: number) => void }) {
+  // null while not editing: the box then simply shows the slider's value
+  const [text, setText] = useState<string | null>(null)
+  return (
+    <label className="-mt-4 flex items-center justify-end gap-2 text-sm text-ink/60">
+      {label}
+      <input
+        type="number"
+        inputMode="numeric"
+        min={min}
+        max={max}
+        value={text ?? String(value)}
+        onFocus={() => setText(String(value))}
+        onChange={(e) => {
+          setText(e.target.value)
+          const v = +e.target.value
+          if (v >= min && v <= max) onChange(Math.round(v))
+        }}
+        onBlur={() => setText(null)}
+        className="num w-24 rounded-md border border-sand bg-paper px-2 py-1.5 text-right text-ink"
+      />
+      <span>{unit}</span>
+    </label>
   )
 }
 

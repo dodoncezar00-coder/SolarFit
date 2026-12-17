@@ -15,13 +15,15 @@ interface Verdict {
   verdict: string
 }
 
+const tone = (v: string) => (v === 'supported' ? 'bg-lime text-night' : v === 'partially supported' ? 'bg-sun text-night' : 'bg-ember text-night')
+const mark = (v: string) => (v === 'supported' ? '✓' : v === 'partially supported' ? '½' : '✗')
+
 function VerdictList({ texts, verdicts }: { texts: string[]; verdicts: Verdict[] }) {
   const { t } = useLanguage()
-  const tone = (v: string) => (v === 'supported' ? 'bg-lime text-night' : v === 'partially supported' ? 'bg-sun text-night' : 'bg-ember text-night')
   return (
     <ul className="divide-y divide-sand border-y border-sand">
       {texts.map((text, i) => (
-        <li key={text} className="flex flex-col gap-2 py-4 sm:flex-row sm:items-center sm:justify-between">
+        <li key={text} className={`flex flex-col gap-2 py-4 sm:flex-row sm:items-center sm:justify-between ${verdicts[i].verdict === 'supported' ? '' : 'border-l-4 pl-3 ' + (verdicts[i].verdict === 'not supported' ? 'border-ember bg-ember/10' : 'border-sun bg-sun/10')}`}>
           <span>{text}</span>
           <span className={`w-fit flex-none rounded px-2.5 py-1 font-mono text-xs uppercase tracking-wide ${tone(verdicts[i].verdict)}`}>
             {t.research.verdicts[verdicts[i].verdict as keyof typeof t.research.verdicts]}
@@ -37,6 +39,9 @@ export function ResearchPage() {
   const r = t.research
   const h1 = exp1.hypotheses
   const h2 = exp2.hypotheses
+  const all = Object.entries({ ...h1, ...h2 } as Record<string, Verdict>)
+    .map(([id, h]) => [id, h.verdict] as const)
+    .sort((a, b) => +a[0].slice(1) - +b[0].slice(1))
   const s1 = exp1.summary as Record<Key, { meanNpv: number; meanKwp: number; batteryShare: number; medianPayback: number; losers: number }>
   const s2 = exp2.summary as Record<Key, { meanNpv: number; meanKwp: number; batteryShare: number; medianPayback: number; losers: number }>
   const pct = (x: number) => `${fmt(lang, x * 100, x < 0.1 ? 1 : 0)} %`
@@ -84,6 +89,19 @@ export function ResearchPage() {
 
       <section className="py-16">
         <Container className="space-y-20">
+          {/* verdicts at a glance */}
+          <Reveal>
+            <p className="label">{r.glanceTitle}</p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {all.map(([id, v]) => (
+                <li key={id} className={`num rounded-md px-3 py-2 font-mono text-sm ${tone(v)} ${v === 'supported' ? 'opacity-70' : 'font-bold ring-2 ring-night'}`}>
+                  {id} {mark(v)} {v === 'supported' ? '' : r.verdicts[v as keyof typeof r.verdicts]}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-sm text-ink/65">{r.glanceNote}</p>
+          </Reveal>
+
           {/* findings */}
           <Reveal className="rounded-2xl bg-night p-7 text-paper sm:p-10">
             <p className="label label-dark text-paper/80">{r.findingsTitle}</p>
