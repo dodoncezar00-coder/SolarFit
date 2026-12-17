@@ -63,5 +63,6 @@ Paired bootstrap 95 % confidence intervals (10,000 resamples, seed 20261215) for
 | Date | Step | Status |
 |---|---|---|
 | 15 Dec 2026 | Topic chosen; pre-registration; engine; data; experiments 1 and 2; website; documents | done (with AI assistant) |
+| 17 Dec 2026 | Tests and experiment 2 repeated on a second computer (MacBook Air, Apple M2): identical results | done |
 | next weekly review | Supervisor reviews hypotheses and Amendment 1 | open |
 | before the competition | Author's checks: hand calculation of one NPV, re-run on own laptop, real meter data from at least one family, usability test | open |

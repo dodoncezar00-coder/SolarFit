@@ -21,6 +21,8 @@ The prompts were typed by a classmate who helps the author with the project, in 
 5. "Dodon signs in"
 6. "done, he's logged in"
 
+7. *(17 Dec 2026)* Step-by-step help to run the tests and experiment 2 on a MacBook (terminal output shared as screenshots for checking).
+
 The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a flood-risk map); SolarFit was chosen.
 
 ## What the AI produced and how it was checked
@@ -47,7 +49,7 @@ The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a 
 
 - [ ] I read the pre-registration and Amendment 1 and can explain why experiment 2 is not p-hacking.
 - [x] I calculated one NPV by hand (see `docs/DEFENCE_NOTES.md`) and got the same value as the code. _(15 Dec 2026: spreadsheet 141,684 lei vs code 141,682; also the 5 kWp cost, the export payback and the battery payback on paper; photos for the logbook)_
-- [ ] I ran `npm install`, `npm test` and `npm run benchmark:exp2` on my own laptop and wrote the result in the logbook.
+- [ ] I ran `npm install`, `npm test` and `npm run benchmark:exp2` on my own laptop and wrote the result in the logbook. _(17 Dec 2026: run on a classmate's MacBook Air M2 instead, same results; logbook #2)_
 - [ ] I can explain `simulate.ts`, `methods.ts` and `economics.ts` line by line.
 - [x] I read every page of the website in Romanian. _(done; reported by the team on 15 Dec 2026)_
 - [x] I checked at least two prices myself on the original pages. _(done; reported by the team on 15 Dec 2026)_
