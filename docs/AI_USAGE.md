@@ -38,7 +38,7 @@ The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a 
 
 ## Not verified (honest list)
 
-- References [2] Huld et al. 2012, [3] Luthander et al. 2015 and [6] Efron & Tibshirani 1993 were cited from the assistant's knowledge; their full texts were not read.
+- References [2] Huld et al. 2012, [3] Luthander et al. 2015 and [6] Efron & Tibshirani 1993 were first cited from the assistant's knowledge. On 17 Dec 2026 the author read their abstracts or summary pages (summaries in `docs/DEFENCE_NOTES.md`, section 4); the full texts have not been read.
 - Whether the ANRE tariffs include VAT; the exact date they take effect.
 - The 10 kW household limit for net billing (from a search summary of a Moldovan news site).
 - Battery price (300 €/kWh) and the financial parameters (5 % discount, 20 years) are assumptions.

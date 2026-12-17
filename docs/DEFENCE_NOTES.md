@@ -34,3 +34,13 @@ Check: 9 kWh × 4.58 = 41.2 lei vs 10 × 2.87 = 28.7 lei → 12.5 lei a day at b
 - Not "SolarFit always beats other methods" — it equals the monthly method at 2026 prices.
 - Not "tested with real families" — loads are synthetic; there was no field test yet.
 - Not "official prices" for PVsyst or Aurora — those came from secondary pages.
+
+## 4. Sources the author read (17 December 2026)
+
+The author's summaries, as he sent them. He read the abstracts and summary pages, not the full texts. The assistant had first given a one-line "why we cite it" note for each; the details after the dash are what he added from the sources.
+
+- [2] Huld et al. (2012): This paper explains how PVGIS builds its solar radiation datasets from satellite data, which SolarFit cites because that same PVGIS data powers its sun estimates—and I saw they derive the irradiance models from geostationary satellite observations like Meteosat and compare them against ground station measurements.
+- [3] Luthander et al. (2015): This review looks at how much solar power households actually use themselves and shows that batteries boost self-consumption more than just shifting when appliances run, which connects to why only 18% of the solar energy was used directly at home in the case study—and in their conclusions they note that more research is still needed on larger datasets and combined demand-side measures like smart controls or electric vehicles.
+- [6] Efron & Tibshirani (1993): A bootstrap repeatedly resamples your actual data with replacement to estimate uncertainty and confidence intervals, and SolarFit cites this classic book because it's the statistical method behind the confidence intervals shown on the Research page—and the publisher description notes it's aimed at applied statisticians, data analysts, and researchers who want computer-based inference without heavy theoretical formulas.
+
+Assistant's check: the Meteosat / ground-station detail and the publisher's description of the book's readers match the sources. For [3], the paper's highlights name behavioural responses and the effect on the distribution grid as topics for further study; the detail above (larger datasets, smart controls, electric vehicles) was not checked against the full text.
