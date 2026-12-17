@@ -37,4 +37,4 @@ Rule of thumb (method A) would give 3.0 kWp and 87,600 lei of 20-year value; the
 
 ## Author's opinion
 
-*(to be written by the author)*
+> I think my family would definitely do it because the panels pay for themselves in just 4.7 years and save 28,400 lei a year. What surprised me most is that even when they are home all day, they only use 18% of the electricity themselves and the rest gets produced in huge amounts in summer, which still makes no battery the best value.
