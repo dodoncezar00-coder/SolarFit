@@ -120,7 +120,7 @@ An AI assistant (Claude Opus 5.5, Anthropic) wrote most of the code and text fro
 2. Hourly simulation is not better than a monthly spreadsheet at 2026 prices (H2 not supported) and only slightly better at the 2024 credit (H6 partial), but it is the only one of the three that can decide about batteries, correctly in 97.5 % of homes (H9), and its advantage grows quickly if the export credit falls below about 1 lei.
 3. The MVP is complete: a planner, a sun atlas, a shadow game and a research page in three languages, running the same tested engine in about 40 ms in a browser.
 
-**Next steps:** real hourly meter data from volunteer families; east/west roofs; monthly export prices; a usability test with recorded results.
+**Next steps:** real hourly meter data from volunteer families; east/west roofs; monthly export prices; fixing the five problems found in the first usability test (17 Dec 2026: 6 people, 31 of 36 tasks passed, rating 3.7/5) and testing again.
 
 ## References
 
