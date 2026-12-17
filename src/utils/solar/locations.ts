@@ -53,7 +53,7 @@ export const PLACES: readonly Place[] = [
   { id: 'lipcani', name: 'Lipcani', lat: 48.27, lon: 26.8, supplier: 'nord' },
   { id: 'costesti', name: 'Costești', lat: 47.85, lon: 27.26, supplier: 'nord' },
   { id: 'cupcini', name: 'Cupcini', lat: 48.11, lon: 27.38, supplier: 'nord' },
-]
+];
 
 /** Nearest place by straight-line distance on a small map (good enough inside Moldova). */
 export function nearestPlace(lat: number, lon: number): Place {
