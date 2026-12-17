@@ -6,6 +6,7 @@ import { PageHeader } from '../components/PageHeader'
 import { useLanguage } from '../i18n/LanguageContext'
 import { capexLei, defaultEcon, paybackYears, type Econ } from '../utils/solar/economics'
 import { ANNUAL_RANGE, ARCHETYPES, makeLoad, type Archetype } from '../utils/solar/load'
+import { ORIENTATION, type Orientation } from '../utils/solar/orientation'
 import { PLACES } from '../utils/solar/locations'
 import { monthlyBalance, ruleOfThumb, valueGrid, valueOf, type Choice, type GridPoint, type SizingInput } from '../utils/solar/methods'
 import { monthlyTotals } from '../utils/solar/simulate'
@@ -27,7 +28,7 @@ interface Result {
   hours: number
 }
 
-function compute(pv: Uint16Array, arch: Archetype, annual: number, tariff: number, econ: Econ, maxKwp: number): Result {
+function compute(pv: ArrayLike<number>, arch: Archetype, annual: number, tariff: number, econ: Econ, maxKwp: number): Result {
   const t0 = performance.now()
   const load = makeLoad(arch, annual, DESIGN_START, pv.length, 42)
   const input: SizingInput = { pv, load, startUtcMs: DESIGN_START, tariff, econ, maxKwp }
@@ -60,6 +61,7 @@ export function PlannerPage() {
   const [arch, setArch] = useState<Archetype>('family')
   const [annual, setAnnual] = useState(3000)
   const [roof, setRoof] = useState(40)
+  const [orient, setOrient] = useState<Orientation>('south')
   const [econ, setEcon] = useState<Econ>(defaultEcon)
   const [pv, setPv] = useState<Uint16Array | null>(null)
   const [error, setError] = useState(false)
@@ -83,15 +85,18 @@ export function PlannerPage() {
     }
   }, [placeId])
 
+  // the author's PVGIS factor scales every hour of sun (timing of the day is not shifted)
+  const pvRoof = useMemo(() => (pv && orient !== 'south' ? Float32Array.from(pv, (v) => v * ORIENTATION[orient]) : pv), [pv, orient])
+
   useEffect(() => {
-    if (!pv) return
+    if (!pvRoof) return
     setBusy(true)
     const id = window.setTimeout(() => {
-      setResult(compute(pv, arch, annual, tariff, econ, maxKwp))
+      setResult(compute(pvRoof, arch, annual, tariff, econ, maxKwp))
       setBusy(false)
     }, 120)
     return () => window.clearTimeout(id)
-  }, [pv, arch, annual, tariff, econ, maxKwp])
+  }, [pvRoof, arch, annual, tariff, econ, maxKwp])
 
   const best = result?.best
   const payback = best ? paybackYears(best.kwp, best.batteryKwh, best.savings, econ) : null
@@ -179,6 +184,20 @@ export function PlannerPage() {
               </span>
             </label>
             <TypeIn label={p.typeValue} unit="m²" value={roof} min={5} max={80} onChange={setRoof} />
+
+            <label className="block">
+              <span className="label">
+                <Step n={5} /> {p.orientation}
+              </span>
+              <select value={orient} onChange={(e) => setOrient(e.target.value as Orientation)} className="mt-3 w-full rounded-md border border-sand bg-paper px-3 py-2.5">
+                {(Object.keys(ORIENTATION) as Orientation[]).map((o) => (
+                  <option key={o} value={o}>
+                    {p.orientations[o]}
+                  </option>
+                ))}
+              </select>
+              <span className="mt-2 block text-sm text-ink/60">{fill(p.orientationHint, { pct: fmt(lang, ORIENTATION[orient] * 100, 1) })}</span>
+            </label>
 
             <details className="rounded-md border border-sand p-4">
               <summary className="cursor-pointer font-medium">{p.advanced}</summary>

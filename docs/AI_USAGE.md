@@ -21,6 +21,7 @@ The prompts were typed by a classmate who helps the author with the project, in 
 5. "Dodon signs in"
 6. "done, he's logged in"
 
+8. *(17 Dec 2026)* Fixes for the usability problems, the case-study check, guidance for the PVGIS roof-direction measurement and the roof-direction menu that uses the author's factors.
 7. *(17 Dec 2026)* Step-by-step help to run the tests and experiment 2 on a MacBook (terminal output shared as screenshots for checking).
 
 The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a flood-risk map); SolarFit was chosen.

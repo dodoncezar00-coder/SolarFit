@@ -5,6 +5,7 @@ import { makeLoad, shapeAt } from './load.ts'
 import { hourlyOptimiser, monthlyBalance, ruleOfThumb, valueOf } from './methods.ts'
 import { monthlyTotals, simulate } from './simulate.ts'
 import { nearestPlace, PLACES } from './locations.ts'
+import { ORIENTATION } from './orientation.ts'
 
 const START = Date.UTC(2015, 0, 1)
 const DAY = 24
@@ -143,5 +144,18 @@ describe('places', () => {
   it('finds the nearest place', () => {
     expect(nearestPlace(47.03, 28.85).id).toBe('chisinau')
     expect(nearestPlace(47.75, 27.92).id).toBe('balti')
+  })
+})
+
+describe('roof direction factors (measured by the author on PVGIS)', () => {
+  it('keeps south as the best direction and east above west in Orhei', () => {
+    expect(ORIENTATION.south).toBe(1)
+    for (const f of Object.values(ORIENTATION)) {
+      expect(f).toBeGreaterThan(0.7)
+      expect(f).toBeLessThanOrEqual(1)
+    }
+    expect(ORIENTATION.southEast).toBeGreaterThan(ORIENTATION.east)
+    expect(ORIENTATION.southWest).toBeGreaterThan(ORIENTATION.west)
+    expect(ORIENTATION.east).toBeGreaterThan(ORIENTATION.west)
   })
 })
