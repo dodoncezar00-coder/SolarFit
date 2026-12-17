@@ -43,7 +43,7 @@ The assistant proposed three topics (SolarFit for SDG 7, a heat-wave warning, a 
 - The 10 kW household limit for net billing (from a search summary of a Moldovan news site).
 - Battery price (300 €/kWh) and the financial parameters (5 % discount, 20 years) are assumptions.
 - ~~Coordinates of the 40 places were typed from memory of the map (±0.05°).~~ Checked one by one on Google Maps by the author on 17 Dec 2026; all 40 correct (commit `3782b1e`).
-- Russian and Romanian texts were written by the AI. The author read the Romanian pages (15 Dec 2026); the Russian ones have not yet been read by a native speaker.
+- Russian and Romanian texts were written by the AI. The author read the Romanian pages (15 Dec 2026); the Russian ones were read by a native Russian speaker (the author's father) on 17 Dec 2026, who found no mistakes (as reported by the team).
 
 ## Human checklist (for the author — tick only what you really did)
 
