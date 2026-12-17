@@ -1,0 +1,40 @@
+# Case study — a real household bill (Orhei, 17 December 2026)
+
+A family the author knows agreed to share its monthly electricity use (no names, no address, no bill photo). The author typed it into the Roof planner on the live site and kept a screenshot: [case-study/orhei-planner-2026-12-17.png](case-study/orhei-planner-2026-12-17.png).
+
+## Input
+
+| | |
+|---|---|
+| Place | Orhei (Premier Energy area) |
+| Household | works from home ("Home all day") |
+| Use per month, Jan–Dec (kWh) | 360, 330, 290, 250, 230, 240, 270, 280, 240, 270, 310, 340 |
+| Use per year | **3,410 kWh** (about 1,300 lei a month at 4.58 lei/kWh) |
+| Free roof | about 38 m², facing **south-east** (the planner assumes south) |
+
+## What SolarFit recommends
+
+| | |
+|---|---|
+| System | **7.5 kWp** (about 15 panels), no battery: the most that fits on 38 m² |
+| Cost | 125,700 lei |
+| Saved per year | 28,400 lei |
+| Payback | 4.7 years |
+| 20-year value (NPV) | 199,300 lei |
+| Produced per year | 8,939 kWh |
+| Used at home | 18 % |
+
+The same numbers were reproduced by running the engine directly (`makeLoad('homeDay', 3410)`, Orhei PVGIS data 2015–2019): 7.5 kWp, 125,730 lei, 28,433 lei/yr, 4.67 years.
+
+Rule of thumb (method A) would give 3.0 kWp and 87,600 lei of 20-year value; the monthly balance (B) and SolarFit (C) both choose 7.5 kWp (199,300 lei). This is the experiment 1 result in one real home: at today's export credit (2.87 lei/kWh) every extra kWp pays, even though only 18 % of the energy is used in the house.
+
+## Limits
+
+- Only the **yearly total** goes into the planner; the hour-by-hour use is SolarFit's model of a "home all day" family, not this family's meter. Their real winter-heavy months (360 kWh in January, 230 in May) are not used directly.
+- The roof faces south-east; the planner assumes south. A south-east roof gives a few per cent less energy (not computed here).
+- Prices are the 2026 values in the planner; no installer quote was asked for.
+- The first note of the result (6.5 kWp, ~108,000 lei, ~10,700 lei/yr, ~10 years) was not read from the site; it was checked against the planner and replaced by the screenshot values above.
+
+## Author's opinion
+
+*(to be written by the author)*
